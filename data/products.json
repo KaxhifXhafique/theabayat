@@ -1205,6 +1205,101 @@
       "o" : 0,
       "p" : 400,
       "tag" : ""
+    },
+    {
+      "cat" : "prayer",
+      "color" : "Light Pink",
+      "d" : "A one piece prayer dress in soft light pink linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+      "f" : [
+        "One piece prayer dress with attached hood",
+        "Fabric: linen",
+        "Colour: Light Pink",
+        "Elasticated cuffs"
+      ],
+      "id" : "prayer-dress-lightpink",
+      "img" : [
+        "prayer-lightpink.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Light Pink)",
+      "o" : 0,
+      "p" : 3500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "prayer",
+      "color" : "Grey",
+      "d" : "A one piece prayer dress in soft grey linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+      "f" : [
+        "One piece prayer dress with attached hood",
+        "Fabric: linen",
+        "Colour: Grey",
+        "Elasticated cuffs"
+      ],
+      "id" : "prayer-dress-grey",
+      "img" : [
+        "prayer-grey.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Grey)",
+      "o" : 0,
+      "p" : 3500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "prayer",
+      "color" : "Light Blue",
+      "d" : "A one piece prayer dress in soft light blue linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+      "f" : [
+        "One piece prayer dress with attached hood",
+        "Fabric: linen",
+        "Colour: Light Blue",
+        "Elasticated cuffs"
+      ],
+      "id" : "prayer-dress-lightblue",
+      "img" : [
+        "prayer-lightblue.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Light Blue)",
+      "o" : 0,
+      "p" : 3500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "prayer",
+      "color" : "Light Brown",
+      "d" : "A one piece prayer dress in soft light brown linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+      "f" : [
+        "One piece prayer dress with attached hood",
+        "Fabric: linen",
+        "Colour: Light Brown",
+        "Elasticated cuffs"
+      ],
+      "id" : "prayer-dress-lightbrown",
+      "img" : [
+        "prayer-lightbrown.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Light Brown)",
+      "o" : 0,
+      "p" : 3500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "prayer",
+      "color" : "Black",
+      "d" : "A one piece prayer dress in soft black linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+      "f" : [
+        "One piece prayer dress with attached hood",
+        "Fabric: linen",
+        "Colour: Black",
+        "Elasticated cuffs"
+      ],
+      "id" : "prayer-dress-black",
+      "img" : [
+        "prayer-black.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Black)",
+      "o" : 0,
+      "p" : 3500,
+      "tag" : "New"
     }
   ],
   "site" : {

@@ -608,6 +608,56 @@ const PRODUCTS = [
       "n" : "Hijab Tape",
       "p" : 400,
       "url" : "abayas/hijab-tape/"
+   },
+   {
+      "cat" : "prayer",
+      "id" : "prayer-dress-lightpink",
+      "img" : [
+         "images/products/prayer-lightpink.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Light Pink)",
+      "p" : 3500,
+      "url" : "abayas/prayer-dress-lightpink/"
+   },
+   {
+      "cat" : "prayer",
+      "id" : "prayer-dress-grey",
+      "img" : [
+         "images/products/prayer-grey.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Grey)",
+      "p" : 3500,
+      "url" : "abayas/prayer-dress-grey/"
+   },
+   {
+      "cat" : "prayer",
+      "id" : "prayer-dress-lightblue",
+      "img" : [
+         "images/products/prayer-lightblue.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Light Blue)",
+      "p" : 3500,
+      "url" : "abayas/prayer-dress-lightblue/"
+   },
+   {
+      "cat" : "prayer",
+      "id" : "prayer-dress-lightbrown",
+      "img" : [
+         "images/products/prayer-lightbrown.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Light Brown)",
+      "p" : 3500,
+      "url" : "abayas/prayer-dress-lightbrown/"
+   },
+   {
+      "cat" : "prayer",
+      "id" : "prayer-dress-black",
+      "img" : [
+         "images/products/prayer-black.jpg"
+      ],
+      "n" : "One Piece Prayer Dress (Black)",
+      "p" : 3500,
+      "url" : "abayas/prayer-dress-black/"
    }
 ]
 ;
