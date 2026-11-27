@@ -151,7 +151,7 @@ sub foot {
   return <<"HTML";
 <footer id="contact">
   <div class="wrap">
-    <div class="fbrand"><b>Abayat</b><span>The Modest Edit</span></div>
+    <div class="fbrand"><b>Abayat</b><span>The Modest Edit</span><p>Where modesty meets elegance, and elegance meets you.</p></div>
     <div class="fgrid">
       <div><h4>Order with us</h4><ul><li>WhatsApp: <a data-wa target="_blank" rel="noopener">$site{phone}</a></li><li>Cash on delivery</li><li>Delivery all over Pakistan</li></ul></div>
       <div><h4>Shop</h4><ul>$catlinks<li><a href="${r}#all">All abayas</a></li></ul></div>
@@ -269,6 +269,19 @@ sub cat_tiles {
     qq{    <div class="slide@{[ $c->{tall} ? ' tall' : '' ]}@{[ $n ? '' : ' on' ]}" style="--p:$p;--pm:$pm"><img src="} . cimg($c) . qq{" alt="$c->{name}" width="1600" height="1000"@{[ $n ? ' loading="lazy"' : ' fetchpriority="high"' ]}><a class="cap" href="} . clink($c) . qq{">$c->{name} <span aria-hidden="true">&rarr;</span></a></div>}
   } @slides;
   my $dots = join '', map { qq{<button data-i="$_"@{[ $_ ? '' : ' class="on"' ]} aria-label="Show slide @{[ $_ + 1 ]}"></button>} } 0 .. $#slides;
+  my @faq = (
+    ['What is the price of your abayas?', 'Our abayas start from Rs. 3,000. The final price depends on the design, work, fabric quality and additions.'],
+    ['What sizes are available?', 'Length 56 to 60, chest 24 to 26 and shoulder 23 to 26.'],
+    ['Do you deliver all over Pakistan?', 'Yes, we deliver all over Pakistan. Cash on Delivery (COD) is available.'],
+    ['How long does delivery take?', 'Karachi: 4 to 5 working days. Other cities: 5 to 10 working days.'],
+    ['How can I place an order?', 'You can order through our website, WhatsApp, Instagram and Facebook.'],
+    ['What fabric do you use?', 'We use premium nida and georgette fabric. It is soft, breathable and non-transparent.'],
+    ['Does the abaya come with a hijab or scarf?', 'Not all. Hijabs are sold separately. Hijabs, hijab caps and scarf pins are available separately.'],
+    ['What is your exchange / return policy?', 'If there is a size issue or any fault in the product, please inform us within 3 days and we will exchange it. Sale items cannot be exchanged.'],
+    ['Can I customize my size?', 'Yes. If you need a size other than 50 to 60, please let us know before ordering and we will customize it for you.'],
+    ['What payment methods do you accept?', 'Cash on Delivery.'],
+  );
+  my $FAQHTML = join "\n", map { qq{    <details class="qa"><summary>} . esc($_->[0]) . qq{</summary><p>} . esc($_->[1]) . qq{</p></details>} } @faq;
   my $catlinks = join ', ', map { qq{<a href="} . clink($_) . qq{">} . lc($_->{name}) . '</a>' } @cats;
 
   my $ld = [
@@ -279,6 +292,7 @@ sub cat_tiles {
     { '@context' => 'https://schema.org', '@type' => 'WebSite', name => 'Abayat', url => $URL },
   ];
 
+  push @$ld, { '@context' => 'https://schema.org', '@type' => 'FAQPage', mainEntity => [ map { { '@type' => 'Question', name => $_->[0], acceptedAnswer => { '@type' => 'Answer', text => $_->[1] } } } @faq ] };
   write_page('index.html', head(r => $r, path => '', ld => $ld, image => 'images/categories/simple-plain.jpg',
       title => 'Abayat | The Modest Edit - Premium Abayas Online in Pakistan',
       desc  => 'Shop premium abayas online in Pakistan: simple, casual, party wear, embroidered and formal abayas, plus hijabs, shawls and prayer wear. Cash on delivery nationwide.')
@@ -318,10 +332,20 @@ $sections</div>
     <img src="images/brand-tag.jpg" alt="Abayat - The Modest Edit brand tag" loading="lazy" width="1280" height="1280">
     <div>
       <div class="kicker">About Abayat</div>
-      <h2 class="title">Buy abayas online in Pakistan</h2>
-      <p>Abayat brings you premium modest wear for every part of your day. Our <a href="party-wear/">party wear abayas</a> feature pearl work, beads and lace for weddings and Eid, our <a href="embroidered-abaya/">embroidered abayas</a> add delicate detail, and our <a href="formal-wear/">corporate and formal abayas</a> with half zip, bow neck and side pockets are made for the office. For every day, choose <a href="casual-wear/">daily wear and casual abayas</a> or a clean <a href="simple-abaya/">simple / plain abaya</a>.</p>
-      <p>Every abaya is Rs. 6,999, available in sizes 50 to 60, and delivered all over Pakistan with cash on delivery. Shop all categories: $catlinks. Order in a minute on WhatsApp.</p>
+      <h2 class="title">Modesty, worn softly</h2>
+      <p>Abayat is not just about abayas. It is about a feeling. The feeling of being covered, yet confident. Graceful, yet completely yourself.</p>
+      <p>Because for us, modesty is not a limitation. It is a luxury. It is a choice. It is power, worn softly.</p>
+      <p>We create premium modest wear for women in Pakistan, made for real life - from everyday moments to the most special days.</p>
+      <p>Whether it is a clean and elegant <a href="formal-wear/">Corporate Abaya</a> for work, a pearl and beadwork <a href="party-wear/">Party Wear Abaya</a> for Eid and weddings, or a soft, light and comfortable <a href="casual-wear/">Daily Wear Abaya</a> for every day - every piece is made with thought, good fabric and neat finishing. We also bring related <a href="accessories/">accessories</a> to make your modest look more perfect.</p>
+      <p>Because modesty is not about hiding. It is about shining, in your own way.</p>
     </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="center-head"><h2 class="title">Frequently Asked Questions</h2></div>
+$FAQHTML
   </div>
 </section>
 </main>
@@ -379,7 +403,6 @@ for my $p (@prods) {
   my $r = '../../';
   my $c = $cat{ $p->{cat} };
   my $n = esc($p->{n});
-  my $sizes = join '', map { qq{<button class="@{[ $_ eq '54' ? 'on' : '' ]}" data-s="$_">$_</button>} } qw(50 52 54 56 58 60);
   my $thumbs = join '', map { my $k = $_; qq{<button class="@{[ $k ? '' : 'on' ]}" data-img="$r@{[ img($p->{img}[$k]) ]}" aria-label="Photo @{[ $k + 1 ]}"><img src="$r@{[ img($p->{img}[$k]) ]}" alt="$n photo @{[ $k + 1 ]}" width="76" height="101"></button>} } 0 .. $#{ $p->{img} };
   my $feats = join '', map { '<li>' . esc($_) . '</li>' } @{ $p->{f} };
   my @rel = grep { $_->{cat} eq $p->{cat} && $_ != $p } @prods;
@@ -416,8 +439,6 @@ for my $p (@prods) {
         <div class="price big">$old@{[ money($p->{p}) ]}</div>
         <p class="desc">@{[ esc($p->{d}) ]}</p>
         <div class="meta"><span>Colour: <b>@{[ esc($p->{color}) ]}</b></span><span>Category: <b>$c->{name}</b></span></div>
-        <div class="lbl">Size (length in inches)</div>
-        <div class="sizes" id="sizes">$sizes</div>
         <div class="lbl">Quantity</div>
         <div class="qty big"><button id="qm" aria-label="Decrease">&minus;</button><span id="qv">1</span><button id="qp" aria-label="Increase">+</button></div>
         <div class="actions">

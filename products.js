@@ -321,8 +321,19 @@ const PRODUCTS = [
          "images/products/black-floral-3.jpg"
       ],
       "n" : "Floral Embroidered Cuff Abaya (Black)",
-      "p" : 6999,
+      "p" : 4999,
       "url" : "abayas/black-floral-embroidered-abaya/"
+   },
+   {
+      "cat" : "embroidered",
+      "id" : "embroidered-sleeve-button-down-abaya-black",
+      "img" : [
+         "images/products/emb-sleeve-black-1.jpg",
+         "images/products/emb-sleeve-black-2.jpg"
+      ],
+      "n" : "Embroidered Sleeve Button Down Abaya (Black)",
+      "p" : 4999,
+      "url" : "abayas/embroidered-sleeve-button-down-abaya-black/"
    },
    {
       "cat" : "formal",
@@ -367,6 +378,236 @@ const PRODUCTS = [
       "n" : "Half Zip Bow Abaya With Pockets (Dark Maroon)",
       "p" : 4999,
       "url" : "abayas/half-zip-bow-abaya-maroon/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hand-gloves-skin",
+      "img" : [
+         "images/products/gloves-skin.jpg"
+      ],
+      "n" : "Hand Gloves (Skin)",
+      "p" : 200,
+      "url" : "abayas/hand-gloves-skin/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hand-gloves-black",
+      "img" : [
+         "images/products/gloves-black.jpg"
+      ],
+      "n" : "Hand Gloves (Black)",
+      "p" : 200,
+      "url" : "abayas/hand-gloves-black/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "ankle-stocking-socks",
+      "img" : [
+         "images/products/ankle-socks.jpg"
+      ],
+      "n" : "Ankle Stocking Socks (Skin & Black)",
+      "p" : 200,
+      "url" : "abayas/ankle-stocking-socks/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-pins-large",
+      "img" : [
+         "images/products/pins-large.jpg"
+      ],
+      "n" : "Hijab Pins (Large)",
+      "p" : 150,
+      "url" : "abayas/hijab-pins-large/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-pins-medium",
+      "img" : [
+         "images/products/pins-medium.jpg"
+      ],
+      "n" : "Hijab Pins (Medium)",
+      "p" : 100,
+      "url" : "abayas/hijab-pins-medium/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-pins-small",
+      "img" : [
+         "images/products/pins-small.jpg"
+      ],
+      "n" : "Hijab Pins (Small)",
+      "p" : 50,
+      "url" : "abayas/hijab-pins-small/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-pins-set",
+      "img" : [
+         "images/products/pins-set.jpg"
+      ],
+      "n" : "Hijab Pins Set (Small, Medium & Large)",
+      "p" : 250,
+      "url" : "abayas/hijab-pins-set/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "naqab-black",
+      "img" : [
+         "images/products/naqab-black.jpg"
+      ],
+      "n" : "Naqab (Black)",
+      "p" : 300,
+      "url" : "abayas/naqab-black/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "naqab-skin",
+      "img" : [
+         "images/products/naqab-skin.jpg"
+      ],
+      "n" : "Naqab (Skin)",
+      "p" : 300,
+      "url" : "abayas/naqab-skin/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "thumb-socks-skin",
+      "img" : [
+         "images/products/thumb-socks-skin.jpg"
+      ],
+      "n" : "Thumb Socks (Skin)",
+      "p" : 250,
+      "url" : "abayas/thumb-socks-skin/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "thumb-socks-black",
+      "img" : [
+         "images/products/thumb-socks-black.jpg"
+      ],
+      "n" : "Thumb Socks (Black)",
+      "p" : 250,
+      "url" : "abayas/thumb-socks-black/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-jersey-pink",
+      "img" : [
+         "images/products/cap-jersey-pink.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Pink)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-jersey-pink/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-jersey-lightpink",
+      "img" : [
+         "images/products/cap-jersey-lightpink.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Light Pink)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-jersey-lightpink/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-jersey-grey",
+      "img" : [
+         "images/products/cap-jersey-grey.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Grey)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-jersey-grey/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-jersey-brown",
+      "img" : [
+         "images/products/cap-jersey-brown.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Dark Brown)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-jersey-brown/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-jersey-maroon",
+      "img" : [
+         "images/products/cap-jersey-maroon.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Maroon)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-jersey-maroon/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-net-pink",
+      "img" : [
+         "images/products/cap-net-pink.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Pink)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-net-pink/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-net-blue",
+      "img" : [
+         "images/products/cap-net-blue.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Dark Blue)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-net-blue/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-net-skin",
+      "img" : [
+         "images/products/cap-net-skin.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Skin)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-net-skin/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-net-black",
+      "img" : [
+         "images/products/cap-net-black.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Black)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-net-black/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-net-white",
+      "img" : [
+         "images/products/cap-net-white.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (White)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-net-white/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-cap-net-grey",
+      "img" : [
+         "images/products/cap-net-grey.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Grey)",
+      "p" : 250,
+      "url" : "abayas/hijab-cap-net-grey/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-tape",
+      "img" : [
+         "images/products/hijab-tape.jpg"
+      ],
+      "n" : "Hijab Tape",
+      "p" : 400,
+      "url" : "abayas/hijab-tape/"
    }
 ]
 ;

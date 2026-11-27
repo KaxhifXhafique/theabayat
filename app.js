@@ -1,6 +1,5 @@
 /* abayat – shared shop logic. Pages are built by build.pl; this file adds the cart, filters and WhatsApp ordering. */
 const BASE = document.documentElement.dataset.base || '';
-const SIZES = ['50','52','54','56','58','60'];
 const money = v => 'Rs. ' + v.toLocaleString('en-PK');
 const $ = id => document.getElementById(id);
 const find = id => PRODUCTS.find(p => p.id === id);
@@ -32,14 +31,14 @@ function renderCart(){
   $('checkoutBtn').disabled = !cart.length;
   $('cartBody').innerHTML = cart.length ? cart.map(i=>`
     <div class="item"><img src="${BASE + i.img}" alt="">
-      <div><div class="n">${i.n}</div><div class="sz">Size ${i.s}</div><div class="p">${money(i.p)}</div>
+      <div><div class="n">${i.n}</div><div class="p">${money(i.p)}</div>
         <div class="qty"><button data-dec="${keyOf(i)}" aria-label="Decrease">−</button><span>${i.q}</span><button data-inc="${keyOf(i)}" aria-label="Increase">+</button></div></div>
       <button class="rm" data-del="${keyOf(i)}" aria-label="Remove">×</button></div>`).join('')
     : '<p class="empty">Your cart is empty.<br>Add an abaya to get started.</p>';
   save();
 }
 function addToCart(id, size, qty){
-  const x = find(id); size = size || SIZES[2]; qty = qty || 1;
+  const x = find(id); size = size || ''; qty = qty || 1;
   const f = cart.find(i => i.id===id && i.s===size);
   f ? f.q += qty : cart.push({id:x.id, n:x.n, p:x.p, img:x.img[0], s:size, q:qty});
   renderCart(); toast('Added to cart'); openDrawer();
@@ -66,7 +65,7 @@ document.addEventListener('keydown', e => e.key==='Escape' && closeAll());
 const shipping = () => total() >= 15000 ? 0 : 250;
 $('checkoutBtn').onclick = () => {
   if(!cart.length) return;
-  $('summary').innerHTML = cart.map(i=>`<div><span>${i.n} (size ${i.s}) × ${i.q}</span><span>${money(i.p*i.q)}</span></div>`).join('') +
+  $('summary').innerHTML = cart.map(i=>`<div><span>${i.n}${i.s ? ` (size ${i.s})` : ''} × ${i.q}</span><span>${money(i.p*i.q)}</span></div>`).join('') +
     `<div><span>Shipping</span><span>${shipping()?money(shipping()):'Free'}</span></div>
      <div class="tot"><span>Total</span><span>${money(total()+shipping())}</span></div>`;
   $('checkoutView').hidden = false; $('okView').hidden = true;
@@ -77,7 +76,7 @@ $('form').onsubmit = e => {
   const d = Object.fromEntries(new FormData(e.target));
   const id = '#AB' + Math.floor(100000 + Math.random()*900000);
   const msg = [`New order ${id} – Abayat`, '',
-    ...cart.map(i=>`• ${i.n} – size ${i.s} × ${i.q} = ${money(i.p*i.q)}`),
+    ...cart.map(i=>`• ${i.n}${i.s ? ` – size ${i.s}` : ''} × ${i.q} = ${money(i.p*i.q)}`),
     `Shipping: ${shipping()?money(shipping()):'Free'}`,
     `Total: ${money(total()+shipping())}`, '',
     `Name: ${d.name}`, `Phone: ${d.phone}`, d.email?`Email: ${d.email}`:null, `City: ${d.city}`, `Address: ${d.address}`, `Payment: ${d.pay}`
@@ -117,16 +116,14 @@ if(hero){
 /* ---------- product page ---------- */
 if($('pd')){
   const x = find($('pd').dataset.id);
-  let size = '54', qty = 1;
-  const updWa = () => $('waBuy').href = waLink(`Assalam o Alaikum, I want to order:\n${x.n}\nSize: ${size}\nQuantity: ${qty}\nPrice: ${money(x.p*qty)}\n${location.href}`);
+  let qty = 1;
+  const updWa = () => $('waBuy').href = waLink(`Assalam o Alaikum, I want to order:\n${x.n}\nQuantity: ${qty}\nPrice: ${money(x.p*qty)}\n${location.href}`);
   updWa();
   $('pd').querySelector('.thumbs').onclick = e => { const b=e.target.closest('[data-img]'); if(!b) return;
     $('mainImg').src = b.dataset.img; $('pd').querySelectorAll('.thumbs button').forEach(t=>t.classList.toggle('on', t===b)); };
-  $('sizes').onclick = e => { const b=e.target.closest('[data-s]'); if(!b) return;
-    size = b.dataset.s; $('sizes').querySelectorAll('button').forEach(t=>t.classList.toggle('on', t===b)); updWa(); };
   $('qm').onclick = () => { qty = Math.max(1, qty-1); $('qv').textContent = qty; updWa(); };
   $('qp').onclick = () => { qty++; $('qv').textContent = qty; updWa(); };
-  $('addBtn').onclick = () => addToCart(x.id, size, qty);
+  $('addBtn').onclick = () => addToCart(x.id, '', qty);
 }
 
 renderCart();

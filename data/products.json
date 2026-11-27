@@ -698,7 +698,27 @@
       ],
       "n" : "Floral Embroidered Cuff Abaya (Black)",
       "o" : 0,
-      "p" : 6999,
+      "p" : 4999,
+      "tag" : "New"
+    },
+    {
+      "cat" : "embroidered",
+      "color" : "Black",
+      "d" : "A black front open, button down abaya in imported Korean nida, with colourful floral embroidery on the wide sleeves.",
+      "f" : [
+        "Front open button down abaya",
+        "Embroidered sleeves",
+        "Fabric: imported Korean nida",
+        "Size: length 58, sleeves 23, chest 25"
+      ],
+      "id" : "embroidered-sleeve-button-down-abaya-black",
+      "img" : [
+        "emb-sleeve-black-1.jpg",
+        "emb-sleeve-black-2.jpg"
+      ],
+      "n" : "Embroidered Sleeve Button Down Abaya (Black)",
+      "o" : 0,
+      "p" : 4999,
       "tag" : "New"
     },
     {
@@ -780,6 +800,411 @@
       "o" : 0,
       "p" : 4999,
       "tag" : "New"
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Skin",
+      "d" : "Soft, stretchy full hand gloves in skin to complete your modest look.",
+      "f" : [
+        "Full hand gloves",
+        "Colour: Skin"
+      ],
+      "id" : "hand-gloves-skin",
+      "img" : [
+        "gloves-skin.jpg"
+      ],
+      "n" : "Hand Gloves (Skin)",
+      "o" : 0,
+      "p" : 200,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Black",
+      "d" : "Soft, stretchy full hand gloves in black to complete your modest look.",
+      "f" : [
+        "Full hand gloves",
+        "Colour: Black"
+      ],
+      "id" : "hand-gloves-black",
+      "img" : [
+        "gloves-black.jpg"
+      ],
+      "n" : "Hand Gloves (Black)",
+      "o" : 0,
+      "p" : 200,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Skin & Black",
+      "d" : "Sheer ankle stocking socks in skin with black detail, light and comfortable under any abaya.",
+      "f" : [
+        "Ankle stocking socks",
+        "Colour: skin and black"
+      ],
+      "id" : "ankle-stocking-socks",
+      "img" : [
+        "ankle-socks.jpg"
+      ],
+      "n" : "Ankle Stocking Socks (Skin & Black)",
+      "o" : 0,
+      "p" : 200,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Colourful",
+      "d" : "A wheel of colourful large hijab pins to hold your hijab neatly in place.",
+      "f" : [
+        "Hijab pins",
+        "Size: large",
+        "Colour: colourful"
+      ],
+      "id" : "hijab-pins-large",
+      "img" : [
+        "pins-large.jpg"
+      ],
+      "n" : "Hijab Pins (Large)",
+      "o" : 0,
+      "p" : 150,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Colourful",
+      "d" : "A wheel of colourful medium hijab pins to hold your hijab neatly in place.",
+      "f" : [
+        "Hijab pins",
+        "Size: medium",
+        "Colour: colourful"
+      ],
+      "id" : "hijab-pins-medium",
+      "img" : [
+        "pins-medium.jpg"
+      ],
+      "n" : "Hijab Pins (Medium)",
+      "o" : 0,
+      "p" : 100,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Colourful",
+      "d" : "A wheel of colourful small hijab pins to hold your hijab neatly in place.",
+      "f" : [
+        "Hijab pins",
+        "Size: small",
+        "Colour: colourful"
+      ],
+      "id" : "hijab-pins-small",
+      "img" : [
+        "pins-small.jpg"
+      ],
+      "n" : "Hijab Pins (Small)",
+      "o" : 0,
+      "p" : 50,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Colourful",
+      "d" : "A set of colourful hijab pins in small, medium and large sizes.",
+      "f" : [
+        "Hijab pins set",
+        "Sizes: small, medium and large",
+        "Colour: colourful"
+      ],
+      "id" : "hijab-pins-set",
+      "img" : [
+        "pins-set.jpg"
+      ],
+      "n" : "Hijab Pins Set (Small, Medium & Large)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Black",
+      "d" : "A soft, breathable naqab in black, comfortable to wear all day.",
+      "f" : [
+        "Naqab",
+        "Colour: Black"
+      ],
+      "id" : "naqab-black",
+      "img" : [
+        "naqab-black.jpg"
+      ],
+      "n" : "Naqab (Black)",
+      "o" : 0,
+      "p" : 300,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Skin",
+      "d" : "A soft, breathable naqab in skin, comfortable to wear all day.",
+      "f" : [
+        "Naqab",
+        "Colour: Skin"
+      ],
+      "id" : "naqab-skin",
+      "img" : [
+        "naqab-skin.jpg"
+      ],
+      "n" : "Naqab (Skin)",
+      "o" : 0,
+      "p" : 300,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Skin",
+      "d" : "Soft thumb socks in skin, easy to wear with sandals and for prayer.",
+      "f" : [
+        "Thumb socks",
+        "Colour: Skin"
+      ],
+      "id" : "thumb-socks-skin",
+      "img" : [
+        "thumb-socks-skin.jpg"
+      ],
+      "n" : "Thumb Socks (Skin)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Black",
+      "d" : "Soft thumb socks in black, easy to wear with sandals and for prayer.",
+      "f" : [
+        "Thumb socks",
+        "Colour: Black"
+      ],
+      "id" : "thumb-socks-black",
+      "img" : [
+        "thumb-socks-black.jpg"
+      ],
+      "n" : "Thumb Socks (Black)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Pink",
+      "d" : "A soft cotton jersey hijab cap in pink that keeps your hijab in place.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft cotton jersey",
+        "Colour: Pink"
+      ],
+      "id" : "hijab-cap-jersey-pink",
+      "img" : [
+        "cap-jersey-pink.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Pink)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Light Pink",
+      "d" : "A soft cotton jersey hijab cap in light pink that keeps your hijab in place.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft cotton jersey",
+        "Colour: Light Pink"
+      ],
+      "id" : "hijab-cap-jersey-lightpink",
+      "img" : [
+        "cap-jersey-lightpink.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Light Pink)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Grey",
+      "d" : "A soft cotton jersey hijab cap in grey that keeps your hijab in place.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft cotton jersey",
+        "Colour: Grey"
+      ],
+      "id" : "hijab-cap-jersey-grey",
+      "img" : [
+        "cap-jersey-grey.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Grey)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Dark Brown",
+      "d" : "A soft cotton jersey hijab cap in dark brown that keeps your hijab in place.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft cotton jersey",
+        "Colour: Dark Brown"
+      ],
+      "id" : "hijab-cap-jersey-brown",
+      "img" : [
+        "cap-jersey-brown.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Dark Brown)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Maroon",
+      "d" : "A soft cotton jersey hijab cap in maroon that keeps your hijab in place.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft cotton jersey",
+        "Colour: Maroon"
+      ],
+      "id" : "hijab-cap-jersey-maroon",
+      "img" : [
+        "cap-jersey-maroon.jpg"
+      ],
+      "n" : "Hijab Cap Cotton Jersey (Maroon)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Pink",
+      "d" : "A light, breathable soft net hijab cap in pink.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft net",
+        "Colour: Pink"
+      ],
+      "id" : "hijab-cap-net-pink",
+      "img" : [
+        "cap-net-pink.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Pink)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Dark Blue",
+      "d" : "A light, breathable soft net hijab cap in dark blue.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft net",
+        "Colour: Dark Blue"
+      ],
+      "id" : "hijab-cap-net-blue",
+      "img" : [
+        "cap-net-blue.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Dark Blue)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Skin",
+      "d" : "A light, breathable soft net hijab cap in skin.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft net",
+        "Colour: Skin"
+      ],
+      "id" : "hijab-cap-net-skin",
+      "img" : [
+        "cap-net-skin.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Skin)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Black",
+      "d" : "A light, breathable soft net hijab cap in black.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft net",
+        "Colour: Black"
+      ],
+      "id" : "hijab-cap-net-black",
+      "img" : [
+        "cap-net-black.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Black)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "White",
+      "d" : "A light, breathable soft net hijab cap in white.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft net",
+        "Colour: White"
+      ],
+      "id" : "hijab-cap-net-white",
+      "img" : [
+        "cap-net-white.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (White)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Grey",
+      "d" : "A light, breathable soft net hijab cap in grey.",
+      "f" : [
+        "Hijab cap",
+        "Fabric: soft net",
+        "Colour: Grey"
+      ],
+      "id" : "hijab-cap-net-grey",
+      "img" : [
+        "cap-net-grey.jpg"
+      ],
+      "n" : "Hijab Cap Soft Net (Grey)",
+      "o" : 0,
+      "p" : 250,
+      "tag" : ""
+    },
+    {
+      "cat" : "accessories",
+      "color" : "Black",
+      "d" : "Hijab tape to keep your hijab secure and in place all day.",
+      "f" : [
+        "Hijab tape"
+      ],
+      "id" : "hijab-tape",
+      "img" : [
+        "hijab-tape.jpg"
+      ],
+      "n" : "Hijab Tape",
+      "o" : 0,
+      "p" : 400,
+      "tag" : ""
     }
   ],
   "site" : {
