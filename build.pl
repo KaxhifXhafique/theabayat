@@ -147,14 +147,12 @@ HTML
 
 sub foot {
   my ($r) = @_;
-  my $catlinks = join '', map { qq{<li><a href="$r} . clink($_) . qq{">$_->{name}</a></li>} } @cats;
   return <<"HTML";
 <footer id="contact">
   <div class="wrap">
     <div class="fbrand"><b>Abayat</b><span>The Modest Edit</span><p>Where modesty meets elegance, and elegance meets you.</p></div>
     <div class="fgrid">
       <div><h4>Order with us</h4><ul><li>WhatsApp: <a data-wa target="_blank" rel="noopener">$site{phone}</a></li><li>Cash on delivery</li><li>Delivery all over Pakistan</li></ul></div>
-      <div><h4>Shop</h4><ul>$catlinks<li><a href="${r}#all">All abayas</a></li></ul></div>
       <div><h4>Customer care</h4><ul><li><a data-wa target="_blank" rel="noopener">Return &amp; exchange</a></li><li><a data-wa target="_blank" rel="noopener">Size guide</a></li><li><a data-wa target="_blank" rel="noopener">Contact us</a></li></ul></div>
       <div>
         <h4>Sign up for our newsletter</h4>

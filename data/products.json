@@ -261,6 +261,46 @@
     },
     {
       "cat" : "casual",
+      "color" : "Fawn & Mint Green",
+      "d" : "A straight abaya in fawn with mint green imported textured Korean nida, finished with contrast piping and a matching stroller.",
+      "f" : [
+        "Straight abaya with contrast piping and stroller",
+        "Fabric: imported textured Korean nida",
+        "Size: length 56, sleeves 23, chest 24"
+      ],
+      "id" : "straight-piping-abaya-stroller-fawn",
+      "img" : [
+        "piping-fawn-1.jpg",
+        "piping-fawn-2.jpg",
+        "piping-fawn-3.jpg"
+      ],
+      "n" : "Straight Piping Abaya with Stroller (Fawn & Mint Green)",
+      "o" : 0,
+      "p" : 5999,
+      "tag" : "New"
+    },
+    {
+      "cat" : "casual",
+      "color" : "Mint Green & Fawn",
+      "d" : "A straight abaya in mint green with fawn imported textured Korean nida, finished with contrast piping and a matching stroller.",
+      "f" : [
+        "Straight abaya with contrast piping and stroller",
+        "Fabric: imported textured Korean nida",
+        "Size: length 56, sleeves 23, chest 24"
+      ],
+      "id" : "straight-piping-abaya-stroller-mint",
+      "img" : [
+        "piping-mint-1.jpg",
+        "piping-mint-2.jpg",
+        "piping-mint-3.jpg"
+      ],
+      "n" : "Straight Piping Abaya with Stroller (Mint Green & Fawn)",
+      "o" : 0,
+      "p" : 5999,
+      "tag" : "New"
+    },
+    {
+      "cat" : "party",
       "color" : "Denim Blue",
       "d" : "An everyday denim blue abaya in a textured check weave, with a full button-down front and black contrast trim on the placket and cuffs.",
       "f" : [
@@ -280,7 +320,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Dusty Pink",
       "d" : "A soft dusty pink abaya with fine tonal stripes, a snap-button front and black piping. Light and comfortable for college, work and outings.",
       "f" : [
@@ -300,7 +340,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Coffee Brown",
       "d" : "A rich coffee brown abaya in soft jacquard fabric with a subtle tonal pattern. Finished with delicate embroidered lace on the sleeves for a graceful, feminine touch.",
       "f" : [
@@ -321,7 +361,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Blue",
       "d" : "A button down, front open straight abaya in blue imported textured Korean nida, finished with fine cut-work lace on the cuffs.",
       "f" : [
@@ -342,7 +382,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Black",
       "d" : "A printed, front open button down abaya in a soft floral black print. Made from light mix georgette for easy everyday wear.",
       "f" : [
@@ -361,7 +401,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Pink",
       "d" : "A printed, front open button down abaya in a soft floral pink print. Made from light mix georgette for easy everyday wear.",
       "f" : [
@@ -380,7 +420,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Light Blue",
       "d" : "A printed, front open button down abaya in a soft floral light blue print. Made from light mix georgette for easy everyday wear.",
       "f" : [
@@ -399,7 +439,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Cream",
       "d" : "A printed, front open button down abaya in a soft floral cream print. Made from light mix georgette for easy everyday wear.",
       "f" : [
@@ -418,7 +458,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Black & Pink",
       "d" : "A flowing butterfly style abaya in black with soft pink panels, made from imported Korean nida and chiffon.",
       "f" : [
@@ -436,7 +476,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Black & White",
       "d" : "A printed, front open button down abaya in black with a white floral print. Made from light mix georgette for easy everyday wear.",
       "f" : [
@@ -455,7 +495,7 @@
       "tag" : "New"
     },
     {
-      "cat" : "casual",
+      "cat" : "party",
       "color" : "Berry Wine",
       "d" : "A flowing butterfly style abaya in berry wine imported Korean nida, styled with a black stroller.",
       "f" : [
