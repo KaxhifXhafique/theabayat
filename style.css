@@ -155,6 +155,16 @@ footer{background:var(--sage);padding:32px 0 14px;font-size:13px}
 footer h4{font-size:14px;font-weight:700;margin-bottom:10px}
 footer li{list-style:none;margin-bottom:8px}
 footer li a:hover{text-decoration:underline}
+.fcard{background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.6);border-radius:14px;padding:20px 22px}
+.fcard h4{font-size:15px;padding-bottom:10px;margin-bottom:14px;border-bottom:1px dashed var(--twine)}
+.fwa{display:flex;align-items:center;gap:12px;background:#1f8a4c;color:#fff;border-radius:12px;padding:11px 14px;margin-bottom:14px;transition:background .2s}
+.fwa:hover{background:#176b3b}
+.fwa svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.fwa span{font-size:17px;font-weight:700;line-height:1.2}
+.fwa small{display:block;font-size:11px;font-weight:500;opacity:.85;letter-spacing:.3px}
+.fperks li{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.fperks svg{width:30px;height:30px;flex:none;padding:6px;border-radius:50%;background:#fff;fill:none;stroke:var(--leaf);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fnote{font-size:13px;margin:-4px 0 12px}
 .nl{display:flex}
 .nl input{flex:1;padding:12px;border:1px solid var(--leaf);border-radius:6px 0 0 6px;font:inherit;min-width:0}
 .nl button{background:var(--leaf);color:#fff;padding:0 18px;font-size:11px;font-weight:700;letter-spacing:1px;border-radius:0 6px 6px 0}
@@ -271,5 +281,5 @@ footer li a:hover{text-decoration:underline}
 .cat-banner h1{font-size:24px;letter-spacing:1px}.cat-banner p{font-size:14px}.cat-banner .wrap{padding-bottom:22px}
 .ctile h3{font-size:11px;letter-spacing:.4px;margin-top:6px}.ctile .cnt{font-size:10px}
 .wa-float{right:14px;bottom:14px;height:46px;padding:0 16px 0 12px;font-size:14px}
-.fgrid{grid-template-columns:1fr 1fr;gap:18px}.fgrid>div:last-child{grid-column:1/-1}}
+.fgrid{grid-template-columns:1fr;gap:12px}.fcard{padding:16px 18px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
