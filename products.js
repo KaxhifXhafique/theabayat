@@ -179,6 +179,28 @@ const PRODUCTS = [
       "url" : "abayas/butterfly-abaya-black-pink/"
    },
    {
+      "cat" : "casual",
+      "id" : "printed-button-down-abaya-black-white",
+      "img" : [
+         "images/products/printed-blackwhite-1.jpg",
+         "images/products/printed-blackwhite-2.jpg"
+      ],
+      "n" : "Printed Button Down Abaya (Black & White)",
+      "p" : 2999,
+      "url" : "abayas/printed-button-down-abaya-black-white/"
+   },
+   {
+      "cat" : "casual",
+      "id" : "butterfly-abaya-black-stroller-berry",
+      "img" : [
+         "images/products/butterfly-berry-1.jpg",
+         "images/products/butterfly-berry-2.jpg"
+      ],
+      "n" : "Butterfly Style Abaya with Black Stroller (Berry Wine)",
+      "p" : 5999,
+      "url" : "abayas/butterfly-abaya-black-stroller-berry/"
+   },
+   {
       "cat" : "party",
       "id" : "party-wear-blood-red-abaya",
       "img" : [
@@ -320,7 +342,7 @@ const PRODUCTS = [
          "images/products/black-floral-2.jpg",
          "images/products/black-floral-3.jpg"
       ],
-      "n" : "Floral Embroidered Cuff Abaya (Black)",
+      "n" : "Embroidered Sleeve Button Down Abaya (Black)",
       "p" : 4999,
       "url" : "abayas/black-floral-embroidered-abaya/"
    },
@@ -616,7 +638,7 @@ const PRODUCTS = [
          "images/products/prayer-lightpink.jpg"
       ],
       "n" : "One Piece Prayer Dress (Light Pink)",
-      "p" : 3500,
+      "p" : 2500,
       "url" : "abayas/prayer-dress-lightpink/"
    },
    {
@@ -626,7 +648,7 @@ const PRODUCTS = [
          "images/products/prayer-grey.jpg"
       ],
       "n" : "One Piece Prayer Dress (Grey)",
-      "p" : 3500,
+      "p" : 2500,
       "url" : "abayas/prayer-dress-grey/"
    },
    {
@@ -636,7 +658,7 @@ const PRODUCTS = [
          "images/products/prayer-lightblue.jpg"
       ],
       "n" : "One Piece Prayer Dress (Light Blue)",
-      "p" : 3500,
+      "p" : 2500,
       "url" : "abayas/prayer-dress-lightblue/"
    },
    {
@@ -646,7 +668,7 @@ const PRODUCTS = [
          "images/products/prayer-lightbrown.jpg"
       ],
       "n" : "One Piece Prayer Dress (Light Brown)",
-      "p" : 3500,
+      "p" : 2500,
       "url" : "abayas/prayer-dress-lightbrown/"
    },
    {
@@ -656,7 +678,7 @@ const PRODUCTS = [
          "images/products/prayer-black.jpg"
       ],
       "n" : "One Piece Prayer Dress (Black)",
-      "p" : 3500,
+      "p" : 2500,
       "url" : "abayas/prayer-dress-black/"
    }
 ]

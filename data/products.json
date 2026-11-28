@@ -133,7 +133,6 @@
       "f" : [
         "Plain front-open abaya",
         "Fabric: imported Korean nida",
-        "Colour: Pink",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "plain-front-open-abaya-pink",
@@ -153,7 +152,6 @@
       "f" : [
         "Plain front-open abaya",
         "Fabric: imported Korean nida",
-        "Colour: White",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "plain-front-open-abaya-white",
@@ -173,7 +171,6 @@
       "f" : [
         "Plain front-open abaya",
         "Fabric: imported Korean nida",
-        "Colour: Purple",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "plain-front-open-abaya-purple",
@@ -193,7 +190,6 @@
       "f" : [
         "Plain front-open abaya",
         "Fabric: imported Korean nida",
-        "Colour: Coffee Brown",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "plain-front-open-abaya-coffee",
@@ -213,7 +209,6 @@
       "f" : [
         "Plain front-open abaya",
         "Fabric: imported Korean nida",
-        "Colour: Aqua Blue",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "plain-front-open-abaya-aqua",
@@ -233,7 +228,6 @@
       "f" : [
         "Plain front-open abaya",
         "Fabric: imported Korean nida",
-        "Colour: Black",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "plain-front-open-abaya-black",
@@ -253,7 +247,6 @@
       "f" : [
         "Plain front-open abaya",
         "Fabric: imported Korean nida",
-        "Colour: Blue",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "plain-front-open-abaya-navy",
@@ -355,7 +348,6 @@
       "f" : [
         "Printed front open button down abaya",
         "Fabric: mix georgette",
-        "Colour: Black",
         "Size: length 60, sleeves 23, chest 26"
       ],
       "id" : "printed-button-down-abaya-black",
@@ -375,7 +367,6 @@
       "f" : [
         "Printed front open button down abaya",
         "Fabric: mix georgette",
-        "Colour: Pink",
         "Size: length 60, sleeves 23, chest 26"
       ],
       "id" : "printed-button-down-abaya-pink",
@@ -395,7 +386,6 @@
       "f" : [
         "Printed front open button down abaya",
         "Fabric: mix georgette",
-        "Colour: Light Blue",
         "Size: length 60, sleeves 23, chest 26"
       ],
       "id" : "printed-button-down-abaya-blue",
@@ -415,7 +405,6 @@
       "f" : [
         "Printed front open button down abaya",
         "Fabric: mix georgette",
-        "Colour: Cream",
         "Size: length 60, sleeves 23, chest 26"
       ],
       "id" : "printed-button-down-abaya-cream",
@@ -435,7 +424,6 @@
       "f" : [
         "Butterfly style abaya",
         "Fabric: imported Korean nida and chiffon",
-        "Colour: black and pink",
         "Size: length 60, sleeves 23, chest 26"
       ],
       "id" : "butterfly-abaya-black-pink",
@@ -448,13 +436,50 @@
       "tag" : "New"
     },
     {
+      "cat" : "casual",
+      "color" : "Black & White",
+      "d" : "A printed, front open button down abaya in black with a white floral print. Made from light mix georgette for easy everyday wear.",
+      "f" : [
+        "Printed front open button down abaya",
+        "Fabric: mix georgette",
+        "Size: length 60, sleeves 23, chest 26"
+      ],
+      "id" : "printed-button-down-abaya-black-white",
+      "img" : [
+        "printed-blackwhite-1.jpg",
+        "printed-blackwhite-2.jpg"
+      ],
+      "n" : "Printed Button Down Abaya (Black & White)",
+      "o" : 0,
+      "p" : 2999,
+      "tag" : "New"
+    },
+    {
+      "cat" : "casual",
+      "color" : "Berry Wine",
+      "d" : "A flowing butterfly style abaya in berry wine imported Korean nida, styled with a black stroller.",
+      "f" : [
+        "Butterfly style abaya with black stroller",
+        "Fabric: imported Korean nida",
+        "Size: length 56, sleeves 23, chest 24"
+      ],
+      "id" : "butterfly-abaya-black-stroller-berry",
+      "img" : [
+        "butterfly-berry-1.jpg",
+        "butterfly-berry-2.jpg"
+      ],
+      "n" : "Butterfly Style Abaya with Black Stroller (Berry Wine)",
+      "o" : 0,
+      "p" : 5999,
+      "tag" : "New"
+    },
+    {
       "cat" : "party",
       "color" : "Red",
       "d" : "A pearl work kaftan style abaya in red, made from imported Korean textured nida with a pleated waist and pearl detail. Bold and festive for weddings, Eid and parties.",
       "f" : [
         "Pearl work kaftan style",
         "Fabric: imported Korean textured nida",
-        "Colour: red",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "party-wear-blood-red-abaya",
@@ -474,7 +499,6 @@
       "f" : [
         "Pearl work kaftan style",
         "Fabric: imported Korean textured nida",
-        "Colour: a soft tea pink",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "pearl-work-kaftan-abaya",
@@ -605,7 +629,6 @@
       "f" : [
         "Pearl work kaftan style",
         "Fabric: imported Korean textured nida",
-        "Colour: Blue",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "pearl-work-kaftan-abaya-blue",
@@ -625,7 +648,6 @@
       "f" : [
         "Pearl work kaftan style",
         "Fabric: imported Korean textured nida",
-        "Colour: Brown",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "pearl-work-kaftan-abaya-brown",
@@ -645,7 +667,6 @@
       "f" : [
         "Front closed double layer abaya",
         "Fabric: silk and chiffon",
-        "Colour: Peach & White",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "double-layer-abaya-peach",
@@ -666,7 +687,6 @@
       "f" : [
         "Front closed double layer abaya",
         "Fabric: silk and chiffon",
-        "Colour: Light Violet & Silverish Purple",
         "Size: length 60, chest 25, sleeves 25"
       ],
       "id" : "double-layer-abaya-lilac",
@@ -683,12 +703,12 @@
     {
       "cat" : "embroidered",
       "color" : "Black",
-      "d" : "A classic black abaya with a buttoned neckline and wide cuffs embroidered with pastel thread flowers and pearl centres. Simple, graceful and easy to style.",
+      "d" : "A black front open, button down abaya in imported Korean nida, with colourful floral embroidery on the wide sleeves.",
       "f" : [
-        "Soft, opaque black fabric",
-        "Pastel floral embroidery with pearl centres on cuffs",
-        "Button detail at the neckline",
-        "Classic straight cut"
+        "Front open button down abaya",
+        "Embroidered sleeves",
+        "Fabric: imported Korean nida",
+        "Size: length 58, sleeves 23, chest 25"
       ],
       "id" : "black-floral-embroidered-abaya",
       "img" : [
@@ -696,7 +716,7 @@
         "black-floral-2.jpg",
         "black-floral-3.jpg"
       ],
-      "n" : "Floral Embroidered Cuff Abaya (Black)",
+      "n" : "Embroidered Sleeve Button Down Abaya (Black)",
       "o" : 0,
       "p" : 4999,
       "tag" : "New"
@@ -806,8 +826,7 @@
       "color" : "Skin",
       "d" : "Soft, stretchy full hand gloves in skin to complete your modest look.",
       "f" : [
-        "Full hand gloves",
-        "Colour: Skin"
+        "Full hand gloves"
       ],
       "id" : "hand-gloves-skin",
       "img" : [
@@ -823,8 +842,7 @@
       "color" : "Black",
       "d" : "Soft, stretchy full hand gloves in black to complete your modest look.",
       "f" : [
-        "Full hand gloves",
-        "Colour: Black"
+        "Full hand gloves"
       ],
       "id" : "hand-gloves-black",
       "img" : [
@@ -840,8 +858,7 @@
       "color" : "Skin & Black",
       "d" : "Sheer ankle stocking socks in skin with black detail, light and comfortable under any abaya.",
       "f" : [
-        "Ankle stocking socks",
-        "Colour: skin and black"
+        "Ankle stocking socks"
       ],
       "id" : "ankle-stocking-socks",
       "img" : [
@@ -858,8 +875,7 @@
       "d" : "A wheel of colourful large hijab pins to hold your hijab neatly in place.",
       "f" : [
         "Hijab pins",
-        "Size: large",
-        "Colour: colourful"
+        "Size: large"
       ],
       "id" : "hijab-pins-large",
       "img" : [
@@ -876,8 +892,7 @@
       "d" : "A wheel of colourful medium hijab pins to hold your hijab neatly in place.",
       "f" : [
         "Hijab pins",
-        "Size: medium",
-        "Colour: colourful"
+        "Size: medium"
       ],
       "id" : "hijab-pins-medium",
       "img" : [
@@ -894,8 +909,7 @@
       "d" : "A wheel of colourful small hijab pins to hold your hijab neatly in place.",
       "f" : [
         "Hijab pins",
-        "Size: small",
-        "Colour: colourful"
+        "Size: small"
       ],
       "id" : "hijab-pins-small",
       "img" : [
@@ -912,8 +926,7 @@
       "d" : "A set of colourful hijab pins in small, medium and large sizes.",
       "f" : [
         "Hijab pins set",
-        "Sizes: small, medium and large",
-        "Colour: colourful"
+        "Sizes: small, medium and large"
       ],
       "id" : "hijab-pins-set",
       "img" : [
@@ -929,8 +942,7 @@
       "color" : "Black",
       "d" : "A soft, breathable naqab in black, comfortable to wear all day.",
       "f" : [
-        "Naqab",
-        "Colour: Black"
+        "Naqab"
       ],
       "id" : "naqab-black",
       "img" : [
@@ -946,8 +958,7 @@
       "color" : "Skin",
       "d" : "A soft, breathable naqab in skin, comfortable to wear all day.",
       "f" : [
-        "Naqab",
-        "Colour: Skin"
+        "Naqab"
       ],
       "id" : "naqab-skin",
       "img" : [
@@ -963,8 +974,7 @@
       "color" : "Skin",
       "d" : "Soft thumb socks in skin, easy to wear with sandals and for prayer.",
       "f" : [
-        "Thumb socks",
-        "Colour: Skin"
+        "Thumb socks"
       ],
       "id" : "thumb-socks-skin",
       "img" : [
@@ -980,8 +990,7 @@
       "color" : "Black",
       "d" : "Soft thumb socks in black, easy to wear with sandals and for prayer.",
       "f" : [
-        "Thumb socks",
-        "Colour: Black"
+        "Thumb socks"
       ],
       "id" : "thumb-socks-black",
       "img" : [
@@ -998,8 +1007,7 @@
       "d" : "A soft cotton jersey hijab cap in pink that keeps your hijab in place.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft cotton jersey",
-        "Colour: Pink"
+        "Fabric: soft cotton jersey"
       ],
       "id" : "hijab-cap-jersey-pink",
       "img" : [
@@ -1016,8 +1024,7 @@
       "d" : "A soft cotton jersey hijab cap in light pink that keeps your hijab in place.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft cotton jersey",
-        "Colour: Light Pink"
+        "Fabric: soft cotton jersey"
       ],
       "id" : "hijab-cap-jersey-lightpink",
       "img" : [
@@ -1034,8 +1041,7 @@
       "d" : "A soft cotton jersey hijab cap in grey that keeps your hijab in place.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft cotton jersey",
-        "Colour: Grey"
+        "Fabric: soft cotton jersey"
       ],
       "id" : "hijab-cap-jersey-grey",
       "img" : [
@@ -1052,8 +1058,7 @@
       "d" : "A soft cotton jersey hijab cap in dark brown that keeps your hijab in place.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft cotton jersey",
-        "Colour: Dark Brown"
+        "Fabric: soft cotton jersey"
       ],
       "id" : "hijab-cap-jersey-brown",
       "img" : [
@@ -1070,8 +1075,7 @@
       "d" : "A soft cotton jersey hijab cap in maroon that keeps your hijab in place.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft cotton jersey",
-        "Colour: Maroon"
+        "Fabric: soft cotton jersey"
       ],
       "id" : "hijab-cap-jersey-maroon",
       "img" : [
@@ -1088,8 +1092,7 @@
       "d" : "A light, breathable soft net hijab cap in pink.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft net",
-        "Colour: Pink"
+        "Fabric: soft net"
       ],
       "id" : "hijab-cap-net-pink",
       "img" : [
@@ -1106,8 +1109,7 @@
       "d" : "A light, breathable soft net hijab cap in dark blue.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft net",
-        "Colour: Dark Blue"
+        "Fabric: soft net"
       ],
       "id" : "hijab-cap-net-blue",
       "img" : [
@@ -1124,8 +1126,7 @@
       "d" : "A light, breathable soft net hijab cap in skin.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft net",
-        "Colour: Skin"
+        "Fabric: soft net"
       ],
       "id" : "hijab-cap-net-skin",
       "img" : [
@@ -1142,8 +1143,7 @@
       "d" : "A light, breathable soft net hijab cap in black.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft net",
-        "Colour: Black"
+        "Fabric: soft net"
       ],
       "id" : "hijab-cap-net-black",
       "img" : [
@@ -1160,8 +1160,7 @@
       "d" : "A light, breathable soft net hijab cap in white.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft net",
-        "Colour: White"
+        "Fabric: soft net"
       ],
       "id" : "hijab-cap-net-white",
       "img" : [
@@ -1178,8 +1177,7 @@
       "d" : "A light, breathable soft net hijab cap in grey.",
       "f" : [
         "Hijab cap",
-        "Fabric: soft net",
-        "Colour: Grey"
+        "Fabric: soft net"
       ],
       "id" : "hijab-cap-net-grey",
       "img" : [
@@ -1213,7 +1211,6 @@
       "f" : [
         "One piece prayer dress with attached hood",
         "Fabric: linen",
-        "Colour: Light Pink",
         "Elasticated cuffs"
       ],
       "id" : "prayer-dress-lightpink",
@@ -1222,7 +1219,7 @@
       ],
       "n" : "One Piece Prayer Dress (Light Pink)",
       "o" : 0,
-      "p" : 3500,
+      "p" : 2500,
       "tag" : "New"
     },
     {
@@ -1232,7 +1229,6 @@
       "f" : [
         "One piece prayer dress with attached hood",
         "Fabric: linen",
-        "Colour: Grey",
         "Elasticated cuffs"
       ],
       "id" : "prayer-dress-grey",
@@ -1241,7 +1237,7 @@
       ],
       "n" : "One Piece Prayer Dress (Grey)",
       "o" : 0,
-      "p" : 3500,
+      "p" : 2500,
       "tag" : "New"
     },
     {
@@ -1251,7 +1247,6 @@
       "f" : [
         "One piece prayer dress with attached hood",
         "Fabric: linen",
-        "Colour: Light Blue",
         "Elasticated cuffs"
       ],
       "id" : "prayer-dress-lightblue",
@@ -1260,7 +1255,7 @@
       ],
       "n" : "One Piece Prayer Dress (Light Blue)",
       "o" : 0,
-      "p" : 3500,
+      "p" : 2500,
       "tag" : "New"
     },
     {
@@ -1270,7 +1265,6 @@
       "f" : [
         "One piece prayer dress with attached hood",
         "Fabric: linen",
-        "Colour: Light Brown",
         "Elasticated cuffs"
       ],
       "id" : "prayer-dress-lightbrown",
@@ -1279,7 +1273,7 @@
       ],
       "n" : "One Piece Prayer Dress (Light Brown)",
       "o" : 0,
-      "p" : 3500,
+      "p" : 2500,
       "tag" : "New"
     },
     {
@@ -1289,7 +1283,6 @@
       "f" : [
         "One piece prayer dress with attached hood",
         "Fabric: linen",
-        "Colour: Black",
         "Elasticated cuffs"
       ],
       "id" : "prayer-dress-black",
@@ -1298,7 +1291,7 @@
       ],
       "n" : "One Piece Prayer Dress (Black)",
       "o" : 0,
-      "p" : 3500,
+      "p" : 2500,
       "tag" : "New"
     }
   ],

@@ -438,7 +438,6 @@ for my $p (@prods) {
         <h1>$n</h1>
         <div class="price big">$old@{[ money($p->{p}) ]}</div>
         <p class="desc">@{[ esc($p->{d}) ]}</p>
-        <div class="meta"><span>Colour: <b>@{[ esc($p->{color}) ]}</b></span><span>Category: <b>$c->{name}</b></span></div>
         <div class="lbl">Quantity</div>
         <div class="qty big"><button id="qm" aria-label="Decrease">&minus;</button><span id="qv">1</span><button id="qp" aria-label="Increase">+</button></div>
         <div class="actions">
