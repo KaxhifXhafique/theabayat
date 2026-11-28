@@ -161,8 +161,8 @@ sub foot {
           <li><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0114-5M20 12a8 8 0 01-14 5"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>Easy exchange in 3 days</li>
         </ul>
       </div>
-      <div class="fcard"><h4>Customer care</h4><ul><li><a data-wa target="_blank" rel="noopener">Return &amp; exchange</a></li><li><a data-wa target="_blank" rel="noopener">Size guide</a></li><li><a data-wa target="_blank" rel="noopener">Contact us</a></li></ul></div>
-      <div class="fcard">
+      <div class="fplain"><h4>Customer care</h4><ul><li><a data-wa target="_blank" rel="noopener">Return &amp; exchange</a></li><li><a data-wa target="_blank" rel="noopener">Size guide</a></li><li><a data-wa target="_blank" rel="noopener">Contact us</a></li></ul></div>
+      <div class="fplain">
         <h4>Sign up for our newsletter</h4>
         <p class="fnote">New arrivals and offers, straight to your inbox.</p>
         <form class="nl" onsubmit="event.preventDefault();toast('Thank you for subscribing');this.reset()">
