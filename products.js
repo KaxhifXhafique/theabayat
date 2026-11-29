@@ -80,30 +80,6 @@ const PRODUCTS = [
    },
    {
       "cat" : "casual",
-      "id" : "straight-piping-abaya-stroller-fawn",
-      "img" : [
-         "images/products/piping-fawn-1.jpg",
-         "images/products/piping-fawn-2.jpg",
-         "images/products/piping-fawn-3.jpg"
-      ],
-      "n" : "Straight Piping Abaya with Stroller (Fawn & Mint Green)",
-      "p" : 5999,
-      "url" : "abayas/straight-piping-abaya-stroller-fawn/"
-   },
-   {
-      "cat" : "casual",
-      "id" : "straight-piping-abaya-stroller-mint",
-      "img" : [
-         "images/products/piping-mint-1.jpg",
-         "images/products/piping-mint-2.jpg",
-         "images/products/piping-mint-3.jpg"
-      ],
-      "n" : "Straight Piping Abaya with Stroller (Mint Green & Fawn)",
-      "p" : 5999,
-      "url" : "abayas/straight-piping-abaya-stroller-mint/"
-   },
-   {
-      "cat" : "party",
       "id" : "blue-checked-button-down-abaya",
       "img" : [
          "images/products/blue-check-1.jpg",
@@ -114,7 +90,7 @@ const PRODUCTS = [
       "url" : "abayas/blue-checked-button-down-abaya/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "pink-striped-button-down-abaya",
       "img" : [
          "images/products/pink-stripe-1.jpg",
@@ -125,7 +101,7 @@ const PRODUCTS = [
       "url" : "abayas/pink-striped-button-down-abaya/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "coffee-brown-straight-lace-abaya",
       "img" : [
          "images/products/coffee-brown-3.jpg",
@@ -137,7 +113,7 @@ const PRODUCTS = [
       "url" : "abayas/coffee-brown-straight-lace-abaya/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "imported-textured-korean-nida",
       "img" : [
          "images/products/textured-nida-1.jpg",
@@ -149,7 +125,7 @@ const PRODUCTS = [
       "url" : "abayas/imported-textured-korean-nida/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "printed-button-down-abaya-black",
       "img" : [
          "images/products/printed-black-1.jpg",
@@ -160,7 +136,7 @@ const PRODUCTS = [
       "url" : "abayas/printed-button-down-abaya-black/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "printed-button-down-abaya-pink",
       "img" : [
          "images/products/printed-pink-1.jpg",
@@ -171,7 +147,7 @@ const PRODUCTS = [
       "url" : "abayas/printed-button-down-abaya-pink/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "printed-button-down-abaya-blue",
       "img" : [
          "images/products/printed-blue-1.jpg",
@@ -182,7 +158,7 @@ const PRODUCTS = [
       "url" : "abayas/printed-button-down-abaya-blue/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "printed-button-down-abaya-cream",
       "img" : [
          "images/products/printed-cream-1.jpg",
@@ -193,7 +169,7 @@ const PRODUCTS = [
       "url" : "abayas/printed-button-down-abaya-cream/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "butterfly-abaya-black-pink",
       "img" : [
          "images/products/butterfly-black-pink-1.jpg"
@@ -203,7 +179,7 @@ const PRODUCTS = [
       "url" : "abayas/butterfly-abaya-black-pink/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "printed-button-down-abaya-black-white",
       "img" : [
          "images/products/printed-blackwhite-1.jpg",
@@ -214,7 +190,7 @@ const PRODUCTS = [
       "url" : "abayas/printed-button-down-abaya-black-white/"
    },
    {
-      "cat" : "party",
+      "cat" : "casual",
       "id" : "butterfly-abaya-black-stroller-berry",
       "img" : [
          "images/products/butterfly-berry-1.jpg",

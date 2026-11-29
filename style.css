@@ -140,8 +140,8 @@ header{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1p
 .about p a{text-decoration:underline;color:var(--ink)}
 
 /* footer */
-footer{background:var(--sage);padding:32px 0 14px;font-size:13px}
-.fbrand{text-align:center;margin-bottom:20px}
+footer{background:var(--sage);padding:48px 0 18px;font-size:13px}
+.fbrand{text-align:center;margin-bottom:30px}
 .fbrand b{display:block;font-family:var(--script);font-size:50px;font-weight:400;line-height:1}
 .fbrand p{font-size:13px;margin-top:4px}
 .faq .qa{max-width:820px;margin:0 auto 10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:0 18px}
@@ -151,29 +151,14 @@ footer{background:var(--sage);padding:32px 0 14px;font-size:13px}
 .faq .qa[open] summary::after{content:"\2212"}
 .faq .qa p{font-size:14px;color:var(--muted);padding:0 0 16px}
 .fbrand span{font-family:var(--hand);font-size:22px}
-.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
 footer h4{font-size:14px;font-weight:700;margin-bottom:10px}
 footer li{list-style:none;margin-bottom:8px}
 footer li a:hover{text-decoration:underline}
-.fcard{background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.6);border-radius:14px;padding:20px 22px}
-.fcard h4{font-size:15px;padding-bottom:10px;margin-bottom:14px;border-bottom:1px dashed var(--twine)}
-.fwa{display:flex;align-items:center;gap:12px;background:#1f8a4c;color:#fff;border-radius:12px;padding:11px 14px;margin-bottom:14px;transition:background .2s}
-.fwa{animation:waPulse 1.6s ease-in-out infinite}
-@keyframes waPulse{0%,100%{box-shadow:0 0 0 0 rgba(31,138,76,.6);transform:scale(1)}50%{box-shadow:0 0 0 10px rgba(31,138,76,0);transform:scale(1.03)}}
-.fwa:hover{animation-play-state:paused}
-.fplain{padding:20px 0}
-.fplain h4{font-size:15px;margin-bottom:12px}
-.fwa:hover{background:#176b3b}
-.fwa svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
-.fwa span{font-size:17px;font-weight:700;line-height:1.2}
-.fwa small{display:block;font-size:11px;font-weight:500;opacity:.85;letter-spacing:.3px}
-.fperks li{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.fperks svg{width:30px;height:30px;flex:none;padding:6px;border-radius:50%;background:#fff;fill:none;stroke:var(--leaf);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.fnote{font-size:13px;margin:-4px 0 12px}
 .nl{display:flex}
 .nl input{flex:1;padding:12px;border:1px solid var(--leaf);border-radius:6px 0 0 6px;font:inherit;min-width:0}
 .nl button{background:var(--leaf);color:#fff;padding:0 18px;font-size:11px;font-weight:700;letter-spacing:1px;border-radius:0 6px 6px 0}
-.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:12px;border-top:1px solid rgba(28,27,26,.25)}
+.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:34px;padding-top:16px;border-top:1px solid rgba(28,27,26,.25)}
 
 /* cart drawer + checkout */
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:90}
@@ -270,7 +255,7 @@ footer li a:hover{text-decoration:underline}
 .grid4,.grid5{grid-template-columns:repeat(3,1fr)}
 .pd{grid-template-columns:1fr;gap:24px}.pinfo{position:static}
 .about-in{grid-template-columns:1fr;gap:24px}.about img{max-width:420px;margin:0 auto}
-.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:last-child{grid-column:1/-1}}
+.fgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){
 .wrap{padding:0 14px}.sec{padding:36px 0}.cat-sec{padding-top:0}
 .title{font-size:22px}
@@ -286,5 +271,5 @@ footer li a:hover{text-decoration:underline}
 .cat-banner h1{font-size:24px;letter-spacing:1px}.cat-banner p{font-size:14px}.cat-banner .wrap{padding-bottom:22px}
 .ctile h3{font-size:11px;letter-spacing:.4px;margin-top:6px}.ctile .cnt{font-size:10px}
 .wa-float{right:14px;bottom:14px;height:46px;padding:0 16px 0 12px;font-size:14px}
-.fgrid{grid-template-columns:1fr;gap:12px}.fcard{padding:16px 18px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.fgrid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
