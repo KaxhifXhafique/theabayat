@@ -86,7 +86,7 @@ const PRODUCTS = [
          "images/products/blue-check-2.jpg"
       ],
       "n" : "Checked Button-Down Abaya (Denim Blue)",
-      "p" : 6999,
+      "p" : 3999,
       "url" : "abayas/blue-checked-button-down-abaya/"
    },
    {
@@ -97,7 +97,7 @@ const PRODUCTS = [
          "images/products/pink-stripe-2.jpg"
       ],
       "n" : "Striped Button-Down Abaya (Dusty Pink)",
-      "p" : 6999,
+      "p" : 3999,
       "url" : "abayas/pink-striped-button-down-abaya/"
    },
    {
