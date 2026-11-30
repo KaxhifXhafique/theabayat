@@ -147,14 +147,20 @@ HTML
 
 sub foot {
   my ($r) = @_;
-  my $catlinks = join '', map { qq{<li><a href="$r} . clink($_) . qq{">$_->{name}</a></li>} } @cats;
   return <<"HTML";
 <footer id="contact">
   <div class="wrap">
     <div class="fbrand"><b>Abayat</b><span>The Modest Edit</span><p>Where modesty meets elegance, and elegance meets you.</p></div>
     <div class="fgrid">
-      <div><h4>Order with us</h4><ul><li>WhatsApp: <a data-wa target="_blank" rel="noopener">$site{phone}</a></li><li>Cash on delivery</li><li>Delivery all over Pakistan</li></ul></div>
-      <div><h4>Shop</h4><ul>$catlinks<li><a href="${r}#all">All abayas</a></li></ul></div>
+      <div class="fcard">
+        <h4>Order with us</h4>
+        <a class="fwa" data-wa target="_blank" rel="noopener">$SVG_WA<span><small>Order on WhatsApp</small>$site{phone}</span></a>
+        <ul class="fperks">
+          <li><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>Cash on delivery</li>
+          <li><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>Delivery all over Pakistan</li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0114-5M20 12a8 8 0 01-14 5"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>Easy exchange in 3 days</li>
+        </ul>
+      </div>
       <div><h4>Customer care</h4><ul><li><a data-wa target="_blank" rel="noopener">Return &amp; exchange</a></li><li><a data-wa target="_blank" rel="noopener">Size guide</a></li><li><a data-wa target="_blank" rel="noopener">Contact us</a></li></ul></div>
       <div>
         <h4>Sign up for our newsletter</h4>
