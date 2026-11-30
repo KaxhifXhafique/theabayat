@@ -109,7 +109,7 @@ const PRODUCTS = [
          "images/products/coffee-brown-5.jpg"
       ],
       "n" : "Straight Lace Abaya (Coffee Brown)",
-      "p" : 6999,
+      "p" : 3999,
       "url" : "abayas/coffee-brown-straight-lace-abaya/"
    },
    {
