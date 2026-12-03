@@ -1205,6 +1205,96 @@
       "tag" : ""
     },
     {
+      "cat" : "shawls",
+      "color" : "Pink",
+      "d" : "A pink crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
+      "f" : [
+        "Mirror and embroidery work",
+        "Fabric: crinkle chiffon",
+        "Size: length 89 inches, width 52 inches"
+      ],
+      "id" : "mirror-embroidery-shawl-pink",
+      "img" : [
+        "shawl-mirror-pink.jpg"
+      ],
+      "n" : "Mirror & Embroidery Work Shawl (Pink)",
+      "o" : 0,
+      "p" : 2500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "shawls",
+      "color" : "Blue",
+      "d" : "A blue crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
+      "f" : [
+        "Mirror and embroidery work",
+        "Fabric: crinkle chiffon",
+        "Size: length 89 inches, width 52 inches"
+      ],
+      "id" : "mirror-embroidery-shawl-blue",
+      "img" : [
+        "shawl-mirror-blue.jpg"
+      ],
+      "n" : "Mirror & Embroidery Work Shawl (Blue)",
+      "o" : 0,
+      "p" : 2500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "shawls",
+      "color" : "Black",
+      "d" : "A black crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
+      "f" : [
+        "Mirror and embroidery work",
+        "Fabric: crinkle chiffon",
+        "Size: length 89 inches, width 52 inches"
+      ],
+      "id" : "mirror-embroidery-shawl-black",
+      "img" : [
+        "shawl-mirror-black.jpg"
+      ],
+      "n" : "Mirror & Embroidery Work Shawl (Black)",
+      "o" : 0,
+      "p" : 2500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "shawls",
+      "color" : "Off-White",
+      "d" : "An off-white linen shawl with colourful embroidery work, soft and warm for everyday wear.",
+      "f" : [
+        "Embroidery work",
+        "Fabric: linen",
+        "Size: length 89 inches, width 52 inches"
+      ],
+      "id" : "embroidered-linen-shawl-off-white",
+      "img" : [
+        "shawl-linen-offwhite.jpg"
+      ],
+      "n" : "Embroidered Linen Shawl (Off-White)",
+      "o" : 0,
+      "p" : 2500,
+      "tag" : "New"
+    },
+    {
+      "cat" : "shawls",
+      "color" : "Black",
+      "d" : "A black georgette shawl with a subtle print and light stone work for a soft shimmer.",
+      "f" : [
+        "Printed with light stone work",
+        "Fabric: georgette",
+        "Size: length 87 inches, width 73 inches"
+      ],
+      "id" : "printed-stone-work-shawl-black",
+      "img" : [
+        "shawl-printed-black.jpg"
+      ],
+      "n" : "Printed Stone Work Shawl (Black)",
+      "o" : 0,
+      "p" : 2500,
+      "tag" : "New"
+    },
+    {
       "cat" : "prayer",
       "color" : "Light Pink",
       "d" : "A one piece prayer dress in soft light pink linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",

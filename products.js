@@ -632,6 +632,56 @@ const PRODUCTS = [
       "url" : "abayas/hijab-tape/"
    },
    {
+      "cat" : "shawls",
+      "id" : "mirror-embroidery-shawl-pink",
+      "img" : [
+         "images/products/shawl-mirror-pink.jpg"
+      ],
+      "n" : "Mirror & Embroidery Work Shawl (Pink)",
+      "p" : 2500,
+      "url" : "abayas/mirror-embroidery-shawl-pink/"
+   },
+   {
+      "cat" : "shawls",
+      "id" : "mirror-embroidery-shawl-blue",
+      "img" : [
+         "images/products/shawl-mirror-blue.jpg"
+      ],
+      "n" : "Mirror & Embroidery Work Shawl (Blue)",
+      "p" : 2500,
+      "url" : "abayas/mirror-embroidery-shawl-blue/"
+   },
+   {
+      "cat" : "shawls",
+      "id" : "mirror-embroidery-shawl-black",
+      "img" : [
+         "images/products/shawl-mirror-black.jpg"
+      ],
+      "n" : "Mirror & Embroidery Work Shawl (Black)",
+      "p" : 2500,
+      "url" : "abayas/mirror-embroidery-shawl-black/"
+   },
+   {
+      "cat" : "shawls",
+      "id" : "embroidered-linen-shawl-off-white",
+      "img" : [
+         "images/products/shawl-linen-offwhite.jpg"
+      ],
+      "n" : "Embroidered Linen Shawl (Off-White)",
+      "p" : 2500,
+      "url" : "abayas/embroidered-linen-shawl-off-white/"
+   },
+   {
+      "cat" : "shawls",
+      "id" : "printed-stone-work-shawl-black",
+      "img" : [
+         "images/products/shawl-printed-black.jpg"
+      ],
+      "n" : "Printed Stone Work Shawl (Black)",
+      "p" : 2500,
+      "url" : "abayas/printed-stone-work-shawl-black/"
+   },
+   {
       "cat" : "prayer",
       "id" : "prayer-dress-lightpink",
       "img" : [
