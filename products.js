@@ -358,6 +358,17 @@ const PRODUCTS = [
       "url" : "abayas/embroidered-sleeve-button-down-abaya-black/"
    },
    {
+      "cat" : "tiedye",
+      "id" : "tie-dye-straight-abaya-brown",
+      "img" : [
+         "images/products/tiedye-brown-1.jpg",
+         "images/products/tiedye-brown-2.jpg"
+      ],
+      "n" : "Tie & Dye Straight Abaya with Inner (Brown)",
+      "p" : 6499,
+      "url" : "abayas/tie-dye-straight-abaya-brown/"
+   },
+   {
       "cat" : "formal",
       "id" : "half-zip-bow-abaya-navy",
       "img" : [
