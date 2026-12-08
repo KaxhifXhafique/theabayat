@@ -235,8 +235,9 @@ sub cat_tiles {
   join '', map {
     my $c = $_;
     my $count = cat_items($c);
-    my $pos = $c->{pos} // 'center top';
-    qq{<a class="ctile" href="$r} . clink($c) . qq{"><span class="win"><img src="$r} . cimg($c) . qq{" alt="$c->{name}" loading="lazy" width="600" height="750" style="object-position:$pos"></span>}
+    my $pos = $c->{tile} ? ($c->{tpos} // 'center top') : ($c->{pos} // 'center top');
+    my $timg = $c->{tile} ? "images/$c->{tile}" : cimg($c);
+    qq{<a class="ctile" href="$r} . clink($c) . qq{"><span class="win"><img src="$r$timg" alt="$c->{name}" loading="lazy" width="600" height="750" style="object-position:$pos"></span>}
     . qq{<h3>$c->{name}</h3><span class="cnt">@{[ $count ? "$count styles" : 'Coming soon' ]}</span></a>}
   } @cats;
 }
