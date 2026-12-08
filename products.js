@@ -369,6 +369,17 @@ const PRODUCTS = [
       "url" : "abayas/tie-dye-straight-abaya-brown/"
    },
    {
+      "cat" : "tiedye",
+      "id" : "tie-dye-straight-abaya-pink",
+      "img" : [
+         "images/products/tiedye-pink-1.jpg",
+         "images/products/tiedye-pink-2.jpg"
+      ],
+      "n" : "Tie & Dye Straight Abaya with Inner (Pink)",
+      "p" : 6499,
+      "url" : "abayas/tie-dye-straight-abaya-pink/"
+   },
+   {
       "cat" : "formal",
       "id" : "half-zip-bow-abaya-navy",
       "img" : [
