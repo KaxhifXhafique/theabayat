@@ -660,6 +660,196 @@ const PRODUCTS = [
       "url" : "abayas/naqab-skin/"
    },
    {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-georgette-black",
+      "img" : [
+         "images/products/hijab-naqab-georgette-black.jpg"
+      ],
+      "n" : "Hijab with Naqab, Georgette Chiffon (Black)",
+      "p" : 1200,
+      "url" : "abayas/hijab-with-naqab-georgette-black/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-georgette-white",
+      "img" : [
+         "images/products/hijab-naqab-georgette-white.jpg"
+      ],
+      "n" : "Hijab with Naqab, Georgette Chiffon (White)",
+      "p" : 1200,
+      "url" : "abayas/hijab-with-naqab-georgette-white/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-georgette-pink",
+      "img" : [
+         "images/products/hijab-naqab-georgette-pink.jpg"
+      ],
+      "n" : "Hijab with Naqab, Georgette Chiffon (Pink)",
+      "p" : 1200,
+      "url" : "abayas/hijab-with-naqab-georgette-pink/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-georgette-blue",
+      "img" : [
+         "images/products/hijab-naqab-georgette-blue.jpg"
+      ],
+      "n" : "Hijab with Naqab, Georgette Chiffon (Blue)",
+      "p" : 1200,
+      "url" : "abayas/hijab-with-naqab-georgette-blue/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-georgette-fawn",
+      "img" : [
+         "images/products/hijab-naqab-georgette-fawn.jpg"
+      ],
+      "n" : "Hijab with Naqab, Georgette Chiffon (Fawn)",
+      "p" : 1200,
+      "url" : "abayas/hijab-with-naqab-georgette-fawn/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-georgette-brown",
+      "img" : [
+         "images/products/hijab-naqab-georgette-brown.jpg"
+      ],
+      "n" : "Hijab with Naqab, Georgette Chiffon (Brown)",
+      "p" : 1200,
+      "url" : "abayas/hijab-with-naqab-georgette-brown/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-crinkle-blue",
+      "img" : [
+         "images/products/hijab-naqab-crinkle-blue.jpg"
+      ],
+      "n" : "Hijab with Naqab, Crinkle Chiffon (Blue)",
+      "p" : 1800,
+      "url" : "abayas/hijab-with-naqab-crinkle-blue/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-crinkle-black",
+      "img" : [
+         "images/products/hijab-naqab-crinkle-black.jpg"
+      ],
+      "n" : "Hijab with Naqab, Crinkle Chiffon (Black)",
+      "p" : 1800,
+      "url" : "abayas/hijab-with-naqab-crinkle-black/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-crinkle-fawn",
+      "img" : [
+         "images/products/hijab-naqab-crinkle-fawn.jpg"
+      ],
+      "n" : "Hijab with Naqab, Crinkle Chiffon (Fawn)",
+      "p" : 1800,
+      "url" : "abayas/hijab-with-naqab-crinkle-fawn/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-crinkle-pink",
+      "img" : [
+         "images/products/hijab-naqab-crinkle-pink.jpg"
+      ],
+      "n" : "Hijab with Naqab, Crinkle Chiffon (Pink)",
+      "p" : 1800,
+      "url" : "abayas/hijab-with-naqab-crinkle-pink/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-crinkle-brown",
+      "img" : [
+         "images/products/hijab-naqab-crinkle-brown.jpg"
+      ],
+      "n" : "Hijab with Naqab, Crinkle Chiffon (Brown)",
+      "p" : 1800,
+      "url" : "abayas/hijab-with-naqab-crinkle-brown/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-crinkle-green",
+      "img" : [
+         "images/products/hijab-naqab-crinkle-green.jpg"
+      ],
+      "n" : "Hijab with Naqab, Crinkle Chiffon (Green)",
+      "p" : 1800,
+      "url" : "abayas/hijab-with-naqab-crinkle-green/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-crinkle-white",
+      "img" : [
+         "images/products/hijab-naqab-crinkle-white.jpg"
+      ],
+      "n" : "Hijab with Naqab, Crinkle Chiffon (White)",
+      "p" : 1800,
+      "url" : "abayas/hijab-with-naqab-crinkle-white/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-satin-fawn",
+      "img" : [
+         "images/products/hijab-naqab-satin-fawn.jpg"
+      ],
+      "n" : "Hijab with Naqab, Satin Silk (Fawn)",
+      "p" : 1500,
+      "url" : "abayas/hijab-with-naqab-satin-fawn/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-satin-brown",
+      "img" : [
+         "images/products/hijab-naqab-satin-brown.jpg"
+      ],
+      "n" : "Hijab with Naqab, Satin Silk (Brown)",
+      "p" : 1500,
+      "url" : "abayas/hijab-with-naqab-satin-brown/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-satin-pink",
+      "img" : [
+         "images/products/hijab-naqab-satin-pink.jpg"
+      ],
+      "n" : "Hijab with Naqab, Satin Silk (Pink)",
+      "p" : 1500,
+      "url" : "abayas/hijab-with-naqab-satin-pink/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-satin-black",
+      "img" : [
+         "images/products/hijab-naqab-satin-black.jpg"
+      ],
+      "n" : "Hijab with Naqab, Satin Silk (Black)",
+      "p" : 1500,
+      "url" : "abayas/hijab-with-naqab-satin-black/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-satin-white",
+      "img" : [
+         "images/products/hijab-naqab-satin-white.jpg"
+      ],
+      "n" : "Hijab with Naqab, Satin Silk (White)",
+      "p" : 1500,
+      "url" : "abayas/hijab-with-naqab-satin-white/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "hijab-with-naqab-satin-blue",
+      "img" : [
+         "images/products/hijab-naqab-satin-blue.jpg"
+      ],
+      "n" : "Hijab with Naqab, Satin Silk (Blue)",
+      "p" : 1500,
+      "url" : "abayas/hijab-with-naqab-satin-blue/"
+   },
+   {
       "cat" : "accessories",
       "id" : "thumb-socks-skin",
       "img" : [
