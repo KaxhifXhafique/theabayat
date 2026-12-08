@@ -201,6 +201,66 @@ const PRODUCTS = [
       "url" : "abayas/butterfly-abaya-black-stroller-berry/"
    },
    {
+      "cat" : "casual",
+      "id" : "butterfly-abaya-mauve-brown",
+      "img" : [
+         "images/products/butterfly-mauve-brown-1.jpg"
+      ],
+      "n" : "Butterfly Style Abaya (Mauve Brown)",
+      "p" : 5999,
+      "url" : "abayas/butterfly-abaya-mauve-brown/"
+   },
+   {
+      "cat" : "casual",
+      "id" : "straight-abaya-beige-brown",
+      "img" : [
+         "images/products/straight-beige-brown-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Brown)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-brown/"
+   },
+   {
+      "cat" : "casual",
+      "id" : "straight-abaya-beige-black",
+      "img" : [
+         "images/products/straight-beige-black-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Black)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-black/"
+   },
+   {
+      "cat" : "casual",
+      "id" : "straight-abaya-beige-grey",
+      "img" : [
+         "images/products/straight-beige-grey-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Grey)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-grey/"
+   },
+   {
+      "cat" : "casual",
+      "id" : "straight-abaya-beige-blue",
+      "img" : [
+         "images/products/straight-beige-blue-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Blue)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-blue/"
+   },
+   {
+      "cat" : "casual",
+      "id" : "straight-abaya-beige-pink",
+      "img" : [
+         "images/products/straight-beige-pink-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Pink)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-pink/"
+   },
+   {
       "cat" : "party",
       "id" : "party-wear-blood-red-abaya",
       "img" : [
@@ -472,7 +532,7 @@ const PRODUCTS = [
       "url" : "abayas/hijab-pins-set/"
    },
    {
-      "cat" : "accessories",
+      "cat" : "hijab",
       "id" : "naqab-black",
       "img" : [
          "images/products/naqab-black.jpg"
@@ -482,7 +542,7 @@ const PRODUCTS = [
       "url" : "abayas/naqab-black/"
    },
    {
-      "cat" : "accessories",
+      "cat" : "hijab",
       "id" : "naqab-skin",
       "img" : [
          "images/products/naqab-skin.jpg"
