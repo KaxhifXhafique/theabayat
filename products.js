@@ -462,6 +462,72 @@ const PRODUCTS = [
       "url" : "abayas/straight-abaya-beige-pink/"
    },
    {
+      "cat" : "formal",
+      "id" : "straight-crepe-abaya-black",
+      "img" : [
+         "images/products/crepe-black-1.jpg",
+         "images/products/crepe-black-2.jpg"
+      ],
+      "n" : "Straight Crepe Abaya (Black)",
+      "p" : 5999,
+      "url" : "abayas/straight-crepe-abaya-black/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-coat-style-abaya-grey",
+      "img" : [
+         "images/products/crepe-grey-1.jpg",
+         "images/products/crepe-grey-2.jpg"
+      ],
+      "n" : "Straight Coat Style Abaya (Grey)",
+      "p" : 5999,
+      "url" : "abayas/straight-coat-style-abaya-grey/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-crepe-abaya-brown",
+      "img" : [
+         "images/products/crepe-brown-1.jpg",
+         "images/products/crepe-brown-2.jpg"
+      ],
+      "n" : "Straight Crepe Abaya (Brown)",
+      "p" : 5999,
+      "url" : "abayas/straight-crepe-abaya-brown/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-crepe-abaya-green",
+      "img" : [
+         "images/products/crepe-green-1.jpg",
+         "images/products/crepe-green-2.jpg"
+      ],
+      "n" : "Straight Crepe Abaya (Green)",
+      "p" : 5999,
+      "url" : "abayas/straight-crepe-abaya-green/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-crepe-abaya-blue",
+      "img" : [
+         "images/products/crepe-blue-1.jpg",
+         "images/products/crepe-blue-2.jpg"
+      ],
+      "n" : "Straight Crepe Abaya (Blue)",
+      "p" : 5999,
+      "url" : "abayas/straight-crepe-abaya-blue/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-crepe-abaya-beige",
+      "img" : [
+         "images/products/crepe-beige-1.jpg",
+         "images/products/crepe-beige-2.jpg"
+      ],
+      "n" : "Straight Crepe Abaya (Beige)",
+      "p" : 5999,
+      "url" : "abayas/straight-crepe-abaya-beige/"
+   },
+   {
       "cat" : "accessories",
       "id" : "hand-gloves-skin",
       "img" : [
