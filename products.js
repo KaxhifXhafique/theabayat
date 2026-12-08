@@ -201,66 +201,6 @@ const PRODUCTS = [
       "url" : "abayas/butterfly-abaya-black-stroller-berry/"
    },
    {
-      "cat" : "casual",
-      "id" : "butterfly-abaya-mauve-brown",
-      "img" : [
-         "images/products/butterfly-mauve-brown-1.jpg"
-      ],
-      "n" : "Butterfly Style Abaya (Mauve Brown)",
-      "p" : 5999,
-      "url" : "abayas/butterfly-abaya-mauve-brown/"
-   },
-   {
-      "cat" : "casual",
-      "id" : "straight-abaya-beige-brown",
-      "img" : [
-         "images/products/straight-beige-brown-1.jpg"
-      ],
-      "n" : "Straight Abaya (Beige & Brown)",
-      "p" : 3999,
-      "url" : "abayas/straight-abaya-beige-brown/"
-   },
-   {
-      "cat" : "casual",
-      "id" : "straight-abaya-beige-black",
-      "img" : [
-         "images/products/straight-beige-black-1.jpg"
-      ],
-      "n" : "Straight Abaya (Beige & Black)",
-      "p" : 3999,
-      "url" : "abayas/straight-abaya-beige-black/"
-   },
-   {
-      "cat" : "casual",
-      "id" : "straight-abaya-beige-grey",
-      "img" : [
-         "images/products/straight-beige-grey-1.jpg"
-      ],
-      "n" : "Straight Abaya (Beige & Grey)",
-      "p" : 3999,
-      "url" : "abayas/straight-abaya-beige-grey/"
-   },
-   {
-      "cat" : "casual",
-      "id" : "straight-abaya-beige-blue",
-      "img" : [
-         "images/products/straight-beige-blue-1.jpg"
-      ],
-      "n" : "Straight Abaya (Beige & Blue)",
-      "p" : 3999,
-      "url" : "abayas/straight-abaya-beige-blue/"
-   },
-   {
-      "cat" : "casual",
-      "id" : "straight-abaya-beige-pink",
-      "img" : [
-         "images/products/straight-beige-pink-1.jpg"
-      ],
-      "n" : "Straight Abaya (Beige & Pink)",
-      "p" : 3999,
-      "url" : "abayas/straight-abaya-beige-pink/"
-   },
-   {
       "cat" : "party",
       "id" : "party-wear-blood-red-abaya",
       "img" : [
@@ -460,6 +400,66 @@ const PRODUCTS = [
       "n" : "Half Zip Bow Abaya With Pockets (Dark Maroon)",
       "p" : 4999,
       "url" : "abayas/half-zip-bow-abaya-maroon/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "butterfly-abaya-mauve-brown",
+      "img" : [
+         "images/products/butterfly-mauve-brown-1.jpg"
+      ],
+      "n" : "Butterfly Style Abaya (Mauve Brown)",
+      "p" : 5999,
+      "url" : "abayas/butterfly-abaya-mauve-brown/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-abaya-beige-brown",
+      "img" : [
+         "images/products/straight-beige-brown-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Brown)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-brown/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-abaya-beige-black",
+      "img" : [
+         "images/products/straight-beige-black-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Black)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-black/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-abaya-beige-grey",
+      "img" : [
+         "images/products/straight-beige-grey-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Grey)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-grey/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-abaya-beige-blue",
+      "img" : [
+         "images/products/straight-beige-blue-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Blue)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-blue/"
+   },
+   {
+      "cat" : "formal",
+      "id" : "straight-abaya-beige-pink",
+      "img" : [
+         "images/products/straight-beige-pink-1.jpg"
+      ],
+      "n" : "Straight Abaya (Beige & Pink)",
+      "p" : 3999,
+      "url" : "abayas/straight-abaya-beige-pink/"
    },
    {
       "cat" : "accessories",
