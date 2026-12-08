@@ -620,6 +620,26 @@ const PRODUCTS = [
       "url" : "abayas/hijab-pins-set/"
    },
    {
+      "cat" : "accessories",
+      "id" : "hijab-magnets-metallic",
+      "img" : [
+         "images/products/hijab-magnets-4.jpg"
+      ],
+      "n" : "Hijab Magnets (Metallic, Set of 4)",
+      "p" : 500,
+      "url" : "abayas/hijab-magnets-metallic/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "hijab-magnets-multicolor",
+      "img" : [
+         "images/products/hijab-magnets-12.jpg"
+      ],
+      "n" : "Hijab Magnets (Multicolor, Set of 12)",
+      "p" : 1000,
+      "url" : "abayas/hijab-magnets-multicolor/"
+   },
+   {
       "cat" : "hijab",
       "id" : "naqab-black",
       "img" : [
