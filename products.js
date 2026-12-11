@@ -201,6 +201,16 @@ const PRODUCTS = [
       "url" : "abayas/butterfly-abaya-black-stroller-berry/"
    },
    {
+      "cat" : "casual",
+      "id" : "butterfly-abaya-mauve-brown",
+      "img" : [
+         "images/products/butterfly-mauve-brown-1.jpg"
+      ],
+      "n" : "Butterfly Style Abaya (Mauve Brown)",
+      "p" : 5999,
+      "url" : "abayas/butterfly-abaya-mauve-brown/"
+   },
+   {
       "cat" : "party",
       "id" : "party-wear-blood-red-abaya",
       "img" : [
@@ -422,16 +432,6 @@ const PRODUCTS = [
       "n" : "Half Zip Bow Abaya With Pockets (Dark Maroon)",
       "p" : 4999,
       "url" : "abayas/half-zip-bow-abaya-maroon/"
-   },
-   {
-      "cat" : "formal",
-      "id" : "butterfly-abaya-mauve-brown",
-      "img" : [
-         "images/products/butterfly-mauve-brown-1.jpg"
-      ],
-      "n" : "Butterfly Style Abaya (Mauve Brown)",
-      "p" : 5999,
-      "url" : "abayas/butterfly-abaya-mauve-brown/"
    },
    {
       "cat" : "formal",
@@ -848,6 +848,73 @@ const PRODUCTS = [
       "n" : "Hijab with Naqab, Satin Silk (Blue)",
       "p" : 1500,
       "url" : "abayas/hijab-with-naqab-satin-blue/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "printed-face-mask-pink",
+      "img" : [
+         "images/products/mask-printed-pink.jpg"
+      ],
+      "n" : "Printed Face Mask (Pink)",
+      "p" : 250,
+      "url" : "abayas/printed-face-mask-pink/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "printed-face-mask-black",
+      "img" : [
+         "images/products/mask-printed-black.jpg"
+      ],
+      "n" : "Printed Face Mask (Black)",
+      "p" : 250,
+      "url" : "abayas/printed-face-mask-black/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "printed-lawn-face-mask",
+      "img" : [
+         "images/products/mask-lawn-1.jpg",
+         "images/products/mask-lawn-2.jpg",
+         "images/products/mask-lawn-3.jpg",
+         "images/products/mask-lawn-4.jpg",
+         "images/products/mask-lawn-5.jpg",
+         "images/products/mask-lawn-6.jpg",
+         "images/products/mask-lawn-7.jpg",
+         "images/products/mask-lawn-8.jpg"
+      ],
+      "n" : "Printed Lawn Face Mask (Assorted Designs)",
+      "p" : 250,
+      "url" : "abayas/printed-lawn-face-mask/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "printed-face-mask-pack-5-bold",
+      "img" : [
+         "images/products/mask-pack5-bold.jpg"
+      ],
+      "n" : "Printed Face Mask, Pack of 5 (Bold Prints)",
+      "p" : 1100,
+      "url" : "abayas/printed-face-mask-pack-5-bold/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "printed-face-mask-pack-5-pastel",
+      "img" : [
+         "images/products/mask-pack5-pastel.jpg"
+      ],
+      "n" : "Printed Face Mask, Pack of 5 (Pastel Prints)",
+      "p" : 1100,
+      "url" : "abayas/printed-face-mask-pack-5-pastel/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "plain-face-mask-pack-5",
+      "img" : [
+         "images/products/mask-pack5-plain.jpg"
+      ],
+      "n" : "Plain Face Mask, Pack of 5",
+      "p" : 1100,
+      "url" : "abayas/plain-face-mask-pack-5/"
    },
    {
       "cat" : "accessories",
