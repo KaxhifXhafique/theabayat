@@ -99,6 +99,96 @@ const PRODUCTS = [
       "url" : "abayas/plain-front-open-abaya-lightbrown/"
    },
    {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-purple",
+      "img" : [
+         "images/products/closed-straight-purple.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Purple)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-purple/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-grey",
+      "img" : [
+         "images/products/closed-straight-grey.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Grey)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-grey/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-yellow",
+      "img" : [
+         "images/products/closed-straight-yellow.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Yellow)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-yellow/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-red",
+      "img" : [
+         "images/products/closed-straight-red.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Red)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-red/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-brown",
+      "img" : [
+         "images/products/closed-straight-brown.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Brown)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-brown/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-pink",
+      "img" : [
+         "images/products/closed-straight-pink.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Pink)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-pink/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-green",
+      "img" : [
+         "images/products/closed-straight-green.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Green)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-green/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-blue",
+      "img" : [
+         "images/products/closed-straight-blue.jpg"
+      ],
+      "n" : "Closed Straight Abaya (Blue)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-blue/"
+   },
+   {
+      "cat" : "simple",
+      "id" : "closed-straight-abaya-white",
+      "img" : [
+         "images/products/closed-straight-white.jpg"
+      ],
+      "n" : "Closed Straight Abaya (White)",
+      "p" : 4999,
+      "url" : "abayas/closed-straight-abaya-white/"
+   },
+   {
       "cat" : "casual",
       "id" : "blue-checked-button-down-abaya",
       "img" : [
