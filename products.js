@@ -890,7 +890,7 @@ const PRODUCTS = [
       "cat" : "hijab",
       "id" : "printed-face-mask-pack-5-bold",
       "img" : [
-         "images/products/mask-pack5-bold.jpg"
+         "images/products/mask-pack5-bold-v.jpg"
       ],
       "n" : "Printed Face Mask, Pack of 5 (Bold Prints)",
       "p" : 1100,
@@ -910,7 +910,7 @@ const PRODUCTS = [
       "cat" : "hijab",
       "id" : "plain-face-mask-pack-5",
       "img" : [
-         "images/products/mask-pack5-plain.jpg"
+         "images/products/mask-pack5-plain-v.jpg"
       ],
       "n" : "Plain Face Mask, Pack of 5",
       "p" : 1100,
