@@ -155,6 +155,11 @@ sub foot {
       <div class="fcard">
         <h4>Order with us</h4>
         <a class="fwa" data-wa target="_blank" rel="noopener">$SVG_WA<span><small>Order on WhatsApp</small>$site{phone}</span></a>
+        <div class="fsoc">
+          <a href="tel:+$site{whatsapp}" aria-label="Call us"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call</a>
+          <a href="$site{instagram}" target="_blank" rel="noopener" aria-label="Abayat on Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg>Instagram</a>
+          <a href="$site{facebook}" target="_blank" rel="noopener" aria-label="Abayat on Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>Facebook</a>
+        </div>
         <ul class="fperks">
           <li><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>Cash on delivery</li>
           <li><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>Delivery all over Pakistan</li>
@@ -285,7 +290,8 @@ sub cat_tiles {
     ['What fabric do you use?', 'We use premium nida and georgette fabric. It is soft, breathable and non-transparent.'],
     ['Does the abaya come with a hijab or scarf?', 'Not all. Hijabs are sold separately. Hijabs, hijab caps and scarf pins are available separately.'],
     ['What is your exchange / return policy?', 'If there is a size issue or any fault in the product, please inform us within 3 days and we will exchange it. Sale items cannot be exchanged.'],
-    ['Can I customize my size?', 'Yes. If you need a size other than 50 to 60, please let us know before ordering and we will customize it for you.'],
+    ['Is customization available?', 'Yes, customization is available on demand. Message us on WhatsApp at ' . $site{phone} . ' with your size or design requirements before ordering.'],
+    ['Can I customize my size?','Yes. If you need a size other than 50 to 60, please let us know before ordering and we will customize it for you.'],
     ['What payment methods do you accept?', 'Cash on Delivery.'],
   );
   my $FAQHTML = join "\n", map { qq{    <details class="qa"><summary>} . esc($_->[0]) . qq{</summary><p>} . esc($_->[1]) . qq{</p></details>} } @faq;
@@ -293,7 +299,7 @@ sub cat_tiles {
 
   my $ld = [
     { '@context' => 'https://schema.org', '@type' => 'ClothingStore', name => 'Abayat', slogan => 'The Modest Edit', url => $URL,
-      logo => $URL . 'images/brand-tag.jpg', image => $URL . 'images/categories/simple-plain.jpg', telephone => '+' . $site{whatsapp},
+      logo => $URL . 'images/brand-tag.jpg', image => $URL . 'images/categories/simple-plain.jpg', telephone => '+' . $site{whatsapp}, sameAs => [ grep { $_ } $site{instagram}, $site{facebook} ],
       priceRange => 'Rs. 6,999', areaServed => 'PK', address => { '@type' => 'PostalAddress', addressCountry => 'PK' },
       description => 'Premium abayas online in Pakistan - simple, casual, party wear, embroidered and formal abayas, hijabs, shawls and prayer wear with cash on delivery.' },
     { '@context' => 'https://schema.org', '@type' => 'WebSite', name => 'Abayat', url => $URL },
