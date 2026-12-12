@@ -961,6 +961,56 @@ const PRODUCTS = [
       "url" : "abayas/plain-face-mask-pack-5/"
    },
    {
+      "cat" : "hijab",
+      "id" : "plain-face-mask-maroon",
+      "img" : [
+         "images/products/mask-plain-maroon.jpg"
+      ],
+      "n" : "Plain Face Mask (Maroon)",
+      "p" : 250,
+      "url" : "abayas/plain-face-mask-maroon/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "plain-face-mask-green",
+      "img" : [
+         "images/products/mask-plain-green.jpg"
+      ],
+      "n" : "Plain Face Mask (Green)",
+      "p" : 250,
+      "url" : "abayas/plain-face-mask-green/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "plain-face-mask-lilac",
+      "img" : [
+         "images/products/mask-plain-lilac.jpg"
+      ],
+      "n" : "Plain Face Mask (Lilac)",
+      "p" : 250,
+      "url" : "abayas/plain-face-mask-lilac/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "plain-face-mask-grey",
+      "img" : [
+         "images/products/mask-plain-grey.jpg"
+      ],
+      "n" : "Plain Face Mask (Grey)",
+      "p" : 250,
+      "url" : "abayas/plain-face-mask-grey/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "plain-face-mask-yellow",
+      "img" : [
+         "images/products/mask-plain-yellow.jpg"
+      ],
+      "n" : "Plain Face Mask (Yellow)",
+      "p" : 250,
+      "url" : "abayas/plain-face-mask-yellow/"
+   },
+   {
       "cat" : "accessories",
       "id" : "thumb-socks-skin",
       "img" : [
@@ -1099,6 +1149,36 @@ const PRODUCTS = [
       "n" : "Hijab Tape",
       "p" : 400,
       "url" : "abayas/hijab-tape/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "naqab-white",
+      "img" : [
+         "images/products/naqab-white.jpg"
+      ],
+      "n" : "Naqab (White)",
+      "p" : 300,
+      "url" : "abayas/naqab-white/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "naqab-brown",
+      "img" : [
+         "images/products/naqab-brown.jpg"
+      ],
+      "n" : "Naqab (Brown)",
+      "p" : 300,
+      "url" : "abayas/naqab-brown/"
+   },
+   {
+      "cat" : "accessories",
+      "id" : "naqab-blue",
+      "img" : [
+         "images/products/naqab-blue.jpg"
+      ],
+      "n" : "Naqab (Blue)",
+      "p" : 300,
+      "url" : "abayas/naqab-blue/"
    },
    {
       "cat" : "shawls",
