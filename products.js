@@ -6,7 +6,6 @@ const PRODUCTS = [
       "id" : "plain-front-open-abaya-pink",
       "img" : [
          "images/products/plain-pink-3-s.jpg",
-         "images/products/plain-pink-1-s.jpg",
          "images/products/plain-pink-2-s.jpg"
       ],
       "n" : "Plain Front Open Abaya (Pink)",
@@ -29,8 +28,7 @@ const PRODUCTS = [
       "id" : "plain-front-open-abaya-purple",
       "img" : [
          "images/products/plain-purple-3-s.jpg",
-         "images/products/plain-purple-1-s.jpg",
-         "images/products/plain-purple-2-s.jpg"
+         "images/products/plain-purple-1-s.jpg"
       ],
       "n" : "Plain Front Open Abaya (Purple)",
       "p" : 3999,
@@ -41,7 +39,6 @@ const PRODUCTS = [
       "id" : "plain-front-open-abaya-coffee",
       "img" : [
          "images/products/plain-coffee-3-s.jpg",
-         "images/products/plain-coffee-1-s.jpg",
          "images/products/plain-coffee-2-s.jpg"
       ],
       "n" : "Plain Front Open Abaya (Coffee Brown)",
@@ -53,8 +50,7 @@ const PRODUCTS = [
       "id" : "plain-front-open-abaya-aqua",
       "img" : [
          "images/products/plain-aqua-3-s.jpg",
-         "images/products/plain-aqua-1-s.jpg",
-         "images/products/plain-aqua-2-s.jpg"
+         "images/products/plain-aqua-1-s.jpg"
       ],
       "n" : "Plain Front Open Abaya (Aqua Blue)",
       "p" : 3999,
@@ -76,7 +72,6 @@ const PRODUCTS = [
       "id" : "plain-front-open-abaya-navy",
       "img" : [
          "images/products/plain-navy-3-s.jpg",
-         "images/products/plain-navy-1-s.jpg",
          "images/products/plain-navy-2-s.jpg"
       ],
       "n" : "Plain Front Open Abaya (Blue)",
