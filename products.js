@@ -231,6 +231,18 @@ const PRODUCTS = [
       "url" : "abayas/butterfly-abaya-mauve-brown/"
    },
    {
+      "cat" : "casual",
+      "id" : "straight-piping-abaya-stroller-fawn-mint",
+      "img" : [
+         "images/products/aqua-jacquard-2.jpg",
+         "images/products/aqua-jacquard-1.jpg",
+         "images/products/piping-mint-fabric.jpg"
+      ],
+      "n" : "Straight Piping Abaya with Stroller (Fawn & Mint Green)",
+      "p" : 5999,
+      "url" : "abayas/straight-piping-abaya-stroller-fawn-mint/"
+   },
+   {
       "cat" : "party",
       "id" : "party-wear-blood-red-abaya",
       "img" : [
@@ -363,17 +375,6 @@ const PRODUCTS = [
       "n" : "Double Layer Abaya (Light Violet & Silverish Purple)",
       "p" : 6999,
       "url" : "abayas/double-layer-abaya-lilac/"
-   },
-   {
-      "cat" : "party",
-      "id" : "aqua-jacquard-open-abaya",
-      "img" : [
-         "images/products/aqua-jacquard-2.jpg",
-         "images/products/aqua-jacquard-1.jpg"
-      ],
-      "n" : "Jacquard Open Abaya With Cream Trim (Aqua)",
-      "p" : 6999,
-      "url" : "abayas/aqua-jacquard-open-abaya/"
    },
    {
       "cat" : "embroidered",
