@@ -1011,6 +1011,36 @@ const PRODUCTS = [
       "url" : "abayas/plain-face-mask-yellow/"
    },
    {
+      "cat" : "hijab",
+      "id" : "naqab-white",
+      "img" : [
+         "images/products/naqab-white.jpg"
+      ],
+      "n" : "Naqab (White)",
+      "p" : 300,
+      "url" : "abayas/naqab-white/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "naqab-brown",
+      "img" : [
+         "images/products/naqab-brown.jpg"
+      ],
+      "n" : "Naqab (Brown)",
+      "p" : 300,
+      "url" : "abayas/naqab-brown/"
+   },
+   {
+      "cat" : "hijab",
+      "id" : "naqab-blue",
+      "img" : [
+         "images/products/naqab-blue.jpg"
+      ],
+      "n" : "Naqab (Blue)",
+      "p" : 300,
+      "url" : "abayas/naqab-blue/"
+   },
+   {
       "cat" : "accessories",
       "id" : "thumb-socks-skin",
       "img" : [
@@ -1149,36 +1179,6 @@ const PRODUCTS = [
       "n" : "Hijab Tape",
       "p" : 400,
       "url" : "abayas/hijab-tape/"
-   },
-   {
-      "cat" : "accessories",
-      "id" : "naqab-white",
-      "img" : [
-         "images/products/naqab-white.jpg"
-      ],
-      "n" : "Naqab (White)",
-      "p" : 300,
-      "url" : "abayas/naqab-white/"
-   },
-   {
-      "cat" : "accessories",
-      "id" : "naqab-brown",
-      "img" : [
-         "images/products/naqab-brown.jpg"
-      ],
-      "n" : "Naqab (Brown)",
-      "p" : 300,
-      "url" : "abayas/naqab-brown/"
-   },
-   {
-      "cat" : "accessories",
-      "id" : "naqab-blue",
-      "img" : [
-         "images/products/naqab-blue.jpg"
-      ],
-      "n" : "Naqab (Blue)",
-      "p" : 300,
-      "url" : "abayas/naqab-blue/"
    },
    {
       "cat" : "shawls",
