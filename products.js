@@ -365,6 +365,17 @@ const PRODUCTS = [
       "url" : "abayas/double-layer-abaya-lilac/"
    },
    {
+      "cat" : "party",
+      "id" : "aqua-jacquard-open-abaya",
+      "img" : [
+         "images/products/aqua-jacquard-2.jpg",
+         "images/products/aqua-jacquard-1.jpg"
+      ],
+      "n" : "Jacquard Open Abaya With Cream Trim (Aqua)",
+      "p" : 6999,
+      "url" : "abayas/aqua-jacquard-open-abaya/"
+   },
+   {
       "cat" : "embroidered",
       "id" : "black-floral-embroidered-abaya",
       "img" : [
