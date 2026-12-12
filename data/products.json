@@ -1,233 +1,224 @@
 {
-   "site" : {
-      "phone" : "0333 1234567",
-      "url" : "https://theabayat.com/",
-      "currency" : "PKR",
-      "whatsapp" : "923331234567",
-      "name" : "abayat"
-   },
    "products" : [
       {
-         "cat" : "simple",
-         "d" : "A plain front-open abaya in pink imported Korean nida. Simple, light and easy to wear every day.",
+         "p" : 3999,
+         "n" : "Plain Front Open Abaya (Pink)",
+         "tag" : "New",
          "img" : [
             "plain-pink-3-s.jpg",
             "plain-pink-2-s.jpg"
          ],
-         "p" : 3999,
          "id" : "plain-front-open-abaya-pink",
-         "n" : "Plain Front Open Abaya (Pink)",
-         "tag" : "New",
+         "o" : 0,
+         "cat" : "simple",
+         "color" : "Pink",
          "f" : [
             "Plain front-open abaya",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "color" : "Pink",
-         "o" : 0
+         "d" : "A plain front-open abaya in pink imported Korean nida. Simple, light and easy to wear every day."
       },
       {
+         "n" : "Plain Front Open Abaya (White)",
+         "p" : 3999,
          "o" : 0,
+         "id" : "plain-front-open-abaya-white",
          "f" : [
             "Plain front-open abaya",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "tag" : "New",
+         "d" : "A plain front-open abaya in white imported Korean nida. Simple, light and easy to wear every day.",
          "color" : "White",
          "cat" : "simple",
+         "tag" : "New",
          "img" : [
             "plain-white-1-s.jpg",
             "plain-white-2-s.jpg"
-         ],
-         "p" : 3999,
-         "d" : "A plain front-open abaya in white imported Korean nida. Simple, light and easy to wear every day.",
-         "n" : "Plain Front Open Abaya (White)",
-         "id" : "plain-front-open-abaya-white"
+         ]
       },
       {
-         "o" : 0,
          "tag" : "New",
+         "img" : [
+            "plain-purple-3-s.jpg",
+            "plain-purple-1-s.jpg"
+         ],
+         "cat" : "simple",
          "f" : [
             "Plain front-open abaya",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
          "color" : "Purple",
-         "img" : [
-            "plain-purple-3-s.jpg",
-            "plain-purple-1-s.jpg"
-         ],
-         "p" : 3999,
          "d" : "A plain front-open abaya in purple imported Korean nida. Simple, light and easy to wear every day.",
-         "cat" : "simple",
-         "n" : "Plain Front Open Abaya (Purple)",
-         "id" : "plain-front-open-abaya-purple"
+         "o" : 0,
+         "id" : "plain-front-open-abaya-purple",
+         "p" : 3999,
+         "n" : "Plain Front Open Abaya (Purple)"
       },
       {
          "o" : 0,
+         "id" : "plain-front-open-abaya-coffee",
          "color" : "Coffee Brown",
+         "d" : "A plain front-open abaya in coffee brown imported Korean nida. Simple, light and easy to wear every day.",
          "f" : [
             "Plain front-open abaya",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
+         "cat" : "simple",
          "tag" : "New",
-         "n" : "Plain Front Open Abaya (Coffee Brown)",
-         "id" : "plain-front-open-abaya-coffee",
          "img" : [
             "plain-coffee-3-s.jpg",
             "plain-coffee-2-s.jpg"
          ],
-         "d" : "A plain front-open abaya in coffee brown imported Korean nida. Simple, light and easy to wear every day.",
-         "p" : 3999,
-         "cat" : "simple"
+         "n" : "Plain Front Open Abaya (Coffee Brown)",
+         "p" : 3999
       },
       {
-         "n" : "Plain Front Open Abaya (Aqua Blue)",
-         "id" : "plain-front-open-abaya-aqua",
-         "cat" : "simple",
          "p" : 3999,
-         "d" : "A plain front-open abaya in aqua blue imported Korean nida. Simple, light and easy to wear every day.",
+         "n" : "Plain Front Open Abaya (Aqua Blue)",
+         "tag" : "New",
          "img" : [
             "plain-aqua-3-s.jpg",
             "plain-aqua-1-s.jpg"
          ],
-         "o" : 0,
-         "tag" : "New",
          "f" : [
             "Plain front-open abaya",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "color" : "Aqua Blue"
+         "color" : "Aqua Blue",
+         "d" : "A plain front-open abaya in aqua blue imported Korean nida. Simple, light and easy to wear every day.",
+         "cat" : "simple",
+         "id" : "plain-front-open-abaya-aqua",
+         "o" : 0
       },
       {
+         "o" : 0,
+         "id" : "plain-front-open-abaya-black",
+         "d" : "A plain front-open abaya in black imported Korean nida. Simple, light and easy to wear every day.",
+         "color" : "Black",
          "f" : [
             "Plain front-open abaya",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "color" : "Black",
-         "tag" : "New",
-         "o" : 0,
          "cat" : "simple",
          "img" : [
             "plain-black-1-s.jpg",
             "plain-black-2-s.jpg"
          ],
-         "d" : "A plain front-open abaya in black imported Korean nida. Simple, light and easy to wear every day.",
-         "p" : 3999,
-         "id" : "plain-front-open-abaya-black",
-         "n" : "Plain Front Open Abaya (Black)"
+         "tag" : "New",
+         "n" : "Plain Front Open Abaya (Black)",
+         "p" : 3999
       },
       {
+         "p" : 3999,
+         "n" : "Plain Front Open Abaya (Blue)",
+         "tag" : "New",
          "img" : [
             "plain-navy-3-s.jpg",
             "plain-navy-2-s.jpg"
          ],
-         "p" : 3999,
-         "d" : "A plain front-open abaya in blue imported Korean nida. Simple, light and easy to wear every day.",
-         "cat" : "simple",
-         "n" : "Plain Front Open Abaya (Blue)",
+         "o" : 0,
          "id" : "plain-front-open-abaya-navy",
-         "o" : 0,
-         "tag" : "New",
+         "color" : "Blue",
+         "d" : "A plain front-open abaya in blue imported Korean nida. Simple, light and easy to wear every day.",
          "f" : [
             "Plain front-open abaya",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "color" : "Blue"
-      },
-      {
-         "o" : 0,
-         "color" : "Beige",
-         "f" : [
-            "Plain front-open abaya",
-            "Fabric: imported Korean nida",
-            "Size: length 60, chest 25, sleeves 25"
-         ],
-         "tag" : "New",
-         "cat" : "simple",
-         "p" : 3999,
-         "img" : [
-            "plain-beige-3-s.jpg"
-         ],
-         "d" : "A plain front-open abaya in beige imported Korean nida. Simple, light and easy to wear every day.",
-         "n" : "Plain Front Open Abaya (Beige)",
-         "id" : "plain-front-open-abaya-beige"
-      },
-      {
-         "o" : 0,
-         "f" : [
-            "Plain front-open abaya",
-            "Fabric: imported Korean nida",
-            "Size: length 60, chest 25, sleeves 25"
-         ],
-         "tag" : "New",
-         "color" : "Light Brown",
-         "n" : "Plain Front Open Abaya (Light Brown)",
-         "id" : "plain-front-open-abaya-lightbrown",
-         "p" : 3999,
-         "img" : [
-            "plain-lightbrown-3-s.jpg"
-         ],
-         "d" : "A plain front-open abaya in light brown imported Korean nida. Simple, light and easy to wear every day.",
          "cat" : "simple"
       },
       {
-         "color" : "Denim Blue",
+         "img" : [
+            "plain-beige-3-s.jpg"
+         ],
          "tag" : "New",
+         "color" : "Beige",
+         "d" : "A plain front-open abaya in beige imported Korean nida. Simple, light and easy to wear every day.",
+         "f" : [
+            "Plain front-open abaya",
+            "Fabric: imported Korean nida",
+            "Size: length 60, chest 25, sleeves 25"
+         ],
+         "cat" : "simple",
+         "o" : 0,
+         "id" : "plain-front-open-abaya-beige",
+         "p" : 3999,
+         "n" : "Plain Front Open Abaya (Beige)"
+      },
+      {
+         "cat" : "simple",
+         "d" : "A plain front-open abaya in light brown imported Korean nida. Simple, light and easy to wear every day.",
+         "color" : "Light Brown",
+         "f" : [
+            "Plain front-open abaya",
+            "Fabric: imported Korean nida",
+            "Size: length 60, chest 25, sleeves 25"
+         ],
+         "o" : 0,
+         "id" : "plain-front-open-abaya-lightbrown",
+         "tag" : "New",
+         "img" : [
+            "plain-lightbrown-3-s.jpg"
+         ],
+         "n" : "Plain Front Open Abaya (Light Brown)",
+         "p" : 3999
+      },
+      {
+         "o" : 0,
+         "id" : "blue-checked-button-down-abaya",
+         "d" : "An everyday denim blue abaya in a textured check weave, with a full button-down front and black contrast trim on the placket and cuffs.",
+         "color" : "Denim Blue",
          "f" : [
             "Textured check fabric",
             "Full button-down front",
             "Black contrast trim on placket and cuffs",
             "Easy everyday fit"
          ],
-         "o" : 0,
          "cat" : "casual",
-         "p" : 3999,
-         "d" : "An everyday denim blue abaya in a textured check weave, with a full button-down front and black contrast trim on the placket and cuffs.",
+         "tag" : "New",
          "img" : [
             "blue-check-1.jpg",
             "blue-check-2.jpg"
          ],
-         "id" : "blue-checked-button-down-abaya",
-         "n" : "Checked Button-Down Abaya (Denim Blue)"
+         "n" : "Checked Button-Down Abaya (Denim Blue)",
+         "p" : 3999
       },
       {
+         "p" : 3999,
+         "n" : "Striped Button-Down Abaya (Dusty Pink)",
+         "tag" : "New",
+         "img" : [
+            "pink-stripe-1.jpg",
+            "pink-stripe-2.jpg"
+         ],
+         "id" : "pink-striped-button-down-abaya",
          "o" : 0,
          "color" : "Dusty Pink",
+         "d" : "A soft dusty pink abaya with fine tonal stripes, a snap-button front and black piping. Light and comfortable for college, work and outings.",
          "f" : [
             "Soft striped fabric",
             "Snap-button front",
             "Black piping on placket and cuffs",
             "Light and breathable"
          ],
-         "tag" : "New",
-         "cat" : "casual",
-         "p" : 3999,
-         "img" : [
-            "pink-stripe-1.jpg",
-            "pink-stripe-2.jpg"
-         ],
-         "d" : "A soft dusty pink abaya with fine tonal stripes, a snap-button front and black piping. Light and comfortable for college, work and outings.",
-         "n" : "Striped Button-Down Abaya (Dusty Pink)",
-         "id" : "pink-striped-button-down-abaya"
+         "cat" : "casual"
       },
       {
-         "cat" : "casual",
          "p" : 3999,
+         "n" : "Straight Lace Abaya (Coffee Brown)",
          "img" : [
             "coffee-brown-3.jpg",
             "coffee-brown-4.jpg",
             "coffee-brown-5.jpg"
          ],
-         "d" : "A rich coffee brown abaya in soft jacquard fabric with a subtle tonal pattern. Finished with delicate embroidered lace on the sleeves for a graceful, feminine touch.",
-         "id" : "coffee-brown-straight-lace-abaya",
-         "n" : "Straight Lace Abaya (Coffee Brown)",
          "tag" : "New",
+         "cat" : "casual",
          "color" : "Coffee Brown",
          "f" : [
             "Soft jacquard fabric with tonal print",
@@ -235,243 +226,263 @@
             "Flowy, comfortable fall",
             "Suitable for daily and occasion wear"
          ],
+         "d" : "A rich coffee brown abaya in soft jacquard fabric with a subtle tonal pattern. Finished with delicate embroidered lace on the sleeves for a graceful, feminine touch.",
+         "id" : "coffee-brown-straight-lace-abaya",
          "o" : 0
       },
       {
-         "o" : 0,
+         "p" : 4499,
+         "n" : "Button Down Straight Lace Abaya (Blue)",
+         "img" : [
+            "textured-nida-1.jpg",
+            "textured-nida-2.jpg",
+            "textured-nida-3.jpg"
+         ],
          "tag" : "New",
+         "id" : "imported-textured-korean-nida",
+         "o" : 0,
+         "color" : "Blue",
+         "d" : "A button down, front open straight abaya in blue imported textured Korean nida, finished with fine cut-work lace on the cuffs.",
          "f" : [
             "Button down front open straight abaya",
             "Cut-work lace on the cuffs",
             "Fabric: imported textured Korean nida",
             "Size: length 56, sleeves 23, chest 24"
          ],
-         "color" : "Blue",
-         "cat" : "casual",
-         "p" : 4499,
-         "img" : [
-            "textured-nida-1.jpg",
-            "textured-nida-2.jpg",
-            "textured-nida-3.jpg"
-         ],
-         "d" : "A button down, front open straight abaya in blue imported textured Korean nida, finished with fine cut-work lace on the cuffs.",
-         "n" : "Button Down Straight Lace Abaya (Blue)",
-         "id" : "imported-textured-korean-nida"
+         "cat" : "casual"
       },
       {
+         "p" : 2999,
+         "n" : "Printed Button Down Abaya (Black)",
+         "tag" : "New",
+         "img" : [
+            "printed-black-1.jpg",
+            "printed-black-2.jpg"
+         ],
+         "cat" : "casual",
+         "d" : "A printed, front open button down abaya in a soft floral black print. Made from light mix georgette for easy everyday wear.",
          "color" : "Black",
          "f" : [
             "Printed front open button down abaya",
             "Fabric: mix georgette",
             "Size: length 60, sleeves 23, chest 26"
          ],
-         "tag" : "New",
-         "o" : 0,
-         "cat" : "casual",
-         "img" : [
-            "printed-black-1.jpg",
-            "printed-black-2.jpg"
-         ],
-         "d" : "A printed, front open button down abaya in a soft floral black print. Made from light mix georgette for easy everyday wear.",
-         "p" : 2999,
          "id" : "printed-button-down-abaya-black",
-         "n" : "Printed Button Down Abaya (Black)"
+         "o" : 0
       },
       {
-         "o" : 0,
-         "color" : "Pink",
-         "f" : [
-            "Printed front open button down abaya",
-            "Fabric: mix georgette",
-            "Size: length 60, sleeves 23, chest 26"
-         ],
          "tag" : "New",
-         "d" : "A printed, front open button down abaya in a soft floral pink print. Made from light mix georgette for easy everyday wear.",
          "img" : [
             "printed-pink-1.jpg",
             "printed-pink-2.jpg"
          ],
-         "p" : 2999,
          "cat" : "casual",
-         "n" : "Printed Button Down Abaya (Pink)",
-         "id" : "printed-button-down-abaya-pink"
+         "color" : "Pink",
+         "d" : "A printed, front open button down abaya in a soft floral pink print. Made from light mix georgette for easy everyday wear.",
+         "f" : [
+            "Printed front open button down abaya",
+            "Fabric: mix georgette",
+            "Size: length 60, sleeves 23, chest 26"
+         ],
+         "id" : "printed-button-down-abaya-pink",
+         "o" : 0,
+         "p" : 2999,
+         "n" : "Printed Button Down Abaya (Pink)"
       },
       {
-         "id" : "printed-button-down-abaya-blue",
-         "n" : "Printed Button Down Abaya (Light Blue)",
-         "cat" : "casual",
          "img" : [
             "printed-blue-1.jpg",
             "printed-blue-2.jpg"
          ],
-         "p" : 2999,
-         "d" : "A printed, front open button down abaya in a soft floral light blue print. Made from light mix georgette for easy everyday wear.",
          "tag" : "New",
-         "color" : "Light Blue",
+         "cat" : "casual",
          "f" : [
             "Printed front open button down abaya",
             "Fabric: mix georgette",
             "Size: length 60, sleeves 23, chest 26"
          ],
-         "o" : 0
+         "d" : "A printed, front open button down abaya in a soft floral light blue print. Made from light mix georgette for easy everyday wear.",
+         "color" : "Light Blue",
+         "o" : 0,
+         "id" : "printed-button-down-abaya-blue",
+         "p" : 2999,
+         "n" : "Printed Button Down Abaya (Light Blue)"
       },
       {
          "o" : 0,
-         "tag" : "New",
+         "id" : "printed-button-down-abaya-cream",
+         "d" : "A printed, front open button down abaya in a soft floral cream print. Made from light mix georgette for easy everyday wear.",
+         "color" : "Cream",
          "f" : [
             "Printed front open button down abaya",
             "Fabric: mix georgette",
             "Size: length 60, sleeves 23, chest 26"
          ],
-         "color" : "Cream",
          "cat" : "casual",
          "img" : [
             "printed-cream-1.jpg",
             "printed-cream-2.jpg"
          ],
-         "p" : 2999,
-         "d" : "A printed, front open button down abaya in a soft floral cream print. Made from light mix georgette for easy everyday wear.",
+         "tag" : "New",
          "n" : "Printed Button Down Abaya (Cream)",
-         "id" : "printed-button-down-abaya-cream"
+         "p" : 2999
       },
       {
          "o" : 0,
+         "id" : "butterfly-abaya-black-pink",
+         "cat" : "casual",
+         "d" : "A flowing butterfly style abaya in black with soft pink panels, made from imported Korean nida and chiffon.",
          "color" : "Black & Pink",
-         "tag" : "New",
          "f" : [
             "Butterfly style abaya",
             "Fabric: imported Korean nida and chiffon",
             "Size: length 60, sleeves 23, chest 26"
          ],
-         "n" : "Butterfly Style Abaya (Black & Pink)",
-         "id" : "butterfly-abaya-black-pink",
-         "cat" : "casual",
-         "d" : "A flowing butterfly style abaya in black with soft pink panels, made from imported Korean nida and chiffon.",
-         "p" : 5999,
+         "tag" : "New",
          "img" : [
             "butterfly-black-pink-1.jpg"
-         ]
+         ],
+         "n" : "Butterfly Style Abaya (Black & Pink)",
+         "p" : 5999
       },
       {
-         "id" : "printed-button-down-abaya-black-white",
          "n" : "Printed Button Down Abaya (Black & White)",
          "p" : 2999,
-         "img" : [
-            "printed-blackwhite-1.jpg",
-            "printed-blackwhite-2.jpg"
-         ],
-         "d" : "A printed, front open button down abaya in black with a white floral print. Made from light mix georgette for easy everyday wear.",
+         "o" : 0,
+         "id" : "printed-button-down-abaya-black-white",
          "cat" : "casual",
+         "color" : "Black & White",
+         "d" : "A printed, front open button down abaya in black with a white floral print. Made from light mix georgette for easy everyday wear.",
          "f" : [
             "Printed front open button down abaya",
             "Fabric: mix georgette",
             "Size: length 60, sleeves 23, chest 26"
          ],
-         "color" : "Black & White",
-         "tag" : "New",
-         "o" : 0
+         "img" : [
+            "printed-blackwhite-1.jpg",
+            "printed-blackwhite-2.jpg"
+         ],
+         "tag" : "New"
       },
       {
-         "cat" : "casual",
-         "img" : [
-            "butterfly-berry-1.jpg",
-            "butterfly-berry-2.jpg"
-         ],
-         "p" : 5999,
-         "d" : "A flowing butterfly style abaya in berry wine imported Korean nida, styled with a black stroller.",
          "n" : "Butterfly Style Abaya with Black Stroller (Berry Wine)",
-         "id" : "butterfly-abaya-black-stroller-berry",
-         "o" : 0,
+         "p" : 5999,
          "f" : [
             "Butterfly style abaya with black stroller",
             "Fabric: imported Korean nida",
             "Size: length 56, sleeves 23, chest 24"
          ],
          "color" : "Berry Wine",
+         "d" : "A flowing butterfly style abaya in berry wine imported Korean nida, styled with a black stroller.",
+         "cat" : "casual",
+         "o" : 0,
+         "id" : "butterfly-abaya-black-stroller-berry",
+         "img" : [
+            "butterfly-berry-1.jpg",
+            "butterfly-berry-2.jpg"
+         ],
          "tag" : "New"
       },
       {
+         "id" : "butterfly-abaya-mauve-brown",
+         "o" : 0,
          "f" : [
             "Butterfly style abaya",
             "Fabric: imported Korean nida",
             "Size: length 56, sleeves 23"
          ],
-         "color" : "Mauve Brown",
-         "tag" : "New",
-         "o" : 0,
-         "id" : "butterfly-abaya-mauve-brown",
-         "n" : "Butterfly Style Abaya (Mauve Brown)",
-         "cat" : "casual",
          "d" : "A flowing butterfly style abaya in mauve brown imported Korean nida, finished with a printed front panel, cuffs and tie neck.",
+         "color" : "Mauve Brown",
+         "cat" : "casual",
+         "tag" : "New",
          "img" : [
             "butterfly-mauve-brown-1.jpg"
          ],
+         "n" : "Butterfly Style Abaya (Mauve Brown)",
          "p" : 5999
       },
       {
-         "id" : "straight-piping-abaya-stroller-fawn-mint",
-         "n" : "Straight Piping Abaya with Stroller (Fawn & Mint Green)",
-         "cat" : "casual",
-         "d" : "A straight abaya in mint green imported textured Korean nida with a soft leaf pattern, finished with fawn piping panels on the front and cuffs and a matching stroller.",
-         "img" : [
-            "aqua-jacquard-2.jpg",
-            "aqua-jacquard-1.jpg",
-            "piping-mint-fabric.jpg"
-         ],
-         "p" : 5999,
-         "tag" : "New",
+         "id" : "straight-piping-abaya-stroller-mint",
+         "o" : 0,
          "f" : [
             "Straight piping abaya with stroller",
             "Fabric: imported textured Korean nida",
             "Colours: fawn and mint green",
             "Size: length 56, sleeves 23, chest 24"
          ],
-         "color" : "Fawn & Mint Green",
-         "o" : 0
+         "color" : "Mint Green & Fawn",
+         "d" : "A straight abaya in mint green imported textured Korean nida with a soft leaf pattern, finished with fawn piping panels on the front and cuffs and a matching stroller.",
+         "cat" : "casual",
+         "img" : [
+            "aqua-jacquard-2.jpg",
+            "aqua-jacquard-1.jpg",
+            "piping-mint-fabric.jpg"
+         ],
+         "tag" : "New",
+         "n" : "Straight Piping Abaya with Stroller (Mint Green & Fawn)",
+         "p" : 5999
       },
       {
-         "color" : "Red",
+         "o" : 0,
+         "id" : "straight-piping-abaya-stroller-fawn",
+         "f" : [
+            "Straight piping abaya with stroller",
+            "Fabric: imported textured Korean nida",
+            "Colours: fawn and mint green",
+            "Size: length 56, sleeves 23, chest 24"
+         ],
+         "d" : "A straight abaya in fawn imported textured Korean nida with a soft leaf pattern, finished with mint green piping panels on the front and cuffs and a matching mint stroller.",
+         "color" : "Fawn & Mint Green",
+         "cat" : "casual",
+         "tag" : "New",
+         "img" : [
+            "piping-fawn-2.jpg",
+            "piping-fawn-1.jpg",
+            "piping-fawn-3.jpg"
+         ],
+         "n" : "Straight Piping Abaya with Stroller (Fawn & Mint Green)",
+         "p" : 5999
+      },
+      {
+         "tag" : "Party wear",
+         "img" : [
+            "blood-red-1.jpg",
+            "blood-red-2.jpg"
+         ],
+         "d" : "A pearl work kaftan style abaya in red, made from imported Korean textured nida with a pleated waist and pearl detail. Bold and festive for weddings, Eid and parties.",
          "f" : [
             "Pearl work kaftan style",
             "Fabric: imported Korean textured nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "tag" : "Party wear",
-         "o" : 0,
-         "id" : "party-wear-blood-red-abaya",
-         "n" : "Pearl Work Kaftan Abaya (Red)",
+         "color" : "Red",
          "cat" : "party",
+         "id" : "party-wear-blood-red-abaya",
+         "o" : 0,
          "p" : 6999,
-         "img" : [
-            "blood-red-1.jpg",
-            "blood-red-2.jpg"
-         ],
-         "d" : "A pearl work kaftan style abaya in red, made from imported Korean textured nida with a pleated waist and pearl detail. Bold and festive for weddings, Eid and parties."
+         "n" : "Pearl Work Kaftan Abaya (Red)"
       },
       {
-         "id" : "pearl-work-kaftan-abaya",
          "n" : "Pearl Work Kaftan Abaya (Tea Pink)",
-         "cat" : "party",
-         "d" : "A pearl work kaftan style abaya in a soft tea pink, made from imported Korean textured nida with a pleated waist and pearl detail. Elegant and light for evening events.",
          "p" : 6999,
-         "img" : [
-            "pearl-kaftan-1.jpg",
-            "pearl-kaftan-2.jpg",
-            "pearl-kaftan-3.jpg"
-         ],
-         "tag" : "New",
+         "o" : 0,
+         "id" : "pearl-work-kaftan-abaya",
          "color" : "Tea Pink",
          "f" : [
             "Pearl work kaftan style",
             "Fabric: imported Korean textured nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "o" : 0
+         "d" : "A pearl work kaftan style abaya in a soft tea pink, made from imported Korean textured nida with a pleated waist and pearl detail. Elegant and light for evening events.",
+         "cat" : "party",
+         "tag" : "New",
+         "img" : [
+            "pearl-kaftan-1.jpg",
+            "pearl-kaftan-2.jpg",
+            "pearl-kaftan-3.jpg"
+         ]
       },
       {
-         "cat" : "party",
-         "d" : "A dusty rose abaya in flowing Korean georgette, decorated with hand-finished black beads, sequins and pearl applique on the sleeves and back.",
-         "p" : 6999,
          "img" : [
             "korean-georgette-1.jpg",
             "korean-georgette-2.jpg",
@@ -480,31 +491,33 @@
             "korean-georgette-5.jpg",
             "korean-georgette-6.jpg"
          ],
-         "n" : "Korean Georgette Abaya (Dusty Rose)",
-         "id" : "korean-georgette-abaya",
-         "o" : 0,
-         "color" : "Dusty Rose",
+         "tag" : "",
+         "cat" : "party",
          "f" : [
             "Premium Korean georgette",
             "Beaded and sequinned applique on sleeves and back",
             "Light, flowy drape",
             "Perfect for parties and events"
          ],
-         "tag" : ""
+         "color" : "Dusty Rose",
+         "d" : "A dusty rose abaya in flowing Korean georgette, decorated with hand-finished black beads, sequins and pearl applique on the sleeves and back.",
+         "o" : 0,
+         "id" : "korean-georgette-abaya",
+         "p" : 6999,
+         "n" : "Korean Georgette Abaya (Dusty Rose)"
       },
       {
          "o" : 0,
-         "tag" : "",
-         "color" : "Greyish Blue",
+         "id" : "plain-korean-nida-dusty-blue",
+         "d" : "A front closed abaya in greyish blue imported Korean nida, finished with black beaded bunches on the sleeves and back.",
          "f" : [
             "Front closed abaya",
             "Black beaded bunches on sleeves and back",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
+         "color" : "Greyish Blue",
          "cat" : "party",
-         "p" : 6999,
-         "d" : "A front closed abaya in greyish blue imported Korean nida, finished with black beaded bunches on the sleeves and back.",
          "img" : [
             "dusty-blue-1.jpg",
             "dusty-blue-2.jpg",
@@ -512,81 +525,81 @@
             "dusty-blue-4.jpg",
             "dusty-blue-5.jpg"
          ],
+         "tag" : "",
          "n" : "Front Closed Abaya With Bunches (Greyish Blue)",
-         "id" : "plain-korean-nida-dusty-blue"
+         "p" : 6999
       },
       {
-         "cat" : "party",
+         "n" : "Front Closed Abaya With Bunches (Black)",
          "p" : 6999,
+         "id" : "front-closed-bunches-abaya-black",
+         "o" : 0,
+         "cat" : "party",
          "d" : "A premium quality party wear abaya in black, front closed, with black beaded bunches on the sleeves and back. Made from imported Korean nida.",
+         "color" : "Black",
+         "f" : [
+            "Front closed abaya",
+            "Black beaded bunches on sleeves and back",
+            "Fabric: imported Korean nida",
+            "Size: length 60, chest 25, sleeves 25"
+         ],
          "img" : [
             "bunches-black-1.jpg",
             "bunches-black-2.jpg",
             "bunches-black-3.jpg"
          ],
-         "n" : "Front Closed Abaya With Bunches (Black)",
-         "id" : "front-closed-bunches-abaya-black",
-         "o" : 0,
-         "f" : [
-            "Front closed abaya",
-            "Black beaded bunches on sleeves and back",
-            "Fabric: imported Korean nida",
-            "Size: length 60, chest 25, sleeves 25"
-         ],
-         "color" : "Black",
          "tag" : "New"
       },
       {
-         "tag" : "New",
+         "id" : "front-closed-bunches-abaya-purple",
+         "o" : 0,
          "color" : "Purple",
+         "d" : "A premium quality party wear abaya in purple, front closed, with black beaded bunches on the sleeves and back. Made from imported Korean nida.",
          "f" : [
             "Front closed abaya",
             "Black beaded bunches on sleeves and back",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "o" : 0,
-         "id" : "front-closed-bunches-abaya-purple",
-         "n" : "Front Closed Abaya With Bunches (Purple)",
          "cat" : "party",
+         "tag" : "New",
          "img" : [
             "bunches-purple-1.jpg",
             "bunches-purple-2.jpg",
             "bunches-purple-3.jpg"
          ],
-         "d" : "A premium quality party wear abaya in purple, front closed, with black beaded bunches on the sleeves and back. Made from imported Korean nida.",
+         "n" : "Front Closed Abaya With Bunches (Purple)",
          "p" : 6999
       },
       {
-         "cat" : "party",
-         "p" : 6999,
-         "img" : [
-            "bunches-fawn-1.jpg",
-            "bunches-fawn-2.jpg",
-            "bunches-fawn-3.jpg"
-         ],
-         "d" : "A premium quality party wear abaya in fawn, front closed, with black beaded bunches on the sleeves and back. Made from imported Korean nida.",
          "n" : "Front Closed Abaya With Bunches (Fawn)",
-         "id" : "front-closed-bunches-abaya-fawn",
-         "o" : 0,
-         "color" : "Fawn",
+         "p" : 6999,
+         "cat" : "party",
          "f" : [
             "Front closed abaya",
             "Black beaded bunches on sleeves and back",
             "Fabric: imported Korean nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "tag" : "New"
+         "d" : "A premium quality party wear abaya in fawn, front closed, with black beaded bunches on the sleeves and back. Made from imported Korean nida.",
+         "color" : "Fawn",
+         "o" : 0,
+         "id" : "front-closed-bunches-abaya-fawn",
+         "tag" : "New",
+         "img" : [
+            "bunches-fawn-1.jpg",
+            "bunches-fawn-2.jpg",
+            "bunches-fawn-3.jpg"
+         ]
       },
       {
-         "id" : "pearl-work-kaftan-abaya-blue",
+         "p" : 6999,
          "n" : "Pearl Work Kaftan Abaya (Blue)",
-         "d" : "A pearl work kaftan style abaya in deep blue, made from imported Korean textured nida with a pleated waist and pearl detail. A graceful choice for parties and formal dinners.",
          "img" : [
             "kaftan-blue-1.jpg",
             "kaftan-blue-2.jpg"
          ],
-         "p" : 6999,
+         "tag" : "New",
          "cat" : "party",
          "color" : "Blue",
          "f" : [
@@ -594,79 +607,98 @@
             "Fabric: imported Korean textured nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "tag" : "New",
-         "o" : 0
+         "d" : "A pearl work kaftan style abaya in deep blue, made from imported Korean textured nida with a pleated waist and pearl detail. A graceful choice for parties and formal dinners.",
+         "o" : 0,
+         "id" : "pearl-work-kaftan-abaya-blue"
       },
       {
+         "img" : [
+            "coffee-brown-1.jpg",
+            "coffee-brown-2.jpg"
+         ],
+         "tag" : "",
+         "id" : "pearl-work-kaftan-abaya-brown",
          "o" : 0,
+         "cat" : "party",
+         "d" : "A pearl work kaftan style abaya in rich brown, made from imported Korean textured nida with a pleated waist and pearl detail. Warm, elegant and easy to wear all evening.",
          "f" : [
             "Pearl work kaftan style",
             "Fabric: imported Korean textured nida",
             "Size: length 60, chest 25, sleeves 25"
          ],
          "color" : "Brown",
-         "tag" : "",
-         "img" : [
-            "coffee-brown-1.jpg",
-            "coffee-brown-2.jpg"
-         ],
-         "d" : "A pearl work kaftan style abaya in rich brown, made from imported Korean textured nida with a pleated waist and pearl detail. Warm, elegant and easy to wear all evening.",
          "p" : 6999,
-         "cat" : "party",
-         "n" : "Pearl Work Kaftan Abaya (Brown)",
-         "id" : "pearl-work-kaftan-abaya-brown"
+         "n" : "Pearl Work Kaftan Abaya (Brown)"
       },
       {
-         "tag" : "New",
+         "o" : 0,
+         "id" : "double-layer-abaya-peach",
+         "cat" : "party",
          "f" : [
             "Front closed double layer abaya",
             "Fabric: silk and chiffon",
             "Size: length 60, chest 25, sleeves 25"
          ],
+         "d" : "A front closed double layer abaya in peach and white, made from flowing silk and chiffon for a soft, elegant drape.",
          "color" : "Peach & White",
-         "o" : 0,
          "img" : [
             "double-peach-1.jpg",
             "double-peach-2.jpg",
             "double-peach-3.jpg"
          ],
-         "p" : 6999,
-         "d" : "A front closed double layer abaya in peach and white, made from flowing silk and chiffon for a soft, elegant drape.",
-         "cat" : "party",
-         "id" : "double-layer-abaya-peach",
-         "n" : "Double Layer Abaya (Peach & White)"
+         "tag" : "New",
+         "n" : "Double Layer Abaya (Peach & White)",
+         "p" : 6999
       },
       {
-         "color" : "Light Violet & Silverish Purple",
+         "img" : [
+            "double-lilac-1.jpg",
+            "double-lilac-2.jpg",
+            "double-lilac-3.jpg"
+         ],
          "tag" : "New",
+         "cat" : "party",
+         "d" : "A front closed double layer abaya in light violet and silverish purple, made from flowing silk and chiffon for a soft, elegant drape.",
          "f" : [
             "Front closed double layer abaya",
             "Fabric: silk and chiffon",
             "Size: length 60, chest 25, sleeves 25"
          ],
-         "o" : 0,
+         "color" : "Light Violet & Silverish Purple",
          "id" : "double-layer-abaya-lilac",
-         "n" : "Double Layer Abaya (Light Violet & Silverish Purple)",
-         "cat" : "party",
-         "d" : "A front closed double layer abaya in light violet and silverish purple, made from flowing silk and chiffon for a soft, elegant drape.",
+         "o" : 0,
          "p" : 6999,
-         "img" : [
-            "double-lilac-1.jpg",
-            "double-lilac-2.jpg",
-            "double-lilac-3.jpg"
-         ]
+         "n" : "Double Layer Abaya (Light Violet & Silverish Purple)"
       },
       {
+         "color" : "Black",
+         "f" : [
+            "Front open button down abaya",
+            "Embroidered sleeves",
+            "Fabric: imported Korean nida",
+            "Size: length 58, sleeves 23, chest 25"
+         ],
+         "d" : "A black front open, button down abaya in imported Korean nida, with colourful floral embroidery on the wide sleeves.",
+         "cat" : "embroidered",
+         "o" : 0,
+         "id" : "black-floral-embroidered-abaya",
          "img" : [
             "black-floral-1.jpg",
             "black-floral-2.jpg",
             "black-floral-3.jpg"
          ],
-         "d" : "A black front open, button down abaya in imported Korean nida, with colourful floral embroidery on the wide sleeves.",
-         "p" : 4999,
-         "cat" : "embroidered",
-         "id" : "black-floral-embroidered-abaya",
+         "tag" : "New",
          "n" : "Embroidered Sleeve Button Down Abaya (Black)",
+         "p" : 4999
+      },
+      {
+         "img" : [
+            "emb-sleeve-black-1.jpg",
+            "emb-sleeve-black-2.jpg"
+         ],
+         "tag" : "New",
+         "id" : "embroidered-sleeve-button-down-abaya-black",
+         "o" : 0,
          "color" : "Black",
          "f" : [
             "Front open button down abaya",
@@ -674,918 +706,898 @@
             "Fabric: imported Korean nida",
             "Size: length 58, sleeves 23, chest 25"
          ],
-         "tag" : "New",
-         "o" : 0
-      },
-      {
-         "p" : 4999,
-         "img" : [
-            "emb-sleeve-black-1.jpg",
-            "emb-sleeve-black-2.jpg"
-         ],
          "d" : "A black front open, button down abaya in imported Korean nida, with colourful floral embroidery on the wide sleeves.",
          "cat" : "embroidered",
-         "n" : "Embroidered Sleeve Button Down Abaya (Black)",
-         "id" : "embroidered-sleeve-button-down-abaya-black",
-         "o" : 0,
-         "f" : [
-            "Front open button down abaya",
-            "Embroidered sleeves",
-            "Fabric: imported Korean nida",
-            "Size: length 58, sleeves 23, chest 25"
-         ],
-         "tag" : "New",
-         "color" : "Black"
+         "p" : 4999,
+         "n" : "Embroidered Sleeve Button Down Abaya (Black)"
       },
       {
-         "d" : "A flowing tie and dye straight abaya in brown premium chiffon, layered over a matching georgette inner with dark brown front panels and cuffs.",
-         "p" : 6499,
-         "img" : [
-            "tiedye-brown-1.jpg",
-            "tiedye-brown-2.jpg"
-         ],
          "cat" : "tiedye",
-         "id" : "tie-dye-straight-abaya-brown",
-         "n" : "Tie & Dye Straight Abaya with Inner (Brown)",
-         "color" : "Brown",
          "f" : [
             "Tie and dye straight abaya with inner",
             "Fabric: premium chiffon, georgette inner",
             "Size: length 58, sleeves 23"
          ],
+         "color" : "Brown",
+         "d" : "A flowing tie and dye straight abaya in brown premium chiffon, layered over a matching georgette inner with dark brown front panels and cuffs.",
+         "id" : "tie-dye-straight-abaya-brown",
+         "o" : 0,
          "tag" : "New",
-         "o" : 0
+         "img" : [
+            "tiedye-brown-1.jpg",
+            "tiedye-brown-2.jpg"
+         ],
+         "n" : "Tie & Dye Straight Abaya with Inner (Brown)",
+         "p" : 6499
       },
       {
-         "d" : "A flowing tie and dye straight abaya in pink premium chiffon, layered over a matching georgette inner with deep berry front panels and cuffs.",
-         "p" : 6499,
+         "tag" : "New",
          "img" : [
             "tiedye-pink-1.jpg",
             "tiedye-pink-2.jpg"
          ],
-         "cat" : "tiedye",
-         "n" : "Tie & Dye Straight Abaya with Inner (Pink)",
-         "id" : "tie-dye-straight-abaya-pink",
          "o" : 0,
-         "tag" : "New",
+         "id" : "tie-dye-straight-abaya-pink",
+         "cat" : "tiedye",
          "color" : "Pink",
          "f" : [
             "Tie and dye straight abaya with inner",
             "Fabric: premium chiffon, georgette inner",
             "Size: length 58, sleeves 23"
-         ]
+         ],
+         "d" : "A flowing tie and dye straight abaya in pink premium chiffon, layered over a matching georgette inner with deep berry front panels and cuffs.",
+         "p" : 6499,
+         "n" : "Tie & Dye Straight Abaya with Inner (Pink)"
       },
       {
-         "tag" : "New",
-         "color" : "Navy Blue",
          "f" : [
             "Front half zip with bow style neck",
             "Side pockets",
             "Fabric: nida",
             "Size: length 58, sleeves 23, chest 25"
          ],
-         "o" : 0,
-         "cat" : "formal",
-         "p" : 4999,
+         "color" : "Navy Blue",
          "d" : "A smart corporate abaya in navy blue nida with a front half zip, a bow at the neck and handy side pockets. Neat and comfortable for the office.",
+         "cat" : "formal",
+         "id" : "half-zip-bow-abaya-navy",
+         "o" : 0,
+         "tag" : "New",
          "img" : [
             "zip-bow-navy-1.jpg",
             "zip-bow-navy-2.jpg"
          ],
-         "id" : "half-zip-bow-abaya-navy",
-         "n" : "Half Zip Bow Abaya With Pockets (Navy Blue)"
+         "n" : "Half Zip Bow Abaya With Pockets (Navy Blue)",
+         "p" : 4999
       },
       {
-         "id" : "half-zip-bow-abaya-rose",
-         "n" : "Half Zip Bow Abaya With Pockets (Dusty Rose)",
          "img" : [
             "zip-bow-rose-1.jpg",
             "zip-bow-rose-2.jpg"
          ],
-         "d" : "A smart corporate abaya in dusty rose nida with a front half zip, a bow at the neck and handy side pockets. Neat and comfortable for the office.",
-         "p" : 4999,
-         "cat" : "formal",
-         "color" : "Dusty Rose",
          "tag" : "New",
+         "id" : "half-zip-bow-abaya-rose",
+         "o" : 0,
+         "color" : "Dusty Rose",
          "f" : [
             "Front half zip with bow style neck",
             "Side pockets",
             "Fabric: nida",
             "Size: length 58, sleeves 23, chest 25"
          ],
-         "o" : 0
+         "d" : "A smart corporate abaya in dusty rose nida with a front half zip, a bow at the neck and handy side pockets. Neat and comfortable for the office.",
+         "cat" : "formal",
+         "p" : 4999,
+         "n" : "Half Zip Bow Abaya With Pockets (Dusty Rose)"
       },
       {
-         "cat" : "formal",
+         "p" : 4999,
+         "n" : "Half Zip Bow Abaya With Pockets (Purple)",
          "img" : [
             "zip-bow-purple-1.jpg",
             "zip-bow-purple-2.jpg"
          ],
-         "p" : 4999,
-         "d" : "A smart corporate abaya in purple nida with a front half zip, a bow at the neck and handy side pockets. Neat and comfortable for the office.",
-         "n" : "Half Zip Bow Abaya With Pockets (Purple)",
-         "id" : "half-zip-bow-abaya-purple",
+         "tag" : "New",
          "o" : 0,
+         "id" : "half-zip-bow-abaya-purple",
+         "cat" : "formal",
+         "color" : "Purple",
+         "d" : "A smart corporate abaya in purple nida with a front half zip, a bow at the neck and handy side pockets. Neat and comfortable for the office.",
          "f" : [
             "Front half zip with bow style neck",
             "Side pockets",
             "Fabric: nida",
             "Size: length 58, sleeves 23, chest 25"
-         ],
-         "color" : "Purple",
-         "tag" : "New"
+         ]
       },
       {
          "o" : 0,
+         "id" : "half-zip-bow-abaya-maroon",
+         "d" : "A smart corporate abaya in dark maroon nida with a front half zip, a bow at the neck and handy side pockets. Neat and comfortable for the office.",
+         "color" : "Dark Maroon",
          "f" : [
             "Front half zip with bow style neck",
             "Side pockets",
             "Fabric: nida",
             "Size: length 58, sleeves 23, chest 25"
          ],
-         "tag" : "New",
-         "color" : "Dark Maroon",
-         "n" : "Half Zip Bow Abaya With Pockets (Dark Maroon)",
-         "id" : "half-zip-bow-abaya-maroon",
          "cat" : "formal",
-         "p" : 4999,
          "img" : [
             "zip-bow-maroon-1.jpg",
             "zip-bow-maroon-2.jpg"
          ],
-         "d" : "A smart corporate abaya in dark maroon nida with a front half zip, a bow at the neck and handy side pockets. Neat and comfortable for the office."
+         "tag" : "New",
+         "n" : "Half Zip Bow Abaya With Pockets (Dark Maroon)",
+         "p" : 4999
       },
       {
+         "n" : "Straight Abaya (Beige & Brown)",
+         "p" : 3999,
+         "o" : 0,
+         "id" : "straight-abaya-beige-brown",
+         "cat" : "formal",
+         "d" : "An easy straight abaya in beige nida georgette with contrast brown sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
+         "color" : "Beige & Brown",
+         "f" : [
+            "Straight abaya with contrast sleeves",
+            "Fabric: nida georgette",
+            "Size: length 56, sleeves 23"
+         ],
+         "tag" : "New",
          "img" : [
             "straight-beige-brown-1.jpg"
-         ],
-         "p" : 3999,
-         "d" : "An easy straight abaya in beige nida georgette with contrast brown sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
-         "cat" : "formal",
-         "n" : "Straight Abaya (Beige & Brown)",
-         "id" : "straight-abaya-beige-brown",
-         "o" : 0,
-         "f" : [
-            "Straight abaya with contrast sleeves",
-            "Fabric: nida georgette",
-            "Size: length 56, sleeves 23"
-         ],
-         "color" : "Beige & Brown",
-         "tag" : "New"
-      },
-      {
-         "tag" : "New",
-         "color" : "Beige & Black",
-         "f" : [
-            "Straight abaya with contrast sleeves",
-            "Fabric: nida georgette",
-            "Size: length 56, sleeves 23"
-         ],
-         "o" : 0,
-         "id" : "straight-abaya-beige-black",
-         "n" : "Straight Abaya (Beige & Black)",
-         "cat" : "formal",
-         "img" : [
-            "straight-beige-black-1.jpg"
-         ],
-         "p" : 3999,
-         "d" : "An easy straight abaya in beige nida georgette with contrast black sleeves and drawstring cuffs. Light and comfortable for everyday wear."
-      },
-      {
-         "n" : "Straight Abaya (Beige & Grey)",
-         "id" : "straight-abaya-beige-grey",
-         "cat" : "formal",
-         "d" : "An easy straight abaya in beige nida georgette with contrast grey sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
-         "p" : 3999,
-         "img" : [
-            "straight-beige-grey-1.jpg"
-         ],
-         "o" : 0,
-         "tag" : "New",
-         "color" : "Beige & Grey",
-         "f" : [
-            "Straight abaya with contrast sleeves",
-            "Fabric: nida georgette",
-            "Size: length 56, sleeves 23"
          ]
       },
       {
-         "color" : "Beige & Blue",
+         "p" : 3999,
+         "n" : "Straight Abaya (Beige & Black)",
+         "img" : [
+            "straight-beige-black-1.jpg"
+         ],
+         "tag" : "New",
+         "o" : 0,
+         "id" : "straight-abaya-beige-black",
+         "cat" : "formal",
+         "d" : "An easy straight abaya in beige nida georgette with contrast black sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
          "f" : [
             "Straight abaya with contrast sleeves",
             "Fabric: nida georgette",
             "Size: length 56, sleeves 23"
          ],
-         "tag" : "New",
-         "o" : 0,
-         "id" : "straight-abaya-beige-blue",
-         "n" : "Straight Abaya (Beige & Blue)",
+         "color" : "Beige & Black"
+      },
+      {
+         "n" : "Straight Abaya (Beige & Grey)",
+         "p" : 3999,
+         "f" : [
+            "Straight abaya with contrast sleeves",
+            "Fabric: nida georgette",
+            "Size: length 56, sleeves 23"
+         ],
+         "color" : "Beige & Grey",
+         "d" : "An easy straight abaya in beige nida georgette with contrast grey sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
          "cat" : "formal",
+         "id" : "straight-abaya-beige-grey",
+         "o" : 0,
+         "tag" : "New",
+         "img" : [
+            "straight-beige-grey-1.jpg"
+         ]
+      },
+      {
+         "p" : 3999,
+         "n" : "Straight Abaya (Beige & Blue)",
+         "tag" : "New",
          "img" : [
             "straight-beige-blue-1.jpg"
          ],
-         "d" : "An easy straight abaya in beige nida georgette with contrast blue sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
-         "p" : 3999
-      },
-      {
-         "n" : "Straight Abaya (Beige & Pink)",
-         "id" : "straight-abaya-beige-pink",
-         "d" : "An easy straight abaya in beige nida georgette with contrast pink sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
-         "img" : [
-            "straight-beige-pink-1.jpg"
-         ],
-         "p" : 3999,
          "cat" : "formal",
-         "o" : 0,
+         "d" : "An easy straight abaya in beige nida georgette with contrast blue sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
          "f" : [
             "Straight abaya with contrast sleeves",
             "Fabric: nida georgette",
             "Size: length 56, sleeves 23"
          ],
-         "tag" : "New",
-         "color" : "Beige & Pink"
+         "color" : "Beige & Blue",
+         "o" : 0,
+         "id" : "straight-abaya-beige-blue"
       },
       {
+         "p" : 3999,
+         "n" : "Straight Abaya (Beige & Pink)",
+         "img" : [
+            "straight-beige-pink-1.jpg"
+         ],
+         "tag" : "New",
          "cat" : "formal",
-         "p" : 5999,
+         "d" : "An easy straight abaya in beige nida georgette with contrast pink sleeves and drawstring cuffs. Light and comfortable for everyday wear.",
+         "color" : "Beige & Pink",
+         "f" : [
+            "Straight abaya with contrast sleeves",
+            "Fabric: nida georgette",
+            "Size: length 56, sleeves 23"
+         ],
+         "o" : 0,
+         "id" : "straight-abaya-beige-pink"
+      },
+      {
          "img" : [
             "crepe-black-1.jpg",
             "crepe-black-2.jpg"
          ],
-         "d" : "A clean straight abaya in black Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
-         "id" : "straight-crepe-abaya-black",
-         "n" : "Straight Crepe Abaya (Black)",
          "tag" : "New",
+         "color" : "Black",
          "f" : [
             "Straight abaya",
             "Fabric: Korean nida premium crepe",
             "Size: length 56, sleeves 23"
          ],
-         "color" : "Black",
-         "o" : 0
+         "d" : "A clean straight abaya in black Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
+         "cat" : "formal",
+         "o" : 0,
+         "id" : "straight-crepe-abaya-black",
+         "p" : 5999,
+         "n" : "Straight Crepe Abaya (Black)"
       },
       {
          "cat" : "formal",
-         "img" : [
-            "crepe-grey-1.jpg",
-            "crepe-grey-2.jpg"
-         ],
-         "d" : "A tailored coat style abaya in grey Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
-         "p" : 5999,
-         "n" : "Straight Coat Style Abaya (Grey)",
-         "id" : "straight-coat-style-abaya-grey",
-         "o" : 0,
-         "tag" : "New",
          "f" : [
             "Straight coat style abaya",
             "Fabric: Korean nida premium crepe",
             "Size: length 56, sleeves 23"
          ],
-         "color" : "Grey"
+         "color" : "Grey",
+         "d" : "A tailored coat style abaya in grey Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
+         "id" : "straight-coat-style-abaya-grey",
+         "o" : 0,
+         "img" : [
+            "crepe-grey-1.jpg",
+            "crepe-grey-2.jpg"
+         ],
+         "tag" : "New",
+         "n" : "Straight Coat Style Abaya (Grey)",
+         "p" : 5999
       },
       {
-         "tag" : "New",
+         "n" : "Straight Crepe Abaya (Brown)",
+         "p" : 5999,
+         "id" : "straight-crepe-abaya-brown",
+         "o" : 0,
+         "d" : "A clean straight abaya in brown Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
+         "color" : "Brown",
          "f" : [
             "Straight abaya",
             "Fabric: Korean nida premium crepe",
             "Size: length 56, sleeves 23"
          ],
-         "color" : "Brown",
-         "o" : 0,
          "cat" : "formal",
          "img" : [
             "crepe-brown-1.jpg",
             "crepe-brown-2.jpg"
          ],
-         "p" : 5999,
-         "d" : "A clean straight abaya in brown Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
-         "id" : "straight-crepe-abaya-brown",
-         "n" : "Straight Crepe Abaya (Brown)"
+         "tag" : "New"
       },
       {
+         "p" : 5999,
+         "n" : "Straight Crepe Abaya (Green)",
+         "img" : [
+            "crepe-green-1.jpg",
+            "crepe-green-2.jpg"
+         ],
          "tag" : "New",
+         "d" : "A clean straight abaya in green Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
          "f" : [
             "Straight abaya",
             "Fabric: Korean nida premium crepe",
             "Size: length 56, sleeves 23"
          ],
          "color" : "Green",
-         "o" : 0,
          "cat" : "formal",
-         "d" : "A clean straight abaya in green Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
-         "img" : [
-            "crepe-green-1.jpg",
-            "crepe-green-2.jpg"
-         ],
-         "p" : 5999,
-         "id" : "straight-crepe-abaya-green",
-         "n" : "Straight Crepe Abaya (Green)"
+         "o" : 0,
+         "id" : "straight-crepe-abaya-green"
       },
       {
-         "o" : 0,
-         "tag" : "New",
-         "color" : "Blue",
-         "f" : [
-            "Straight abaya",
-            "Fabric: Korean nida premium crepe",
-            "Size: length 56, sleeves 23"
-         ],
          "img" : [
             "crepe-blue-1.jpg",
             "crepe-blue-2.jpg"
          ],
-         "d" : "A clean straight abaya in blue Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
-         "p" : 5999,
-         "cat" : "formal",
-         "n" : "Straight Crepe Abaya (Blue)",
-         "id" : "straight-crepe-abaya-blue"
-      },
-      {
-         "o" : 0,
          "tag" : "New",
+         "cat" : "formal",
          "f" : [
             "Straight abaya",
             "Fabric: Korean nida premium crepe",
             "Size: length 56, sleeves 23"
          ],
-         "color" : "Beige",
-         "n" : "Straight Crepe Abaya (Beige)",
-         "id" : "straight-crepe-abaya-beige",
+         "color" : "Blue",
+         "d" : "A clean straight abaya in blue Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
+         "id" : "straight-crepe-abaya-blue",
+         "o" : 0,
          "p" : 5999,
-         "d" : "A clean straight abaya in beige Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
+         "n" : "Straight Crepe Abaya (Blue)"
+      },
+      {
+         "p" : 5999,
+         "n" : "Straight Crepe Abaya (Beige)",
          "img" : [
             "crepe-beige-1.jpg",
             "crepe-beige-2.jpg"
          ],
-         "cat" : "formal"
+         "tag" : "New",
+         "cat" : "formal",
+         "f" : [
+            "Straight abaya",
+            "Fabric: Korean nida premium crepe",
+            "Size: length 56, sleeves 23"
+         ],
+         "d" : "A clean straight abaya in beige Korean nida premium crepe. Polished and comfortable for the office, meetings and formal days.",
+         "color" : "Beige",
+         "o" : 0,
+         "id" : "straight-crepe-abaya-beige"
       },
       {
+         "n" : "Hand Gloves (Skin)",
+         "p" : 200,
+         "id" : "hand-gloves-skin",
          "o" : 0,
-         "tag" : "",
+         "color" : "Skin",
+         "d" : "Soft, stretchy full hand gloves in skin to complete your modest look.",
          "f" : [
             "Full hand gloves"
          ],
-         "color" : "Skin",
          "cat" : "accessories",
-         "p" : 200,
          "img" : [
             "gloves-skin.jpg"
-         ],
-         "d" : "Soft, stretchy full hand gloves in skin to complete your modest look.",
-         "n" : "Hand Gloves (Skin)",
-         "id" : "hand-gloves-skin"
-      },
-      {
-         "n" : "Hand Gloves (Black)",
-         "id" : "hand-gloves-black",
-         "img" : [
-            "gloves-black.jpg"
-         ],
-         "d" : "Soft, stretchy full hand gloves in black to complete your modest look.",
-         "p" : 200,
-         "cat" : "accessories",
-         "o" : 0,
-         "color" : "Black",
-         "f" : [
-            "Full hand gloves"
          ],
          "tag" : ""
       },
       {
+         "o" : 0,
+         "id" : "hand-gloves-black",
+         "cat" : "accessories",
+         "f" : [
+            "Full hand gloves"
+         ],
+         "d" : "Soft, stretchy full hand gloves in black to complete your modest look.",
+         "color" : "Black",
+         "tag" : "",
+         "img" : [
+            "gloves-black.jpg"
+         ],
+         "n" : "Hand Gloves (Black)",
+         "p" : 200
+      },
+      {
+         "p" : 200,
          "n" : "Ankle Stocking Socks (Skin & Black)",
-         "id" : "ankle-stocking-socks",
+         "tag" : "",
          "img" : [
             "ankle-socks.jpg"
          ],
-         "d" : "Sheer ankle stocking socks in skin with black detail, light and comfortable under any abaya.",
-         "p" : 200,
          "cat" : "accessories",
-         "o" : 0,
-         "tag" : "",
+         "color" : "Skin & Black",
          "f" : [
             "Ankle stocking socks"
          ],
-         "color" : "Skin & Black"
+         "d" : "Sheer ankle stocking socks in skin with black detail, light and comfortable under any abaya.",
+         "o" : 0,
+         "id" : "ankle-stocking-socks"
       },
       {
+         "tag" : "",
+         "img" : [
+            "pins-large.jpg"
+         ],
+         "o" : 0,
+         "id" : "hijab-pins-large",
          "f" : [
             "Hijab pins",
             "Size: large"
          ],
-         "color" : "Colourful",
-         "tag" : "",
-         "o" : 0,
-         "p" : 150,
          "d" : "A wheel of colourful large hijab pins to hold your hijab neatly in place.",
-         "img" : [
-            "pins-large.jpg"
-         ],
+         "color" : "Colourful",
          "cat" : "accessories",
-         "id" : "hijab-pins-large",
+         "p" : 150,
          "n" : "Hijab Pins (Large)"
       },
       {
-         "cat" : "accessories",
-         "d" : "A wheel of colourful medium hijab pins to hold your hijab neatly in place.",
-         "img" : [
-            "pins-medium.jpg"
-         ],
-         "p" : 100,
-         "id" : "hijab-pins-medium",
          "n" : "Hijab Pins (Medium)",
-         "color" : "Colourful",
+         "p" : 100,
+         "cat" : "accessories",
          "f" : [
             "Hijab pins",
             "Size: medium"
          ],
+         "color" : "Colourful",
+         "d" : "A wheel of colourful medium hijab pins to hold your hijab neatly in place.",
+         "id" : "hijab-pins-medium",
+         "o" : 0,
          "tag" : "",
-         "o" : 0
+         "img" : [
+            "pins-medium.jpg"
+         ]
       },
       {
-         "n" : "Hijab Pins (Small)",
-         "id" : "hijab-pins-small",
-         "d" : "A wheel of colourful small hijab pins to hold your hijab neatly in place.",
-         "p" : 50,
+         "tag" : "",
          "img" : [
             "pins-small.jpg"
          ],
-         "cat" : "accessories",
-         "o" : 0,
+         "color" : "Colourful",
+         "d" : "A wheel of colourful small hijab pins to hold your hijab neatly in place.",
          "f" : [
             "Hijab pins",
             "Size: small"
          ],
-         "tag" : "",
-         "color" : "Colourful"
+         "cat" : "accessories",
+         "id" : "hijab-pins-small",
+         "o" : 0,
+         "p" : 50,
+         "n" : "Hijab Pins (Small)"
       },
       {
          "tag" : "",
+         "img" : [
+            "pins-set.jpg"
+         ],
+         "id" : "hijab-pins-set",
+         "o" : 0,
+         "cat" : "accessories",
          "color" : "Colourful",
+         "d" : "A set of colourful hijab pins in small, medium and large sizes.",
          "f" : [
             "Hijab pins set",
             "Sizes: small, medium and large"
          ],
-         "o" : 0,
-         "id" : "hijab-pins-set",
-         "n" : "Hijab Pins Set (Small, Medium & Large)",
-         "cat" : "accessories",
          "p" : 250,
-         "img" : [
-            "pins-set.jpg"
-         ],
-         "d" : "A set of colourful hijab pins in small, medium and large sizes."
+         "n" : "Hijab Pins Set (Small, Medium & Large)"
       },
       {
-         "color" : "Silver, Gold, Rose Gold, Gunmetal",
+         "tag" : "New",
+         "img" : [
+            "hijab-magnets-4.jpg"
+         ],
+         "o" : 0,
+         "id" : "hijab-magnets-metallic",
+         "cat" : "accessories",
+         "d" : "No-snag hijab magnets in four metallic shades. Hold your hijab in place without pins or holes in the fabric.",
          "f" : [
             "Set of 4 hijab magnets",
             "Silver, gold, rose gold and gunmetal",
             "No-snag, no pin holes"
          ],
-         "tag" : "New",
-         "o" : 0,
+         "color" : "Silver, Gold, Rose Gold, Gunmetal",
          "p" : 500,
-         "img" : [
-            "hijab-magnets-4.jpg"
-         ],
-         "d" : "No-snag hijab magnets in four metallic shades. Hold your hijab in place without pins or holes in the fabric.",
-         "cat" : "accessories",
-         "id" : "hijab-magnets-metallic",
          "n" : "Hijab Magnets (Metallic, Set of 4)"
       },
       {
-         "o" : 0,
+         "n" : "Hijab Magnets (Multicolor, Set of 12)",
+         "p" : 1000,
+         "d" : "No-snag hijab magnets in 12 soft matte colours and a pearl finish, so there is one to match every hijab.",
+         "color" : "Multicolor",
          "f" : [
             "Set of 12 hijab magnets",
             "Multicolor matte shades with a pearl",
             "No-snag, no pin holes"
          ],
-         "tag" : "New",
-         "color" : "Multicolor",
-         "n" : "Hijab Magnets (Multicolor, Set of 12)",
+         "cat" : "accessories",
          "id" : "hijab-magnets-multicolor",
-         "d" : "No-snag hijab magnets in 12 soft matte colours and a pearl finish, so there is one to match every hijab.",
+         "o" : 0,
          "img" : [
             "hijab-magnets-12.jpg"
          ],
-         "p" : 1000,
-         "cat" : "accessories"
+         "tag" : "New"
       },
       {
-         "o" : 0,
-         "tag" : "",
-         "f" : [
-            "Naqab"
-         ],
-         "color" : "Black",
+         "p" : 300,
          "n" : "Naqab (Black)",
-         "id" : "naqab-black",
-         "d" : "A soft, breathable naqab in black, comfortable to wear all day.",
+         "tag" : "",
          "img" : [
             "naqab-black.jpg"
          ],
-         "p" : 300,
-         "cat" : "hijab"
+         "cat" : "hijab",
+         "f" : [
+            "Naqab"
+         ],
+         "d" : "A soft, breathable naqab in black, comfortable to wear all day.",
+         "color" : "Black",
+         "id" : "naqab-black",
+         "o" : 0
       },
       {
-         "id" : "naqab-skin",
          "n" : "Naqab (Skin)",
-         "cat" : "hijab",
-         "img" : [
-            "naqab-skin.jpg"
-         ],
-         "d" : "A soft, breathable naqab in skin, comfortable to wear all day.",
          "p" : 300,
+         "cat" : "hijab",
          "color" : "Skin",
          "f" : [
             "Naqab"
          ],
+         "d" : "A soft, breathable naqab in skin, comfortable to wear all day.",
+         "o" : 0,
+         "id" : "naqab-skin",
          "tag" : "",
-         "o" : 0
+         "img" : [
+            "naqab-skin.jpg"
+         ]
       },
       {
-         "n" : "Hijab with Naqab, Georgette Chiffon (Black)",
-         "id" : "hijab-with-naqab-georgette-black",
-         "p" : 1200,
+         "tag" : "New",
          "img" : [
             "hijab-naqab-georgette-black.jpg"
          ],
-         "d" : "A black hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
          "cat" : "hijab",
-         "o" : 0,
          "f" : [
             "Hijab with naqab",
             "Fabric: georgette chiffon",
             "Colour: black"
          ],
          "color" : "Black",
-         "tag" : "New"
+         "d" : "A black hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
+         "o" : 0,
+         "id" : "hijab-with-naqab-georgette-black",
+         "p" : 1200,
+         "n" : "Hijab with Naqab, Georgette Chiffon (Black)"
       },
       {
-         "o" : 0,
+         "p" : 1200,
+         "n" : "Hijab with Naqab, Georgette Chiffon (White)",
          "tag" : "New",
+         "img" : [
+            "hijab-naqab-georgette-white.jpg"
+         ],
+         "cat" : "hijab",
+         "color" : "White",
+         "d" : "A white hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
          "f" : [
             "Hijab with naqab",
             "Fabric: georgette chiffon",
             "Colour: white"
          ],
-         "color" : "White",
-         "n" : "Hijab with Naqab, Georgette Chiffon (White)",
-         "id" : "hijab-with-naqab-georgette-white",
-         "cat" : "hijab",
-         "d" : "A white hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
-         "img" : [
-            "hijab-naqab-georgette-white.jpg"
-         ],
-         "p" : 1200
+         "o" : 0,
+         "id" : "hijab-with-naqab-georgette-white"
       },
       {
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: georgette chiffon",
-            "Colour: pink"
-         ],
-         "color" : "Pink",
-         "tag" : "New",
-         "o" : 0,
-         "d" : "A pink hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
          "img" : [
             "hijab-naqab-georgette-pink.jpg"
          ],
-         "p" : 1200,
-         "cat" : "hijab",
+         "tag" : "New",
          "id" : "hijab-with-naqab-georgette-pink",
+         "o" : 0,
+         "cat" : "hijab",
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: georgette chiffon",
+            "Colour: pink"
+         ],
+         "color" : "Pink",
+         "d" : "A pink hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
+         "p" : 1200,
          "n" : "Hijab with Naqab, Georgette Chiffon (Pink)"
       },
       {
-         "tag" : "New",
+         "o" : 0,
+         "id" : "hijab-with-naqab-georgette-blue",
+         "d" : "A blue hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
+         "color" : "Blue",
          "f" : [
             "Hijab with naqab",
             "Fabric: georgette chiffon",
             "Colour: blue"
          ],
-         "color" : "Blue",
-         "o" : 0,
-         "id" : "hijab-with-naqab-georgette-blue",
-         "n" : "Hijab with Naqab, Georgette Chiffon (Blue)",
-         "p" : 1200,
-         "d" : "A blue hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
+         "cat" : "hijab",
          "img" : [
             "hijab-naqab-georgette-blue.jpg"
          ],
-         "cat" : "hijab"
+         "tag" : "New",
+         "n" : "Hijab with Naqab, Georgette Chiffon (Blue)",
+         "p" : 1200
       },
       {
          "n" : "Hijab with Naqab, Georgette Chiffon (Fawn)",
-         "id" : "hijab-with-naqab-georgette-fawn",
-         "d" : "A fawn hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
          "p" : 1200,
+         "d" : "A fawn hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
+         "color" : "Fawn",
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: georgette chiffon",
+            "Colour: fawn"
+         ],
+         "cat" : "hijab",
+         "o" : 0,
+         "id" : "hijab-with-naqab-georgette-fawn",
          "img" : [
             "hijab-naqab-georgette-fawn.jpg"
-         ],
-         "cat" : "hijab",
-         "o" : 0,
-         "tag" : "New",
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: georgette chiffon",
-            "Colour: fawn"
-         ],
-         "color" : "Fawn"
-      },
-      {
-         "o" : 0,
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: georgette chiffon",
-            "Colour: brown"
-         ],
-         "color" : "Brown",
-         "tag" : "New",
-         "cat" : "hijab",
-         "img" : [
-            "hijab-naqab-georgette-brown.jpg"
-         ],
-         "p" : 1200,
-         "d" : "A brown hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
-         "n" : "Hijab with Naqab, Georgette Chiffon (Brown)",
-         "id" : "hijab-with-naqab-georgette-brown"
-      },
-      {
-         "n" : "Hijab with Naqab, Crinkle Chiffon (Blue)",
-         "id" : "hijab-with-naqab-crinkle-blue",
-         "d" : "A blue hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
-         "img" : [
-            "hijab-naqab-crinkle-blue.jpg"
-         ],
-         "p" : 1800,
-         "cat" : "hijab",
-         "o" : 0,
-         "tag" : "New",
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: crinkle chiffon",
-            "Colour: blue"
-         ],
-         "color" : "Blue"
-      },
-      {
-         "o" : 0,
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: crinkle chiffon",
-            "Colour: black"
-         ],
-         "tag" : "New",
-         "color" : "Black",
-         "cat" : "hijab",
-         "d" : "A black hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
-         "img" : [
-            "hijab-naqab-crinkle-black.jpg"
-         ],
-         "p" : 1800,
-         "n" : "Hijab with Naqab, Crinkle Chiffon (Black)",
-         "id" : "hijab-with-naqab-crinkle-black"
-      },
-      {
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: crinkle chiffon",
-            "Colour: fawn"
-         ],
-         "color" : "Fawn",
-         "tag" : "New",
-         "o" : 0,
-         "id" : "hijab-with-naqab-crinkle-fawn",
-         "n" : "Hijab with Naqab, Crinkle Chiffon (Fawn)",
-         "d" : "A fawn hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
-         "img" : [
-            "hijab-naqab-crinkle-fawn.jpg"
-         ],
-         "p" : 1800,
-         "cat" : "hijab"
-      },
-      {
-         "o" : 0,
-         "color" : "Pink",
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: crinkle chiffon",
-            "Colour: pink"
-         ],
-         "tag" : "New",
-         "img" : [
-            "hijab-naqab-crinkle-pink.jpg"
-         ],
-         "p" : 1800,
-         "d" : "A pink hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
-         "cat" : "hijab",
-         "n" : "Hijab with Naqab, Crinkle Chiffon (Pink)",
-         "id" : "hijab-with-naqab-crinkle-pink"
-      },
-      {
-         "n" : "Hijab with Naqab, Crinkle Chiffon (Brown)",
-         "id" : "hijab-with-naqab-crinkle-brown",
-         "cat" : "hijab",
-         "d" : "A brown hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
-         "img" : [
-            "hijab-naqab-crinkle-brown.jpg"
-         ],
-         "p" : 1800,
-         "o" : 0,
-         "color" : "Brown",
-         "f" : [
-            "Hijab with naqab",
-            "Fabric: crinkle chiffon",
-            "Colour: brown"
          ],
          "tag" : "New"
       },
       {
-         "p" : 1800,
-         "d" : "A green hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
+         "tag" : "New",
          "img" : [
-            "hijab-naqab-crinkle-green.jpg"
+            "hijab-naqab-georgette-brown.jpg"
+         ],
+         "o" : 0,
+         "id" : "hijab-with-naqab-georgette-brown",
+         "color" : "Brown",
+         "d" : "A brown hijab with attached naqab in soft georgette chiffon. Easy to wear, breathable and gives full coverage.",
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: georgette chiffon",
+            "Colour: brown"
          ],
          "cat" : "hijab",
-         "id" : "hijab-with-naqab-crinkle-green",
-         "n" : "Hijab with Naqab, Crinkle Chiffon (Green)",
+         "p" : 1200,
+         "n" : "Hijab with Naqab, Georgette Chiffon (Brown)"
+      },
+      {
+         "p" : 1800,
+         "n" : "Hijab with Naqab, Crinkle Chiffon (Blue)",
+         "img" : [
+            "hijab-naqab-crinkle-blue.jpg"
+         ],
          "tag" : "New",
-         "color" : "Green",
+         "d" : "A blue hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
+         "color" : "Blue",
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: crinkle chiffon",
+            "Colour: blue"
+         ],
+         "cat" : "hijab",
+         "id" : "hijab-with-naqab-crinkle-blue",
+         "o" : 0
+      },
+      {
+         "p" : 1800,
+         "n" : "Hijab with Naqab, Crinkle Chiffon (Black)",
+         "tag" : "New",
+         "img" : [
+            "hijab-naqab-crinkle-black.jpg"
+         ],
+         "o" : 0,
+         "id" : "hijab-with-naqab-crinkle-black",
+         "cat" : "hijab",
+         "d" : "A black hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
+         "color" : "Black",
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: crinkle chiffon",
+            "Colour: black"
+         ]
+      },
+      {
+         "o" : 0,
+         "id" : "hijab-with-naqab-crinkle-fawn",
+         "cat" : "hijab",
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: crinkle chiffon",
+            "Colour: fawn"
+         ],
+         "d" : "A fawn hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
+         "color" : "Fawn",
+         "img" : [
+            "hijab-naqab-crinkle-fawn.jpg"
+         ],
+         "tag" : "New",
+         "n" : "Hijab with Naqab, Crinkle Chiffon (Fawn)",
+         "p" : 1800
+      },
+      {
+         "p" : 1800,
+         "n" : "Hijab with Naqab, Crinkle Chiffon (Pink)",
+         "tag" : "New",
+         "img" : [
+            "hijab-naqab-crinkle-pink.jpg"
+         ],
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: crinkle chiffon",
+            "Colour: pink"
+         ],
+         "d" : "A pink hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
+         "color" : "Pink",
+         "cat" : "hijab",
+         "id" : "hijab-with-naqab-crinkle-pink",
+         "o" : 0
+      },
+      {
+         "cat" : "hijab",
+         "f" : [
+            "Hijab with naqab",
+            "Fabric: crinkle chiffon",
+            "Colour: brown"
+         ],
+         "d" : "A brown hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
+         "color" : "Brown",
+         "o" : 0,
+         "id" : "hijab-with-naqab-crinkle-brown",
+         "tag" : "New",
+         "img" : [
+            "hijab-naqab-crinkle-brown.jpg"
+         ],
+         "n" : "Hijab with Naqab, Crinkle Chiffon (Brown)",
+         "p" : 1800
+      },
+      {
+         "d" : "A green hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
          "f" : [
             "Hijab with naqab",
             "Fabric: crinkle chiffon",
             "Colour: green"
          ],
-         "o" : 0
+         "color" : "Green",
+         "cat" : "hijab",
+         "id" : "hijab-with-naqab-crinkle-green",
+         "o" : 0,
+         "tag" : "New",
+         "img" : [
+            "hijab-naqab-crinkle-green.jpg"
+         ],
+         "n" : "Hijab with Naqab, Crinkle Chiffon (Green)",
+         "p" : 1800
       },
       {
+         "n" : "Hijab with Naqab, Crinkle Chiffon (White)",
+         "p" : 1800,
+         "cat" : "hijab",
+         "d" : "A white hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
          "color" : "White",
-         "tag" : "New",
          "f" : [
             "Hijab with naqab",
             "Fabric: crinkle chiffon",
             "Colour: white"
          ],
          "o" : 0,
-         "d" : "A white hijab with attached naqab in soft crinkle chiffon. Easy to wear, breathable and gives full coverage.",
+         "id" : "hijab-with-naqab-crinkle-white",
+         "tag" : "New",
          "img" : [
             "hijab-naqab-crinkle-white.jpg"
-         ],
-         "p" : 1800,
-         "cat" : "hijab",
-         "id" : "hijab-with-naqab-crinkle-white",
-         "n" : "Hijab with Naqab, Crinkle Chiffon (White)"
+         ]
       },
       {
-         "img" : [
-            "hijab-naqab-satin-fawn.jpg"
-         ],
-         "d" : "A fawn hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
-         "p" : 1500,
-         "cat" : "hijab",
-         "id" : "hijab-with-naqab-satin-fawn",
-         "n" : "Hijab with Naqab, Satin Silk (Fawn)",
          "f" : [
             "Hijab with naqab",
             "Fabric: satin silk",
             "Colour: fawn"
          ],
          "color" : "Fawn",
+         "d" : "A fawn hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
+         "cat" : "hijab",
+         "id" : "hijab-with-naqab-satin-fawn",
+         "o" : 0,
          "tag" : "New",
-         "o" : 0
+         "img" : [
+            "hijab-naqab-satin-fawn.jpg"
+         ],
+         "n" : "Hijab with Naqab, Satin Silk (Fawn)",
+         "p" : 1500
       },
       {
-         "n" : "Hijab with Naqab, Satin Silk (Brown)",
-         "id" : "hijab-with-naqab-satin-brown",
-         "p" : 1500,
+         "tag" : "New",
          "img" : [
             "hijab-naqab-satin-brown.jpg"
          ],
-         "d" : "A brown hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
-         "cat" : "hijab",
-         "o" : 0,
-         "color" : "Brown",
-         "tag" : "New",
          "f" : [
             "Hijab with naqab",
             "Fabric: satin silk",
             "Colour: brown"
-         ]
+         ],
+         "d" : "A brown hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
+         "color" : "Brown",
+         "cat" : "hijab",
+         "id" : "hijab-with-naqab-satin-brown",
+         "o" : 0,
+         "p" : 1500,
+         "n" : "Hijab with Naqab, Satin Silk (Brown)"
       },
       {
-         "img" : [
-            "hijab-naqab-satin-pink.jpg"
-         ],
-         "d" : "A pink hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
-         "p" : 1500,
-         "cat" : "hijab",
          "n" : "Hijab with Naqab, Satin Silk (Pink)",
-         "id" : "hijab-with-naqab-satin-pink",
-         "o" : 0,
+         "p" : 1500,
+         "d" : "A pink hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
+         "color" : "Pink",
          "f" : [
             "Hijab with naqab",
             "Fabric: satin silk",
             "Colour: pink"
          ],
-         "color" : "Pink",
-         "tag" : "New"
+         "cat" : "hijab",
+         "o" : 0,
+         "id" : "hijab-with-naqab-satin-pink",
+         "tag" : "New",
+         "img" : [
+            "hijab-naqab-satin-pink.jpg"
+         ]
       },
       {
-         "n" : "Hijab with Naqab, Satin Silk (Black)",
-         "id" : "hijab-with-naqab-satin-black",
-         "d" : "A black hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
          "img" : [
             "hijab-naqab-satin-black.jpg"
          ],
-         "p" : 1500,
-         "cat" : "hijab",
+         "tag" : "New",
          "o" : 0,
+         "id" : "hijab-with-naqab-satin-black",
+         "cat" : "hijab",
+         "color" : "Black",
+         "d" : "A black hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
          "f" : [
             "Hijab with naqab",
             "Fabric: satin silk",
             "Colour: black"
          ],
-         "tag" : "New",
-         "color" : "Black"
+         "p" : 1500,
+         "n" : "Hijab with Naqab, Satin Silk (Black)"
       },
       {
+         "p" : 1500,
+         "n" : "Hijab with Naqab, Satin Silk (White)",
+         "tag" : "New",
+         "img" : [
+            "hijab-naqab-satin-white.jpg"
+         ],
+         "id" : "hijab-with-naqab-satin-white",
+         "o" : 0,
+         "cat" : "hijab",
+         "d" : "A white hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
          "f" : [
             "Hijab with naqab",
             "Fabric: satin silk",
             "Colour: white"
          ],
-         "color" : "White",
-         "tag" : "New",
-         "o" : 0,
-         "id" : "hijab-with-naqab-satin-white",
-         "n" : "Hijab with Naqab, Satin Silk (White)",
-         "cat" : "hijab",
-         "d" : "A white hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
-         "img" : [
-            "hijab-naqab-satin-white.jpg"
-         ],
-         "p" : 1500
+         "color" : "White"
       },
       {
-         "o" : 0,
+         "p" : 1500,
+         "n" : "Hijab with Naqab, Satin Silk (Blue)",
+         "tag" : "New",
+         "img" : [
+            "hijab-naqab-satin-blue.jpg"
+         ],
          "f" : [
             "Hijab with naqab",
             "Fabric: satin silk",
             "Colour: blue"
          ],
-         "color" : "Blue",
-         "tag" : "New",
-         "p" : 1500,
-         "img" : [
-            "hijab-naqab-satin-blue.jpg"
-         ],
          "d" : "A blue hijab with attached naqab in soft satin silk. Easy to wear, breathable and gives full coverage.",
+         "color" : "Blue",
          "cat" : "hijab",
-         "n" : "Hijab with Naqab, Satin Silk (Blue)",
-         "id" : "hijab-with-naqab-satin-blue"
+         "id" : "hijab-with-naqab-satin-blue",
+         "o" : 0
       },
       {
+         "tag" : "New",
+         "img" : [
+            "mask-printed-pink.jpg"
+         ],
+         "id" : "printed-face-mask-pink",
+         "o" : 0,
+         "d" : "A soft printed face mask in pink with a paisley print, made from 100% cotton. Breathable and comfortable with a hijab.",
+         "color" : "Pink",
          "f" : [
             "Printed face mask",
             "Fabric: 100% cotton",
             "Breathable, reusable"
          ],
-         "color" : "Pink",
-         "tag" : "New",
-         "o" : 0,
-         "id" : "printed-face-mask-pink",
-         "n" : "Printed Face Mask (Pink)",
          "cat" : "hijab",
-         "d" : "A soft printed face mask in pink with a paisley print, made from 100% cotton. Breathable and comfortable with a hijab.",
-         "img" : [
-            "mask-printed-pink.jpg"
-         ],
-         "p" : 250
+         "p" : 250,
+         "n" : "Printed Face Mask (Pink)"
       },
       {
-         "o" : 0,
+         "img" : [
+            "mask-printed-black.jpg"
+         ],
+         "tag" : "New",
+         "d" : "A black printed face mask with colourful embroidered-look florals, in soft lawn cotton.",
          "color" : "Black",
          "f" : [
             "Printed face mask",
             "Fabric: lawn / cotton",
             "Breathable, reusable"
          ],
-         "tag" : "New",
          "cat" : "hijab",
-         "img" : [
-            "mask-printed-black.jpg"
-         ],
+         "id" : "printed-face-mask-black",
+         "o" : 0,
          "p" : 250,
-         "d" : "A black printed face mask with colourful embroidered-look florals, in soft lawn cotton.",
-         "n" : "Printed Face Mask (Black)",
-         "id" : "printed-face-mask-black"
+         "n" : "Printed Face Mask (Black)"
       },
       {
-         "n" : "Printed Lawn Face Mask (Assorted Designs)",
-         "id" : "printed-lawn-face-mask",
-         "cat" : "hijab",
          "p" : 250,
+         "n" : "Printed Lawn Face Mask (Assorted Designs)",
          "img" : [
             "mask-lawn-1.jpg",
             "mask-lawn-2.jpg",
@@ -1596,612 +1608,621 @@
             "mask-lawn-7.jpg",
             "mask-lawn-8.jpg"
          ],
+         "tag" : "New",
          "d" : "Printed face masks in soft lawn cotton, available in a range of floral and pattern designs. Tell us your design when you order on WhatsApp.",
-         "o" : 0,
+         "color" : "Assorted",
          "f" : [
             "Printed face mask",
             "Fabric: lawn / cotton",
             "8 designs to choose from"
          ],
-         "tag" : "New",
-         "color" : "Assorted"
+         "cat" : "hijab",
+         "o" : 0,
+         "id" : "printed-lawn-face-mask"
       },
       {
+         "n" : "Printed Face Mask, Pack of 5 (Bold Prints)",
+         "p" : 1100,
+         "id" : "printed-face-mask-pack-5-bold",
          "o" : 0,
+         "d" : "A pack of 5 printed face masks in bold floral and daisy prints, made from 100% cotton.",
          "f" : [
             "Pack of 5 face masks",
             "Fabric: 100% cotton",
             "Assorted bold prints"
          ],
          "color" : "Multicolor",
-         "tag" : "New",
-         "n" : "Printed Face Mask, Pack of 5 (Bold Prints)",
-         "id" : "printed-face-mask-pack-5-bold",
          "cat" : "hijab",
-         "p" : 1100,
          "img" : [
             "mask-pack5-bold-v.jpg"
          ],
-         "d" : "A pack of 5 printed face masks in bold floral and daisy prints, made from 100% cotton."
+         "tag" : "New"
       },
       {
-         "o" : 0,
-         "tag" : "New",
          "f" : [
             "Pack of 5 face masks",
             "Fabric: 100% cotton",
             "Assorted pastel prints"
          ],
+         "d" : "A pack of 5 printed face masks in soft pastel florals, made from 100% cotton.",
          "color" : "Multicolor",
          "cat" : "hijab",
-         "p" : 1100,
+         "o" : 0,
+         "id" : "printed-face-mask-pack-5-pastel",
+         "tag" : "New",
          "img" : [
             "mask-pack5-pastel.jpg"
          ],
-         "d" : "A pack of 5 printed face masks in soft pastel florals, made from 100% cotton.",
          "n" : "Printed Face Mask, Pack of 5 (Pastel Prints)",
-         "id" : "printed-face-mask-pack-5-pastel"
+         "p" : 1100
       },
       {
+         "p" : 1100,
+         "n" : "Plain Face Mask, Pack of 5",
+         "img" : [
+            "mask-pack5-plain-v.jpg"
+         ],
+         "tag" : "New",
          "f" : [
             "Pack of 5 face masks",
             "Fabric: 100% cotton / lawn",
             "5 solid colours"
          ],
-         "color" : "Yellow, Purple, Lilac, Green, Grey",
-         "tag" : "New",
-         "o" : 0,
-         "cat" : "hijab",
-         "p" : 1100,
-         "img" : [
-            "mask-pack5-plain-v.jpg"
-         ],
          "d" : "A pack of 5 plain face masks in yellow, purple, lilac, green and grey, made from 100% cotton lawn.",
-         "id" : "plain-face-mask-pack-5",
-         "n" : "Plain Face Mask, Pack of 5"
+         "color" : "Yellow, Purple, Lilac, Green, Grey",
+         "cat" : "hijab",
+         "o" : 0,
+         "id" : "plain-face-mask-pack-5"
       },
       {
-         "n" : "Thumb Socks (Skin)",
-         "id" : "thumb-socks-skin",
-         "cat" : "accessories",
-         "p" : 250,
+         "tag" : "",
          "img" : [
             "thumb-socks-skin.jpg"
          ],
-         "d" : "Soft thumb socks in skin, easy to wear with sandals and for prayer.",
-         "o" : 0,
          "f" : [
             "Thumb socks"
          ],
-         "tag" : "",
-         "color" : "Skin"
+         "color" : "Skin",
+         "d" : "Soft thumb socks in skin, easy to wear with sandals and for prayer.",
+         "cat" : "accessories",
+         "o" : 0,
+         "id" : "thumb-socks-skin",
+         "p" : 250,
+         "n" : "Thumb Socks (Skin)"
       },
       {
-         "o" : 0,
+         "n" : "Thumb Socks (Black)",
+         "p" : 250,
+         "color" : "Black",
          "f" : [
             "Thumb socks"
          ],
-         "color" : "Black",
-         "tag" : "",
-         "cat" : "accessories",
-         "p" : 250,
          "d" : "Soft thumb socks in black, easy to wear with sandals and for prayer.",
+         "cat" : "accessories",
+         "o" : 0,
+         "id" : "thumb-socks-black",
+         "tag" : "",
          "img" : [
             "thumb-socks-black.jpg"
-         ],
-         "n" : "Thumb Socks (Black)",
-         "id" : "thumb-socks-black"
+         ]
       },
       {
+         "p" : 250,
          "n" : "Hijab Cap Cotton Jersey (Pink)",
-         "id" : "hijab-cap-jersey-pink",
-         "cat" : "accessories",
+         "tag" : "",
          "img" : [
             "cap-jersey-pink.jpg"
          ],
-         "p" : 250,
-         "d" : "A soft cotton jersey hijab cap in pink that keeps your hijab in place.",
-         "o" : 0,
+         "cat" : "accessories",
          "f" : [
             "Hijab cap",
             "Fabric: soft cotton jersey"
          ],
          "color" : "Pink",
-         "tag" : ""
+         "d" : "A soft cotton jersey hijab cap in pink that keeps your hijab in place.",
+         "o" : 0,
+         "id" : "hijab-cap-jersey-pink"
       },
       {
-         "o" : 0,
+         "n" : "Hijab Cap Cotton Jersey (Light Pink)",
+         "p" : 250,
+         "cat" : "accessories",
          "color" : "Light Pink",
+         "d" : "A soft cotton jersey hijab cap in light pink that keeps your hijab in place.",
          "f" : [
             "Hijab cap",
             "Fabric: soft cotton jersey"
          ],
-         "tag" : "",
-         "n" : "Hijab Cap Cotton Jersey (Light Pink)",
          "id" : "hijab-cap-jersey-lightpink",
-         "cat" : "accessories",
-         "p" : 250,
-         "d" : "A soft cotton jersey hijab cap in light pink that keeps your hijab in place.",
+         "o" : 0,
          "img" : [
             "cap-jersey-lightpink.jpg"
-         ]
+         ],
+         "tag" : ""
       },
       {
+         "n" : "Hijab Cap Cotton Jersey (Grey)",
+         "p" : 250,
+         "id" : "hijab-cap-jersey-grey",
          "o" : 0,
          "color" : "Grey",
-         "tag" : "",
          "f" : [
             "Hijab cap",
             "Fabric: soft cotton jersey"
          ],
          "d" : "A soft cotton jersey hijab cap in grey that keeps your hijab in place.",
-         "p" : 250,
+         "cat" : "accessories",
+         "tag" : "",
          "img" : [
             "cap-jersey-grey.jpg"
-         ],
-         "cat" : "accessories",
-         "n" : "Hijab Cap Cotton Jersey (Grey)",
-         "id" : "hijab-cap-jersey-grey"
-      },
-      {
-         "color" : "Dark Brown",
-         "f" : [
-            "Hijab cap",
-            "Fabric: soft cotton jersey"
-         ],
-         "tag" : "",
-         "o" : 0,
-         "id" : "hijab-cap-jersey-brown",
-         "n" : "Hijab Cap Cotton Jersey (Dark Brown)",
-         "d" : "A soft cotton jersey hijab cap in dark brown that keeps your hijab in place.",
-         "img" : [
-            "cap-jersey-brown.jpg"
-         ],
-         "p" : 250,
-         "cat" : "accessories"
-      },
-      {
-         "o" : 0,
-         "color" : "Maroon",
-         "f" : [
-            "Hijab cap",
-            "Fabric: soft cotton jersey"
-         ],
-         "tag" : "",
-         "n" : "Hijab Cap Cotton Jersey (Maroon)",
-         "id" : "hijab-cap-jersey-maroon",
-         "p" : 250,
-         "img" : [
-            "cap-jersey-maroon.jpg"
-         ],
-         "d" : "A soft cotton jersey hijab cap in maroon that keeps your hijab in place.",
-         "cat" : "accessories"
-      },
-      {
-         "n" : "Hijab Cap Soft Net (Pink)",
-         "id" : "hijab-cap-net-pink",
-         "p" : 250,
-         "d" : "A light, breathable soft net hijab cap in pink.",
-         "img" : [
-            "cap-net-pink.jpg"
-         ],
-         "cat" : "accessories",
-         "o" : 0,
-         "tag" : "",
-         "f" : [
-            "Hijab cap",
-            "Fabric: soft net"
-         ],
-         "color" : "Pink"
-      },
-      {
-         "cat" : "accessories",
-         "p" : 250,
-         "img" : [
-            "cap-net-blue.jpg"
-         ],
-         "d" : "A light, breathable soft net hijab cap in dark blue.",
-         "id" : "hijab-cap-net-blue",
-         "n" : "Hijab Cap Soft Net (Dark Blue)",
-         "f" : [
-            "Hijab cap",
-            "Fabric: soft net"
-         ],
-         "tag" : "",
-         "color" : "Dark Blue",
-         "o" : 0
-      },
-      {
-         "o" : 0,
-         "f" : [
-            "Hijab cap",
-            "Fabric: soft net"
-         ],
-         "tag" : "",
-         "color" : "Skin",
-         "d" : "A light, breathable soft net hijab cap in skin.",
-         "p" : 250,
-         "img" : [
-            "cap-net-skin.jpg"
-         ],
-         "cat" : "accessories",
-         "n" : "Hijab Cap Soft Net (Skin)",
-         "id" : "hijab-cap-net-skin"
-      },
-      {
-         "tag" : "",
-         "color" : "Black",
-         "f" : [
-            "Hijab cap",
-            "Fabric: soft net"
-         ],
-         "o" : 0,
-         "id" : "hijab-cap-net-black",
-         "n" : "Hijab Cap Soft Net (Black)",
-         "cat" : "accessories",
-         "p" : 250,
-         "d" : "A light, breathable soft net hijab cap in black.",
-         "img" : [
-            "cap-net-black.jpg"
          ]
       },
       {
-         "cat" : "accessories",
-         "d" : "A light, breathable soft net hijab cap in white.",
-         "img" : [
-            "cap-net-white.jpg"
-         ],
+         "n" : "Hijab Cap Cotton Jersey (Dark Brown)",
          "p" : 250,
-         "n" : "Hijab Cap Soft Net (White)",
-         "id" : "hijab-cap-net-white",
-         "o" : 0,
+         "cat" : "accessories",
          "f" : [
             "Hijab cap",
-            "Fabric: soft net"
+            "Fabric: soft cotton jersey"
          ],
-         "color" : "White",
+         "d" : "A soft cotton jersey hijab cap in dark brown that keeps your hijab in place.",
+         "color" : "Dark Brown",
+         "o" : 0,
+         "id" : "hijab-cap-jersey-brown",
+         "img" : [
+            "cap-jersey-brown.jpg"
+         ],
          "tag" : ""
       },
       {
-         "id" : "hijab-cap-net-grey",
-         "n" : "Hijab Cap Soft Net (Grey)",
-         "cat" : "accessories",
          "p" : 250,
-         "img" : [
-            "cap-net-grey.jpg"
-         ],
-         "d" : "A light, breathable soft net hijab cap in grey.",
-         "color" : "Grey",
+         "n" : "Hijab Cap Cotton Jersey (Maroon)",
          "tag" : "",
+         "img" : [
+            "cap-jersey-maroon.jpg"
+         ],
+         "f" : [
+            "Hijab cap",
+            "Fabric: soft cotton jersey"
+         ],
+         "d" : "A soft cotton jersey hijab cap in maroon that keeps your hijab in place.",
+         "color" : "Maroon",
+         "cat" : "accessories",
+         "o" : 0,
+         "id" : "hijab-cap-jersey-maroon"
+      },
+      {
+         "color" : "Pink",
+         "d" : "A light, breathable soft net hijab cap in pink.",
          "f" : [
             "Hijab cap",
             "Fabric: soft net"
          ],
-         "o" : 0
+         "cat" : "accessories",
+         "id" : "hijab-cap-net-pink",
+         "o" : 0,
+         "img" : [
+            "cap-net-pink.jpg"
+         ],
+         "tag" : "",
+         "n" : "Hijab Cap Soft Net (Pink)",
+         "p" : 250
+      },
+      {
+         "img" : [
+            "cap-net-blue.jpg"
+         ],
+         "tag" : "",
+         "d" : "A light, breathable soft net hijab cap in dark blue.",
+         "color" : "Dark Blue",
+         "f" : [
+            "Hijab cap",
+            "Fabric: soft net"
+         ],
+         "cat" : "accessories",
+         "id" : "hijab-cap-net-blue",
+         "o" : 0,
+         "p" : 250,
+         "n" : "Hijab Cap Soft Net (Dark Blue)"
       },
       {
          "o" : 0,
-         "color" : "Black",
+         "id" : "hijab-cap-net-skin",
+         "cat" : "accessories",
+         "f" : [
+            "Hijab cap",
+            "Fabric: soft net"
+         ],
+         "color" : "Skin",
+         "d" : "A light, breathable soft net hijab cap in skin.",
+         "img" : [
+            "cap-net-skin.jpg"
+         ],
          "tag" : "",
+         "n" : "Hijab Cap Soft Net (Skin)",
+         "p" : 250
+      },
+      {
+         "id" : "hijab-cap-net-black",
+         "o" : 0,
+         "d" : "A light, breathable soft net hijab cap in black.",
+         "f" : [
+            "Hijab cap",
+            "Fabric: soft net"
+         ],
+         "color" : "Black",
+         "cat" : "accessories",
+         "tag" : "",
+         "img" : [
+            "cap-net-black.jpg"
+         ],
+         "n" : "Hijab Cap Soft Net (Black)",
+         "p" : 250
+      },
+      {
+         "d" : "A light, breathable soft net hijab cap in white.",
+         "color" : "White",
+         "f" : [
+            "Hijab cap",
+            "Fabric: soft net"
+         ],
+         "cat" : "accessories",
+         "o" : 0,
+         "id" : "hijab-cap-net-white",
+         "tag" : "",
+         "img" : [
+            "cap-net-white.jpg"
+         ],
+         "n" : "Hijab Cap Soft Net (White)",
+         "p" : 250
+      },
+      {
+         "n" : "Hijab Cap Soft Net (Grey)",
+         "p" : 250,
+         "cat" : "accessories",
+         "f" : [
+            "Hijab cap",
+            "Fabric: soft net"
+         ],
+         "d" : "A light, breathable soft net hijab cap in grey.",
+         "color" : "Grey",
+         "id" : "hijab-cap-net-grey",
+         "o" : 0,
+         "tag" : "",
+         "img" : [
+            "cap-net-grey.jpg"
+         ]
+      },
+      {
+         "n" : "Hijab Tape",
+         "p" : 400,
          "f" : [
             "Hijab tape"
          ],
-         "p" : 400,
+         "color" : "Black",
          "d" : "Hijab tape to keep your hijab secure and in place all day.",
+         "cat" : "accessories",
+         "id" : "hijab-tape",
+         "o" : 0,
+         "tag" : "",
          "img" : [
             "hijab-tape.jpg"
-         ],
-         "cat" : "accessories",
-         "n" : "Hijab Tape",
-         "id" : "hijab-tape"
+         ]
       },
       {
-         "tag" : "New",
+         "cat" : "shawls",
+         "d" : "A pink crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
+         "color" : "Pink",
          "f" : [
             "Mirror and embroidery work",
             "Fabric: crinkle chiffon",
             "Size: length 89 inches, width 52 inches"
          ],
-         "color" : "Pink",
          "o" : 0,
          "id" : "mirror-embroidery-shawl-pink",
-         "n" : "Mirror & Embroidery Work Shawl (Pink)",
-         "cat" : "shawls",
-         "p" : 2500,
          "img" : [
             "shawl-mirror-pink.jpg"
          ],
-         "d" : "A pink crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya."
+         "tag" : "New",
+         "n" : "Mirror & Embroidery Work Shawl (Pink)",
+         "p" : 2500
       },
       {
          "tag" : "New",
-         "f" : [
-            "Mirror and embroidery work",
-            "Fabric: crinkle chiffon",
-            "Size: length 89 inches, width 52 inches"
-         ],
-         "color" : "Blue",
-         "o" : 0,
-         "cat" : "shawls",
          "img" : [
             "shawl-mirror-blue.jpg"
          ],
-         "d" : "A blue crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
-         "p" : 2500,
          "id" : "mirror-embroidery-shawl-blue",
-         "n" : "Mirror & Embroidery Work Shawl (Blue)"
-      },
-      {
-         "cat" : "shawls",
-         "d" : "A black crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
-         "img" : [
-            "shawl-mirror-black.jpg"
-         ],
-         "p" : 2500,
-         "n" : "Mirror & Embroidery Work Shawl (Black)",
-         "id" : "mirror-embroidery-shawl-black",
          "o" : 0,
+         "cat" : "shawls",
+         "d" : "A blue crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
+         "color" : "Blue",
          "f" : [
             "Mirror and embroidery work",
             "Fabric: crinkle chiffon",
             "Size: length 89 inches, width 52 inches"
          ],
-         "tag" : "New",
-         "color" : "Black"
+         "p" : 2500,
+         "n" : "Mirror & Embroidery Work Shawl (Blue)"
       },
       {
          "p" : 2500,
-         "img" : [
-            "shawl-linen-offwhite.jpg"
-         ],
-         "d" : "An off-white linen shawl with colourful embroidery work, soft and warm for everyday wear.",
-         "cat" : "shawls",
-         "id" : "embroidered-linen-shawl-off-white",
-         "n" : "Embroidered Linen Shawl (Off-White)",
-         "color" : "Off-White",
+         "n" : "Mirror & Embroidery Work Shawl (Black)",
          "tag" : "New",
+         "img" : [
+            "shawl-mirror-black.jpg"
+         ],
+         "cat" : "shawls",
+         "f" : [
+            "Mirror and embroidery work",
+            "Fabric: crinkle chiffon",
+            "Size: length 89 inches, width 52 inches"
+         ],
+         "color" : "Black",
+         "d" : "A black crinkle chiffon shawl with traditional mirror and embroidery work, light to drape over any abaya.",
+         "o" : 0,
+         "id" : "mirror-embroidery-shawl-black"
+      },
+      {
+         "n" : "Embroidered Linen Shawl (Off-White)",
+         "p" : 2500,
+         "cat" : "shawls",
          "f" : [
             "Embroidery work",
             "Fabric: linen",
             "Size: length 89 inches, width 52 inches"
          ],
-         "o" : 0
+         "color" : "Off-White",
+         "d" : "An off-white linen shawl with colourful embroidery work, soft and warm for everyday wear.",
+         "o" : 0,
+         "id" : "embroidered-linen-shawl-off-white",
+         "img" : [
+            "shawl-linen-offwhite.jpg"
+         ],
+         "tag" : "New"
       },
       {
-         "id" : "printed-stone-work-shawl-black",
-         "n" : "Printed Stone Work Shawl (Black)",
-         "p" : 2500,
+         "tag" : "New",
          "img" : [
             "shawl-printed-black.jpg"
          ],
-         "d" : "A black georgette shawl with a subtle print and light stone work for a soft shimmer.",
          "cat" : "shawls",
-         "tag" : "New",
+         "d" : "A black georgette shawl with a subtle print and light stone work for a soft shimmer.",
+         "color" : "Black",
          "f" : [
             "Printed with light stone work",
             "Fabric: georgette",
             "Size: length 87 inches, width 73 inches"
          ],
-         "color" : "Black",
-         "o" : 0
+         "id" : "printed-stone-work-shawl-black",
+         "o" : 0,
+         "p" : 2500,
+         "n" : "Printed Stone Work Shawl (Black)"
       },
       {
-         "o" : 0,
-         "tag" : "New",
-         "color" : "Light Pink",
-         "f" : [
-            "One piece prayer dress with attached hood",
-            "Fabric: linen",
-            "Elasticated cuffs"
-         ],
-         "n" : "One Piece Prayer Dress (Light Pink)",
-         "id" : "prayer-dress-lightpink",
-         "cat" : "prayer",
          "img" : [
             "prayer-lightpink.jpg"
          ],
+         "tag" : "New",
+         "f" : [
+            "One piece prayer dress with attached hood",
+            "Fabric: linen",
+            "Elasticated cuffs"
+         ],
+         "d" : "A one piece prayer dress in soft light pink linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+         "color" : "Light Pink",
+         "cat" : "prayer",
+         "o" : 0,
+         "id" : "prayer-dress-lightpink",
          "p" : 2500,
-         "d" : "A one piece prayer dress in soft light pink linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz."
+         "n" : "One Piece Prayer Dress (Light Pink)"
       },
       {
-         "d" : "A one piece prayer dress in soft grey linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
-         "img" : [
-            "prayer-grey.jpg"
-         ],
-         "p" : 2500,
-         "cat" : "prayer",
          "n" : "One Piece Prayer Dress (Grey)",
+         "p" : 2500,
          "id" : "prayer-dress-grey",
          "o" : 0,
+         "d" : "A one piece prayer dress in soft grey linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+         "color" : "Grey",
          "f" : [
             "One piece prayer dress with attached hood",
             "Fabric: linen",
             "Elasticated cuffs"
          ],
+         "cat" : "prayer",
          "tag" : "New",
-         "color" : "Grey"
+         "img" : [
+            "prayer-grey.jpg"
+         ]
       },
       {
-         "color" : "Light Blue",
-         "tag" : "New",
-         "f" : [
-            "One piece prayer dress with attached hood",
-            "Fabric: linen",
-            "Elasticated cuffs"
-         ],
-         "o" : 0,
          "img" : [
             "prayer-lightblue.jpg"
          ],
-         "p" : 2500,
-         "d" : "A one piece prayer dress in soft light blue linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
-         "cat" : "prayer",
+         "tag" : "New",
+         "o" : 0,
          "id" : "prayer-dress-lightblue",
+         "cat" : "prayer",
+         "f" : [
+            "One piece prayer dress with attached hood",
+            "Fabric: linen",
+            "Elasticated cuffs"
+         ],
+         "color" : "Light Blue",
+         "d" : "A one piece prayer dress in soft light blue linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+         "p" : 2500,
          "n" : "One Piece Prayer Dress (Light Blue)"
       },
       {
-         "o" : 0,
-         "f" : [
-            "One piece prayer dress with attached hood",
-            "Fabric: linen",
-            "Elasticated cuffs"
-         ],
-         "color" : "Light Brown",
          "tag" : "New",
-         "d" : "A one piece prayer dress in soft light brown linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
          "img" : [
             "prayer-lightbrown.jpg"
          ],
-         "p" : 2500,
-         "cat" : "prayer",
-         "n" : "One Piece Prayer Dress (Light Brown)",
-         "id" : "prayer-dress-lightbrown"
-      },
-      {
+         "id" : "prayer-dress-lightbrown",
          "o" : 0,
-         "tag" : "New",
+         "cat" : "prayer",
+         "color" : "Light Brown",
+         "d" : "A one piece prayer dress in soft light brown linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
          "f" : [
             "One piece prayer dress with attached hood",
             "Fabric: linen",
             "Elasticated cuffs"
          ],
-         "color" : "Black",
+         "p" : 2500,
+         "n" : "One Piece Prayer Dress (Light Brown)"
+      },
+      {
+         "p" : 2500,
          "n" : "One Piece Prayer Dress (Black)",
-         "id" : "prayer-dress-black",
-         "cat" : "prayer",
-         "d" : "A one piece prayer dress in soft black linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
          "img" : [
             "prayer-black.jpg"
          ],
-         "p" : 2500
+         "tag" : "New",
+         "id" : "prayer-dress-black",
+         "o" : 0,
+         "cat" : "prayer",
+         "f" : [
+            "One piece prayer dress with attached hood",
+            "Fabric: linen",
+            "Elasticated cuffs"
+         ],
+         "d" : "A one piece prayer dress in soft black linen that covers you fully from head to toe. Easy to put on and comfortable for every namaz.",
+         "color" : "Black"
       }
    ],
    "categories" : [
       {
-         "pos" : "62% 30%",
+         "intro" : "Plain, simple abayas in solid colours with clean lines and a modest fall. Easy to style for daily wear, work and prayer, delivered all over Pakistan with cash on delivery.",
          "slug" : "simple-abaya",
-         "id" : "simple",
-         "img" : "categories/simple-plain.jpg",
-         "name" : "Simple / Plain Abaya",
-         "bpos" : "68% 30%",
-         "tagline" : "Clean. Timeless. Effortless.",
+         "pos" : "62% 30%",
          "title" : "Simple & Plain Abayas in Pakistan",
-         "intro" : "Plain, simple abayas in solid colours with clean lines and a modest fall. Easy to style for daily wear, work and prayer, delivered all over Pakistan with cash on delivery."
+         "bpos" : "68% 30%",
+         "img" : "categories/simple-plain.jpg",
+         "tagline" : "Clean. Timeless. Effortless.",
+         "name" : "Simple / Plain Abaya",
+         "id" : "simple"
       },
       {
          "name" : "Daily Wear / Casual",
-         "bpos" : "72% 20%",
+         "img" : "categories/daily-casual-2.jpg",
          "tagline" : "Easy. Breathable. Everyday.",
-         "intro" : "Light, comfortable abayas for daily wear, college, shopping and travel. Easy button-down styles in soft, breathable fabrics.",
-         "title" : "Daily Wear & Casual Abayas",
-         "slug" : "casual-wear",
-         "pos" : "70% 15%",
          "id" : "casual",
-         "img" : "categories/daily-casual-2.jpg"
+         "title" : "Daily Wear & Casual Abayas",
+         "pos" : "70% 15%",
+         "intro" : "Light, comfortable abayas for daily wear, college, shopping and travel. Easy button-down styles in soft, breathable fabrics.",
+         "slug" : "casual-wear",
+         "bpos" : "72% 20%"
       },
       {
-         "title" : "Party Wear Abayas in Pakistan",
-         "intro" : "Embellished and beaded party wear abayas for weddings, Eid and evening events. Soft flowing fabrics with pearl, sequin and lace detail, delivered all over Pakistan with cash on delivery.",
-         "tagline" : "Graceful. Embellished. Elegant.",
          "bpos" : "50% 18%",
-         "name" : "Party Wear Abaya",
          "tall" : true,
-         "img" : "categories/party-wear.jpg",
-         "id" : "party",
+         "slug" : "party-wear",
+         "intro" : "Embellished and beaded party wear abayas for weddings, Eid and evening events. Soft flowing fabrics with pearl, sequin and lace detail, delivered all over Pakistan with cash on delivery.",
+         "title" : "Party Wear Abayas in Pakistan",
          "pos" : "50% 12%",
-         "slug" : "party-wear"
+         "id" : "party",
+         "img" : "categories/party-wear.jpg",
+         "tagline" : "Graceful. Embellished. Elegant.",
+         "name" : "Party Wear Abaya"
       },
       {
-         "intro" : "Abayas finished with delicate embroidery and lace on the sleeves and cuffs. Refined detail for gatherings, Eid and special days.",
          "title" : "Embroidered Abayas in Pakistan",
-         "tagline" : "Delicate. Detailed. Beautiful.",
+         "pos" : "68% 15%",
+         "slug" : "embroidered-abaya",
+         "intro" : "Abayas finished with delicate embroidery and lace on the sleeves and cuffs. Refined detail for gatherings, Eid and special days.",
          "bpos" : "70% 25%",
          "name" : "Embroidered Abaya",
          "img" : "categories/embroidered.jpg",
-         "id" : "embroidered",
-         "pos" : "68% 15%",
-         "slug" : "embroidered-abaya"
+         "tagline" : "Delicate. Detailed. Beautiful.",
+         "id" : "embroidered"
       },
       {
-         "id" : "tiedye",
          "slug" : "tie-and-dye-abaya",
-         "pos" : "52% 8%",
-         "img" : "categories/tie-dye.jpg",
-         "bpos" : "55% 22%",
-         "name" : "Tie and Dyed Abaya",
          "intro" : "Hand-dyed abayas with soft, artistic colour patterns, each one a little different. A fresh, colourful take on modest wear.",
+         "pos" : "52% 8%",
          "title" : "Tie and Dye Abayas",
-         "tagline" : "Colourful. Artistic. Unique."
+         "bpos" : "55% 22%",
+         "img" : "categories/tie-dye.jpg",
+         "tagline" : "Colourful. Artistic. Unique.",
+         "name" : "Tie and Dyed Abaya",
+         "id" : "tiedye"
       },
       {
-         "intro" : "Elegant corporate and formal abayas for the office, meetings and formal events. Clean tailoring and rich colours in premium fabrics.",
-         "title" : "Corporate & Formal Abayas",
-         "tagline" : "Elevated. Professional. Modest.",
-         "bpos" : "55% 20%",
          "name" : "Corporate & Formal Wear",
+         "tagline" : "Elevated. Professional. Modest.",
          "img" : "categories/corporate-formal.jpg",
          "id" : "formal",
+         "pos" : "55% 10%",
+         "title" : "Corporate & Formal Abayas",
          "slug" : "formal-wear",
-         "pos" : "55% 10%"
+         "intro" : "Elegant corporate and formal abayas for the office, meetings and formal events. Clean tailoring and rich colours in premium fabrics.",
+         "bpos" : "55% 20%"
       },
       {
-         "img" : "categories/accessories.jpg",
-         "slug" : "accessories",
+         "bpos" : "center",
          "pos" : "35% 40%",
-         "id" : "accessories",
-         "tagline" : "The finishing touches.",
          "title" : "Modest Accessories",
+         "slug" : "accessories",
          "intro" : "Modest accessories to complete your look: brooches, hijab pins, gloves, socks, belts, attar and more.",
+         "id" : "accessories",
          "name" : "Accessories",
-         "bpos" : "center"
+         "tagline" : "The finishing touches.",
+         "img" : "categories/accessories.jpg"
       },
       {
-         "name" : "Hijab & Naqab",
-         "tile" : "categories/hijab-naqab-tile.jpg",
-         "intro" : "Soft, breathable hijabs and naqabs in easy-to-match colours, made to stay comfortable and secure all day.",
+         "bpos" : "62% 40%",
          "title" : "Hijabs & Naqabs in Pakistan",
-         "tpos" : "center top",
-         "tagline" : "Soft. Breathable. Secure.",
-         "id" : "hijab",
+         "intro" : "Soft, breathable hijabs and naqabs in easy-to-match colours, made to stay comfortable and secure all day.",
+         "name" : "Hijab & Naqab",
+         "img" : "categories/hijab-naqab.jpg",
+         "tile" : "categories/hijab-naqab-tile.jpg",
          "noslide" : true,
          "pos" : "81% 0%",
          "slug" : "hijab-naqab",
-         "img" : "categories/hijab-naqab.jpg",
-         "bpos" : "62% 40%"
+         "tpos" : "center top",
+         "id" : "hijab",
+         "tagline" : "Soft. Breathable. Secure."
       },
       {
-         "title" : "Shawls & Chadars in Pakistan",
-         "intro" : "Warm shawls and chadars with traditional embroidery and mirror work, in rich colours to layer over any abaya.",
-         "tagline" : "Warm. Crafted. Timeless.",
-         "bpos" : "center",
          "name" : "Shawls",
+         "tagline" : "Warm. Crafted. Timeless.",
          "img" : "categories/shawls.jpg",
          "id" : "shawls",
          "pos" : "30% 40%",
-         "slug" : "shawls"
-      },
-      {
-         "pos" : "50% 8%",
-         "slug" : "prayer-wear",
-         "id" : "prayer",
-         "img" : "categories/prayer-wear.jpg",
-         "tall" : true,
-         "name" : "Prayer Wear",
-         "bpos" : "50% 15%",
-         "tagline" : "Pure. Comfortable. Serene.",
-         "title" : "Prayer Wear for Women",
-         "intro" : "Comfortable one-piece prayer dresses and namaz chadars in soft, flowing fabric that cover fully and are easy to put on."
-      },
-      {
-         "img" : "categories/koofi-caps.jpg",
-         "slug" : "koofi-caps",
-         "pos" : "28% 30%",
-         "id" : "koofi",
-         "tagline" : "Classic. Hand-finished. Comfortable.",
-         "intro" : "Classic embroidered koofi and prayer caps in white, black, beige and green.",
-         "title" : "Koofi Caps & Prayer Caps",
-         "name" : "Koofi Caps",
+         "title" : "Shawls & Chadars in Pakistan",
+         "intro" : "Warm shawls and chadars with traditional embroidery and mirror work, in rich colours to layer over any abaya.",
+         "slug" : "shawls",
          "bpos" : "center"
+      },
+      {
+         "title" : "Prayer Wear for Women",
+         "pos" : "50% 8%",
+         "intro" : "Comfortable one-piece prayer dresses and namaz chadars in soft, flowing fabric that cover fully and are easy to put on.",
+         "slug" : "prayer-wear",
+         "tall" : true,
+         "bpos" : "50% 15%",
+         "name" : "Prayer Wear",
+         "tagline" : "Pure. Comfortable. Serene.",
+         "img" : "categories/prayer-wear.jpg",
+         "id" : "prayer"
+      },
+      {
+         "id" : "koofi",
+         "name" : "Koofi Caps",
+         "img" : "categories/koofi-caps.jpg",
+         "tagline" : "Classic. Hand-finished. Comfortable.",
+         "bpos" : "center",
+         "pos" : "28% 30%",
+         "title" : "Koofi Caps & Prayer Caps",
+         "intro" : "Classic embroidered koofi and prayer caps in white, black, beige and green.",
+         "slug" : "koofi-caps"
       }
-   ]
+   ],
+   "site" : {
+      "whatsapp" : "923331234567",
+      "phone" : "0333 1234567",
+      "currency" : "PKR",
+      "name" : "abayat",
+      "url" : "https://theabayat.com/"
+   }
 }

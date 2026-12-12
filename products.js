@@ -232,15 +232,27 @@ const PRODUCTS = [
    },
    {
       "cat" : "casual",
-      "id" : "straight-piping-abaya-stroller-fawn-mint",
+      "id" : "straight-piping-abaya-stroller-mint",
       "img" : [
          "images/products/aqua-jacquard-2.jpg",
          "images/products/aqua-jacquard-1.jpg",
          "images/products/piping-mint-fabric.jpg"
       ],
+      "n" : "Straight Piping Abaya with Stroller (Mint Green & Fawn)",
+      "p" : 5999,
+      "url" : "abayas/straight-piping-abaya-stroller-mint/"
+   },
+   {
+      "cat" : "casual",
+      "id" : "straight-piping-abaya-stroller-fawn",
+      "img" : [
+         "images/products/piping-fawn-2.jpg",
+         "images/products/piping-fawn-1.jpg",
+         "images/products/piping-fawn-3.jpg"
+      ],
       "n" : "Straight Piping Abaya with Stroller (Fawn & Mint Green)",
       "p" : 5999,
-      "url" : "abayas/straight-piping-abaya-stroller-fawn-mint/"
+      "url" : "abayas/straight-piping-abaya-stroller-fawn/"
    },
    {
       "cat" : "party",
